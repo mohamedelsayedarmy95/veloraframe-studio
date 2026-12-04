@@ -1,4 +1,5 @@
-﻿import { Gif } from "@remotion/gif";
+﻿import { useOptionalCaptions } from "./useOptionalCaptions";
+import { Gif } from "@remotion/gif";
 import React, { useEffect } from "react";
 import {
   AbsoluteFill,
@@ -18,11 +19,10 @@ import type { Caption } from "@remotion/captions";
 import { ensureSaveFixFontsLoaded, FONT_DISPLAY, FONT_MONO } from "./ArabicFonts";
 import { SaveFixStage3D } from "./SaveFixStage3D";
 import { KineticCaptionsLayer } from "./KineticCaptionsAr";
-import captionsJson from "../../public/savefix/generated/play_promo_en_captions.json";
 
 export const PLAY_PROMO_DURATION_FRAMES = 1950; // 32.50s @ 60fps
+const PROMO_CAPTIONS = useOptionalCaptions("savefix/generated/play_promo_en_captions.json");
 
-const PROMO_CAPTIONS = captionsJson as Caption[];
 
 const PhoneFrame16x9: React.FC<{
   src: string;
@@ -520,5 +520,6 @@ export const SaveFixPlayPromo16x9: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
 
 

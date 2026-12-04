@@ -1,3 +1,4 @@
+﻿import { useOptionalCaptions } from "./useOptionalCaptions";
 import React, { useEffect, useMemo } from "react";
 import {
   AbsoluteFill,
@@ -26,11 +27,10 @@ import {
   SceneHeader,
   TelemetryPillStrip,
 } from "./SaveFixKit";
-import captionsJson from "../../public/savefix/generated/savefix_xray_captions.json";
 
 export const SAVEFIX_NEURAL_SYNC_FRAMES = 2160; // 36.00s @ 60fps (18 bars @ 120 BPM)
+const CAPTIONS = useOptionalCaptions("savefix/generated/savefix_xray_captions.json");
 
-const CAPTIONS = captionsJson as Caption[];
 const { cyan: CYAN, emerald: EMERALD, gold: GOLD, coral: CORAL } = SAVEFIX_COLORS;
 
 const HookBurnoutOverlay: React.FC<{ isPortrait: boolean; durationFrames: number }> = ({ isPortrait, durationFrames }) => {
@@ -577,3 +577,4 @@ export const SaveFixNeuralSyncFilm: React.FC = () => {
     </AbsoluteFill>
   );
 };
+

@@ -1,3 +1,4 @@
+﻿import { useOptionalCaptions } from "./useOptionalCaptions";
 import React, { useEffect, useMemo } from "react";
 import {
   AbsoluteFill,
@@ -27,11 +28,10 @@ import {
   SceneHeader,
   TelemetryPillStrip,
 } from "./SaveFixKit";
-import captionsJson from "../../public/savefix/generated/savefix_sf08_captions.json";
 
 export const SAVEFIX_NIGHT_SCROLL_FRAMES = 1440; // 24.00s @ 60fps (12 bars @ 120 BPM)
+const CAPTIONS = useOptionalCaptions("savefix/generated/savefix_sf08_captions.json");
 
-const CAPTIONS = captionsJson as Caption[];
 const { cyan: CYAN, emerald: EMERALD, coral: CORAL } = SAVEFIX_COLORS;
 const VIOLET = "#a855f7";
 
@@ -463,3 +463,4 @@ export const SaveFixNightScrollFilm: React.FC = () => {
     </AbsoluteFill>
   );
 };
+

@@ -1,3 +1,4 @@
+﻿import { useOptionalCaptions } from "./useOptionalCaptions";
 import React, { useEffect, useMemo } from "react";
 import {
   AbsoluteFill,
@@ -27,11 +28,10 @@ import {
   SceneHeader,
   TelemetryPillStrip,
 } from "./SaveFixKit";
-import captionsJson from "../../public/savefix/generated/savefix_sf07_captions.json";
 
 export const SAVEFIX_CAFE_SHOCK_FRAMES = 1440; // 24.00s @ 60fps (12 bars @ 120 BPM)
+const CAPTIONS = useOptionalCaptions("savefix/generated/savefix_sf07_captions.json");
 
-const CAPTIONS = captionsJson as Caption[];
 const { cyan: CYAN, emerald: EMERALD, gold: GOLD, coral: CORAL } = SAVEFIX_COLORS;
 
 const CafeHumanHookLayer: React.FC<{ isPortrait: boolean; durationFrames: number }> = ({
@@ -488,3 +488,4 @@ export const SaveFixCafeShockFilm: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
