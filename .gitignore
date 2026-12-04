@@ -8,3 +8,10 @@ build
 out
 *.log
 .cache
+public/savefix/
+PROJECTS/
+scripts/__pycache__/
+*.mp3
+*.wav
+*.vtt
+out/

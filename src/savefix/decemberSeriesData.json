@@ -1,0 +1,7303 @@
+[
+  {
+    "id": "SF-09",
+    "compId": "SaveFix-Dec03-SmsRadar",
+    "date": "2026-12-03",
+    "titleAr": "ليه بتسحب الفلوس ومش فاكر راحت فين؟",
+    "hookType": "hf",
+    "hookSrc": "savefix/hf_hooks/hf_09_sms_ping.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_cyan_gold.mp4",
+    "voiceMode": "duo",
+    "accent": "#00f2fe",
+    "screenA": "savefix/app_v2/connections_sms.jpg",
+    "screenB": "savefix/app_v2/anomalies.jpg",
+    "spotlightA": {
+      "topPct": 7,
+      "heightPct": 19,
+      "label": "BANK SMS SYNC"
+    },
+    "spotlightB": {
+      "topPct": 41,
+      "heightPct": 22,
+      "label": "3,005 EGP ANOMALY"
+    },
+    "tapB": {
+      "x": 50,
+      "y": 54
+    },
+    "headerTag": "BANK SMS + ANOMALY RADAR",
+    "headerPre": "تحليل رسايل البنك ",
+    "headerAccent": "أوفلاين بالكامل",
+    "pills": [
+      {
+        "label": "AUTO TRACK",
+        "value": "ON-DEVICE SMS PARSER",
+        "color": "#00f2fe"
+      },
+      {
+        "label": "ALERT TRIGGER",
+        "value": "FIRST TIME 3,005 EGP",
+        "color": "#fb7185"
+      }
+    ],
+    "ctaPre": "امسك التسريب قبل ما يكبر.. ",
+    "pinnedComment": "بصراحة.. آخر مرة اتخصم منك مبلغ كبير، افتكرت صرفته في إيه ولا نسيت؟ 😂👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec03-SmsRadar.wav",
+    "durationSec": 19.85,
+    "durationFrames": 1191,
+    "sceneFrames": [
+      305,
+      243,
+      398,
+      245
+    ],
+    "captions": [
+      {
+        "text": "إنت",
+        "startMs": 140,
+        "endMs": 671,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " اتخصم",
+        "startMs": 671,
+        "endMs": 1531,
+        "timestampMs": 671,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " منك",
+        "startMs": 1531,
+        "endMs": 2009,
+        "timestampMs": 1531,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " ١,٤٥٠",
+        "startMs": 2009,
+        "endMs": 2678,
+        "timestampMs": 2009,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " جنيه",
+        "startMs": 2678,
+        "endMs": 3095,
+        "timestampMs": 2678,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " وإنت",
+        "startMs": 3095,
+        "endMs": 3543,
+        "timestampMs": 3095,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " مش",
+        "startMs": 3543,
+        "endMs": 3867,
+        "timestampMs": 3543,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " حاسس؟!",
+        "startMs": 3867,
+        "endMs": 4980,
+        "timestampMs": 3867,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "والله",
+        "startMs": 5223,
+        "endMs": 5731,
+        "timestampMs": 5223,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " بنسى",
+        "startMs": 5731,
+        "endMs": 6056,
+        "timestampMs": 5731,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " أسجل!",
+        "startMs": 6056,
+        "endMs": 6685,
+        "timestampMs": 6056,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " طول",
+        "startMs": 6685,
+        "endMs": 7007,
+        "timestampMs": 6685,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " اليوم",
+        "startMs": 7007,
+        "endMs": 7550,
+        "timestampMs": 7007,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " طلبات",
+        "startMs": 7550,
+        "endMs": 7934,
+        "timestampMs": 7550,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " وكافيهات.",
+        "startMs": 7934,
+        "endMs": 8993,
+        "timestampMs": 7934,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": "في",
+        "startMs": 9233,
+        "endMs": 9546,
+        "timestampMs": 9233,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " SaveFix،",
+        "startMs": 9546,
+        "endMs": 10620,
+        "timestampMs": 9546,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " اربط",
+        "startMs": 10620,
+        "endMs": 11031,
+        "timestampMs": 10620,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " رسايل",
+        "startMs": 11031,
+        "endMs": 11494,
+        "timestampMs": 11031,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " البنك",
+        "startMs": 11494,
+        "endMs": 12070,
+        "timestampMs": 11494,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بيسجل",
+        "startMs": 12070,
+        "endMs": 12772,
+        "timestampMs": 12070,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " أوفلاين",
+        "startMs": 12772,
+        "endMs": 13440,
+        "timestampMs": 12772,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " ويكشف",
+        "startMs": 13440,
+        "endMs": 13916,
+        "timestampMs": 13440,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " الصرف",
+        "startMs": 13916,
+        "endMs": 14525,
+        "timestampMs": 13916,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " الشاذ!",
+        "startMs": 14525,
+        "endMs": 15503,
+        "timestampMs": 14525,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "مفيش",
+        "startMs": 15867,
+        "endMs": 16148,
+        "timestampMs": 15867,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " قرش",
+        "startMs": 16148,
+        "endMs": 16388,
+        "timestampMs": 16148,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " هيضيع..",
+        "startMs": 16388,
+        "endMs": 16918,
+        "timestampMs": 16388,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " حمل",
+        "startMs": 16918,
+        "endMs": 17187,
+        "timestampMs": 16918,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 17187,
+        "endMs": 17726,
+        "timestampMs": 17187,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 17726,
+        "endMs": 18194,
+        "timestampMs": 17726,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " من",
+        "startMs": 18194,
+        "endMs": 18403,
+        "timestampMs": 18194,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 18403,
+        "endMs": 19387,
+        "timestampMs": 18403,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      }
+    ]
+  },
+  {
+    "id": "SF-10",
+    "compId": "SaveFix-Dec04-WittyAccountant",
+    "date": "2026-12-04",
+    "titleAr": "المحاسب الذكي بيزعقلك: ليه ما سجلتش النهاردة؟",
+    "hookType": "fisco",
+    "hookSrc": "savefix/fisco/fisco_anim_talk_wink.gif",
+    "hookCardTop": "محاسبك الذكي بيسألك:",
+    "hookCardBig": "ليه مسجلتش مصاريفك النهاردة؟ 🙄",
+    "stagePlate": "savefix/stage_plates/stage_burnout_radar.mp4",
+    "voiceMode": "ashraf",
+    "accent": "#fbbf24",
+    "screenA": "savefix/app_v2/smart_accountant_witty.jpg",
+    "screenB": "savefix/app_v2/smart_accountant_q.jpg",
+    "spotlightA": {
+      "topPct": 44,
+      "heightPct": 25,
+      "label": "WHY DIDN'T YOU LOG IT?!"
+    },
+    "spotlightB": {
+      "topPct": 58,
+      "heightPct": 18,
+      "label": "DAILY CHECK-IN"
+    },
+    "tapB": {
+      "x": 50,
+      "y": 80
+    },
+    "headerTag": "WITTY SMART ACCOUNTANT",
+    "headerPre": "المحاسب الذكي ",
+    "headerAccent": "مش بيسيبك تنسى",
+    "pills": [
+      {
+        "label": "NO EXCUSES",
+        "value": "LOG BY VOICE IN 1 SEC",
+        "color": "#fbbf24"
+      },
+      {
+        "label": "CHECK-IN",
+        "value": "STAY ON TOP OF FINANCES",
+        "color": "#00ffa3"
+      }
+    ],
+    "ctaPre": "خلّي عندك محاسب في جيبك.. ",
+    "pinnedComment": "أكتر حجة بتقولها لنفسك عشان متكتبش مصاريفك إيه؟ 🤣👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec04-WittyAccountant.wav",
+    "durationSec": 14.733333333333333,
+    "durationFrames": 884,
+    "sceneFrames": [
+      240,
+      202,
+      202,
+      240
+    ],
+    "captions": [
+      {
+        "text": "يعني",
+        "startMs": 140,
+        "endMs": 812,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " إيه",
+        "startMs": 812,
+        "endMs": 1085,
+        "timestampMs": 812,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " تطنش",
+        "startMs": 1085,
+        "endMs": 1485,
+        "timestampMs": 1085,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " تسجل",
+        "startMs": 1485,
+        "endMs": 1936,
+        "timestampMs": 1485,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " مصروف",
+        "startMs": 1936,
+        "endMs": 2412,
+        "timestampMs": 1936,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " النهاردة؟!",
+        "startMs": 2412,
+        "endMs": 3700,
+        "timestampMs": 2412,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": "المحاسب",
+        "startMs": 4140,
+        "endMs": 4910,
+        "timestampMs": 4140,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " الذكي",
+        "startMs": 4910,
+        "endMs": 5385,
+        "timestampMs": 4910,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " في",
+        "startMs": 5385,
+        "endMs": 5636,
+        "timestampMs": 5385,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 5636,
+        "endMs": 6408,
+        "timestampMs": 5636,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " بيفكرك",
+        "startMs": 6408,
+        "endMs": 7053,
+        "timestampMs": 6408,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " بدم",
+        "startMs": 7053,
+        "endMs": 7484,
+        "timestampMs": 7053,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " خفيف",
+        "startMs": 7484,
+        "endMs": 8106,
+        "timestampMs": 7484,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " وبالمايك",
+        "startMs": 8106,
+        "endMs": 8952,
+        "timestampMs": 8106,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " تسجل",
+        "startMs": 8952,
+        "endMs": 9384,
+        "timestampMs": 8952,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " في",
+        "startMs": 9384,
+        "endMs": 9615,
+        "timestampMs": 9384,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " ثانية!",
+        "startMs": 9615,
+        "endMs": 10440,
+        "timestampMs": 9615,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": "كفاية",
+        "startMs": 10833,
+        "endMs": 11166,
+        "timestampMs": 10833,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " أعذار..",
+        "startMs": 11166,
+        "endMs": 11660,
+        "timestampMs": 11166,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " حمل",
+        "startMs": 11660,
+        "endMs": 12072,
+        "timestampMs": 11660,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 12072,
+        "endMs": 12532,
+        "timestampMs": 12072,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 12532,
+        "endMs": 13065,
+        "timestampMs": 12532,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " من",
+        "startMs": 13065,
+        "endMs": 13183,
+        "timestampMs": 13065,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 13183,
+        "endMs": 14163,
+        "timestampMs": 13183,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      }
+    ]
+  },
+  {
+    "id": "SF-11",
+    "compId": "SaveFix-Dec05-MyGarageAlert",
+    "date": "2026-12-05",
+    "titleAr": "عربيتك بتحذرك قبل ما الموتور يقف!",
+    "hookType": "hf",
+    "hookSrc": "savefix/hf_hooks/hf_11_garage_gauge.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_garage_chrome.mp4",
+    "voiceMode": "tarek",
+    "accent": "#fb7185",
+    "screenA": "savefix/app_v2/my_garage_hero.jpg",
+    "screenB": "savefix/app_v2/my_garage_parts.jpg",
+    "spotlightA": {
+      "topPct": 16,
+      "heightPct": 34,
+      "label": "87,500 KM • 3 OVERDUE"
+    },
+    "spotlightB": {
+      "topPct": 41,
+      "heightPct": 22,
+      "label": "ENGINE OIL 150% OVERDUE!"
+    },
+    "tapB": {
+      "x": 38,
+      "y": 60
+    },
+    "headerTag": "MY GARAGE • CAR LIFECYCLE",
+    "headerPre": "صيانة عربيتك ",
+    "headerAccent": "تيل ١٠٦٪ وزيت ١٥٠٪!",
+    "pills": [
+      {
+        "label": "ODOMETER TRACK",
+        "value": "87,500 KM • HEALTH 25%",
+        "color": "#fb7185"
+      },
+      {
+        "label": "PDF EXPORT",
+        "value": "FULL SERVICE LOG",
+        "color": "#fbbf24"
+      }
+    ],
+    "ctaPre": "احمي عربيتك وميزانيتها.. ",
+    "pinnedComment": "إيه أكتر قطعة صيانة نسيتها في عربيتك وكلفتك جامد بعدها؟ 🚗👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec05-MyGarageAlert.wav",
+    "durationSec": 14.95,
+    "durationFrames": 897,
+    "sceneFrames": [
+      302,
+      178,
+      177,
+      240
+    ],
+    "captions": [
+      {
+        "text": "الحق",
+        "startMs": 140,
+        "endMs": 686,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " عربيتك!",
+        "startMs": 686,
+        "endMs": 1684,
+        "timestampMs": 686,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " الزيت",
+        "startMs": 1684,
+        "endMs": 2243,
+        "timestampMs": 1684,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " والفرامل",
+        "startMs": 2243,
+        "endMs": 3152,
+        "timestampMs": 2243,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " عدوا",
+        "startMs": 3152,
+        "endMs": 3577,
+        "timestampMs": 3152,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " ٢,٥٠٠",
+        "startMs": 3577,
+        "endMs": 4181,
+        "timestampMs": 3577,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " كم؟!",
+        "startMs": 4181,
+        "endMs": 4930,
+        "timestampMs": 4181,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": "قسم",
+        "startMs": 5173,
+        "endMs": 5474,
+        "timestampMs": 5173,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " My Garage",
+        "startMs": 5474,
+        "endMs": 6505,
+        "timestampMs": 5474,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " في",
+        "startMs": 6505,
+        "endMs": 6795,
+        "timestampMs": 6505,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 6795,
+        "endMs": 7582,
+        "timestampMs": 6795,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " بيتابع",
+        "startMs": 7582,
+        "endMs": 8255,
+        "timestampMs": 7582,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " العداد",
+        "startMs": 8255,
+        "endMs": 8943,
+        "timestampMs": 8255,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " وينبهك",
+        "startMs": 8943,
+        "endMs": 9567,
+        "timestampMs": 8943,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " بتقرير",
+        "startMs": 9567,
+        "endMs": 10120,
+        "timestampMs": 9567,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " PDF!",
+        "startMs": 10120,
+        "endMs": 10653,
+        "timestampMs": 10120,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": "وفر",
+        "startMs": 11050,
+        "endMs": 11182,
+        "timestampMs": 11050,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " تمن",
+        "startMs": 11182,
+        "endMs": 11378,
+        "timestampMs": 11182,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " العمرة..",
+        "startMs": 11378,
+        "endMs": 11916,
+        "timestampMs": 11378,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " حمل",
+        "startMs": 11916,
+        "endMs": 12199,
+        "timestampMs": 11916,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 12199,
+        "endMs": 12736,
+        "timestampMs": 12199,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 12736,
+        "endMs": 13212,
+        "timestampMs": 12736,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " من",
+        "startMs": 13212,
+        "endMs": 13387,
+        "timestampMs": 13212,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 13387,
+        "endMs": 14400,
+        "timestampMs": 13387,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      }
+    ]
+  },
+  {
+    "id": "SF-12",
+    "compId": "SaveFix-Dec06-VoiceInOneSec",
+    "date": "2026-12-06",
+    "titleAr": "بتكسل تكتب مصاريفك؟ قول صرفت ١٦٠ جنيه بصوتك!",
+    "hookType": "flow",
+    "hookSrc": "savefix/flow/clean/sf07_cafe_clean_60fps.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_slate_architect.mp4",
+    "voiceMode": "ghozlan",
+    "accent": "#38bdf8",
+    "screenA": "savefix/app_v2/quick_voice_capture.jpg",
+    "screenB": "savefix/app_v2/log_expense.jpg",
+    "spotlightA": {
+      "topPct": 38,
+      "heightPct": 22,
+      "label": "QUICK VOICE CAPTURE"
+    },
+    "spotlightB": {
+      "topPct": 14,
+      "heightPct": 31,
+      "label": "160 EGP SUPERMARKET"
+    },
+    "tapB": {
+      "x": 50,
+      "y": 87
+    },
+    "headerTag": "1-SECOND VOICE AI EXPENSE",
+    "headerPre": "سجّل بالصوت ",
+    "headerAccent": "في ثانية واحدة!",
+    "pills": [
+      {
+        "label": "NO TYPING",
+        "value": "SPEAK EXPENSE & MOOD",
+        "color": "#38bdf8"
+      },
+      {
+        "label": "LOCAL PARSE",
+        "value": "AUTO CATEGORY + AMOUNT",
+        "color": "#00ffa3"
+      }
+    ],
+    "ctaPre": "أسرع طريقة تحافظ على فلوسك.. ",
+    "pinnedComment": "لو التطبيق بيسمع كلامك ويسجل تلقائي في ثانية.. هتنسى تسجل تاني؟ 🎙️👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec06-VoiceInOneSec.wav",
+    "durationSec": 16.483333333333334,
+    "durationFrames": 989,
+    "sceneFrames": [
+      240,
+      229,
+      229,
+      291
+    ],
+    "captions": [
+      {
+        "text": "لسه",
+        "startMs": 140,
+        "endMs": 505,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بتكتب",
+        "startMs": 505,
+        "endMs": 1295,
+        "timestampMs": 505,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " رقم",
+        "startMs": 1295,
+        "endMs": 1673,
+        "timestampMs": 1295,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " رقم",
+        "startMs": 1673,
+        "endMs": 2168,
+        "timestampMs": 1673,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بعد",
+        "startMs": 2168,
+        "endMs": 2608,
+        "timestampMs": 2168,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " كل",
+        "startMs": 2608,
+        "endMs": 2932,
+        "timestampMs": 2608,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " شروة؟!",
+        "startMs": 2932,
+        "endMs": 3928,
+        "timestampMs": 2932,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "في",
+        "startMs": 4140,
+        "endMs": 4462,
+        "timestampMs": 4140,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 4462,
+        "endMs": 5473,
+        "timestampMs": 4462,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " قول",
+        "startMs": 5473,
+        "endMs": 5725,
+        "timestampMs": 5473,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " جملتك",
+        "startMs": 5725,
+        "endMs": 6275,
+        "timestampMs": 5725,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بالمايك",
+        "startMs": 6275,
+        "endMs": 7230,
+        "timestampMs": 6275,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بيفهم",
+        "startMs": 7230,
+        "endMs": 7899,
+        "timestampMs": 7230,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " المبلغ",
+        "startMs": 7899,
+        "endMs": 8543,
+        "timestampMs": 7899,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " والمكان",
+        "startMs": 8543,
+        "endMs": 9215,
+        "timestampMs": 8543,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " ومزاجك",
+        "startMs": 9215,
+        "endMs": 9869,
+        "timestampMs": 9215,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " في",
+        "startMs": 9869,
+        "endMs": 10076,
+        "timestampMs": 9869,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " ثانية!",
+        "startMs": 10076,
+        "endMs": 11330,
+        "timestampMs": 10076,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "التزام",
+        "startMs": 11733,
+        "endMs": 12290,
+        "timestampMs": 11733,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " من",
+        "startMs": 12290,
+        "endMs": 12439,
+        "timestampMs": 12290,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " غير",
+        "startMs": 12439,
+        "endMs": 12604,
+        "timestampMs": 12439,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " مجهود..",
+        "startMs": 12604,
+        "endMs": 13223,
+        "timestampMs": 12604,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " حمل",
+        "startMs": 13223,
+        "endMs": 13664,
+        "timestampMs": 13223,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 13664,
+        "endMs": 14168,
+        "timestampMs": 13664,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 14168,
+        "endMs": 14820,
+        "timestampMs": 14168,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " من",
+        "startMs": 14820,
+        "endMs": 14971,
+        "timestampMs": 14820,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 14971,
+        "endMs": 16023,
+        "timestampMs": 14971,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      }
+    ]
+  },
+  {
+    "id": "SF-13",
+    "compId": "SaveFix-Dec07-Shopping57Leak",
+    "date": "2026-12-07",
+    "titleAr": "٥٧٪ من مرتبك رايح شوبينج وإنت فاكر إنك بتحوش!",
+    "hookType": "hf",
+    "hookSrc": "savefix/hf_hooks/hf_13_receipt_unroll.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_emerald_grid.mp4",
+    "voiceMode": "duo",
+    "accent": "#00ffa3",
+    "screenA": "savefix/app_v2/spending_donut.jpg",
+    "screenB": "savefix/app_v2/smart_insights.jpg",
+    "spotlightA": {
+      "topPct": 11,
+      "heightPct": 28,
+      "label": "5,210 EGP • SHOPPING 57%"
+    },
+    "spotlightB": {
+      "topPct": 68,
+      "heightPct": 24,
+      "label": "SAVE ~601 EGP/MONTH"
+    },
+    "tapB": {
+      "x": 50,
+      "y": 75
+    },
+    "headerTag": "SPENDING DONUT + HIDDEN SAVINGS",
+    "headerPre": "٥٧٪ شوبينج ",
+    "headerAccent": "من غير ما تحس!",
+    "pills": [
+      {
+        "label": "SPEND BREAKDOWN",
+        "value": "57% SHOPPING • 11% FOOD",
+        "color": "#38bdf8"
+      },
+      {
+        "label": "AI OPPORTUNITY",
+        "value": "TRIM 20% = 601 EGP/MO",
+        "color": "#00ffa3"
+      }
+    ],
+    "ctaPre": "اعرف مرتبك بيطير فين.. ",
+    "pinnedComment": "أكبر بند بيسحب مرتبك في الدايرة إيه؟ الأكل، الشوبينج، ولا الخروجات؟ 🤔👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec07-Shopping57Leak.wav",
+    "durationSec": 20.9,
+    "durationFrames": 1254,
+    "sceneFrames": [
+      322,
+      280,
+      379,
+      273
+    ],
+    "captions": [
+      {
+        "text": "٤",
+        "startMs": 140,
+        "endMs": 636,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " طلبات",
+        "startMs": 636,
+        "endMs": 1290,
+        "timestampMs": 636,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " صغيرين",
+        "startMs": 1290,
+        "endMs": 1986,
+        "timestampMs": 1290,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " طلعوا",
+        "startMs": 1986,
+        "endMs": 2686,
+        "timestampMs": 1986,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " ٥,٢١٠",
+        "startMs": 2686,
+        "endMs": 3378,
+        "timestampMs": 2686,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " جنيه",
+        "startMs": 3378,
+        "endMs": 3948,
+        "timestampMs": 3378,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " آخر",
+        "startMs": 3948,
+        "endMs": 4281,
+        "timestampMs": 3948,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " الشهر!",
+        "startMs": 4281,
+        "endMs": 5260,
+        "timestampMs": 4281,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": "٥٧٪",
+        "startMs": 5507,
+        "endMs": 6076,
+        "timestampMs": 5507,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " شوبينج",
+        "startMs": 6076,
+        "endMs": 6953,
+        "timestampMs": 6076,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " وإنت",
+        "startMs": 6953,
+        "endMs": 7492,
+        "timestampMs": 6953,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " فاكر",
+        "startMs": 7492,
+        "endMs": 8024,
+        "timestampMs": 7492,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " نفسك",
+        "startMs": 8024,
+        "endMs": 8629,
+        "timestampMs": 8024,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بتحوش؟!",
+        "startMs": 8629,
+        "endMs": 9897,
+        "timestampMs": 8629,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "SaveFix",
+        "startMs": 10133,
+        "endMs": 11138,
+        "timestampMs": 10133,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " وراني",
+        "startMs": 11138,
+        "endMs": 11789,
+        "timestampMs": 11138,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " توفير",
+        "startMs": 11789,
+        "endMs": 12485,
+        "timestampMs": 11789,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " ٦٠١",
+        "startMs": 12485,
+        "endMs": 12961,
+        "timestampMs": 12485,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " جنيه",
+        "startMs": 12961,
+        "endMs": 13429,
+        "timestampMs": 12961,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " شهريًا",
+        "startMs": 13429,
+        "endMs": 14273,
+        "timestampMs": 13429,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " من",
+        "startMs": 14273,
+        "endMs": 14611,
+        "timestampMs": 14273,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " غير",
+        "startMs": 14611,
+        "endMs": 14987,
+        "timestampMs": 14611,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " تضحية!",
+        "startMs": 14987,
+        "endMs": 16083,
+        "timestampMs": 14987,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": "شوف",
+        "startMs": 16450,
+        "endMs": 16688,
+        "timestampMs": 16450,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " خريطة",
+        "startMs": 16688,
+        "endMs": 17111,
+        "timestampMs": 16688,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " صرفك..",
+        "startMs": 17111,
+        "endMs": 18001,
+        "timestampMs": 17111,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " حمل",
+        "startMs": 18001,
+        "endMs": 18161,
+        "timestampMs": 18001,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 18161,
+        "endMs": 18716,
+        "timestampMs": 18161,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 18716,
+        "endMs": 19256,
+        "timestampMs": 18716,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " من",
+        "startMs": 19256,
+        "endMs": 19397,
+        "timestampMs": 19256,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 19397,
+        "endMs": 20440,
+        "timestampMs": 19397,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      }
+    ]
+  },
+  {
+    "id": "SF-14",
+    "compId": "SaveFix-Dec08-ZeroPercentGrowth",
+    "date": "2026-12-08",
+    "titleAr": "صدمة: ٠٪ من فلوسك بتبني مستقبلك!",
+    "hookType": "hf",
+    "hookSrc": "savefix/hf_hooks/hf_14_light_split.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_cyan_gold.mp4",
+    "voiceMode": "ashraf",
+    "accent": "#a855f7",
+    "screenA": "savefix/app/money_energy.png",
+    "screenB": "savefix/app/life_index.png",
+    "spotlightA": {
+      "topPct": 16,
+      "heightPct": 34,
+      "label": "0% BUILDING YOUR FUTURE!"
+    },
+    "spotlightB": {
+      "topPct": 11,
+      "heightPct": 38,
+      "label": "LIFE SCORE METER"
+    },
+    "tapB": {
+      "x": 50,
+      "y": 32
+    },
+    "headerTag": "MONEY ENERGY 4-WAY SPLIT",
+    "headerPre": "كام٪ من فلوسك ",
+    "headerAccent": "بيبني مستقبلك؟",
+    "pills": [
+      {
+        "label": "MONEY SPLIT",
+        "value": "40% SURVIVAL • 59% PLEASURE",
+        "color": "#fb7185"
+      },
+      {
+        "label": "FUTURE GROWTH",
+        "value": "MOVE FROM 0% TO +20%",
+        "color": "#00ffa3"
+      }
+    ],
+    "ctaPre": "حوّل تعبك لبناء مستقبلك.. ",
+    "pinnedComment": "لو قسمت دخلك ٤ خانات.. بتحوش كام في المية للمستقبل فعليًا؟ 💬👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec08-ZeroPercentGrowth.wav",
+    "durationSec": 15.133333333333333,
+    "durationFrames": 908,
+    "sceneFrames": [
+      325,
+      172,
+      171,
+      240
+    ],
+    "captions": [
+      {
+        "text": "٤٠٪",
+        "startMs": 140,
+        "endMs": 445,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " أساسيات..",
+        "startMs": 445,
+        "endMs": 1839,
+        "timestampMs": 445,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " ٥٩٪",
+        "startMs": 1839,
+        "endMs": 2182,
+        "timestampMs": 1839,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " متعة..",
+        "startMs": 2182,
+        "endMs": 3108,
+        "timestampMs": 2182,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " و٠٪",
+        "startMs": 3108,
+        "endMs": 3589,
+        "timestampMs": 3108,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " لبناء",
+        "startMs": 3589,
+        "endMs": 4160,
+        "timestampMs": 3589,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " مستقبلك!",
+        "startMs": 4160,
+        "endMs": 5310,
+        "timestampMs": 4160,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": "Money Energy",
+        "startMs": 5557,
+        "endMs": 6666,
+        "timestampMs": 5557,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " في",
+        "startMs": 6666,
+        "endMs": 6953,
+        "timestampMs": 6666,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 6953,
+        "endMs": 7601,
+        "timestampMs": 6953,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " بتكشفلك",
+        "startMs": 7601,
+        "endMs": 8135,
+        "timestampMs": 7601,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " نسبة",
+        "startMs": 8135,
+        "endMs": 8560,
+        "timestampMs": 8135,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " النمو",
+        "startMs": 8560,
+        "endMs": 8984,
+        "timestampMs": 8560,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " وتربطها",
+        "startMs": 8984,
+        "endMs": 9643,
+        "timestampMs": 8984,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " بتقييم",
+        "startMs": 9643,
+        "endMs": 10225,
+        "timestampMs": 9643,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " حياتك!",
+        "startMs": 10225,
+        "endMs": 10837,
+        "timestampMs": 10225,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": "ابدأ",
+        "startMs": 11233,
+        "endMs": 11473,
+        "timestampMs": 11233,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " تبني",
+        "startMs": 11473,
+        "endMs": 11665,
+        "timestampMs": 11473,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " مستقبلك..",
+        "startMs": 11665,
+        "endMs": 12416,
+        "timestampMs": 11665,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " حمل",
+        "startMs": 12416,
+        "endMs": 12654,
+        "timestampMs": 12416,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 12654,
+        "endMs": 13038,
+        "timestampMs": 12654,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 13038,
+        "endMs": 13487,
+        "timestampMs": 13038,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " من",
+        "startMs": 13487,
+        "endMs": 13597,
+        "timestampMs": 13487,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 13597,
+        "endMs": 14513,
+        "timestampMs": 13597,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      }
+    ]
+  },
+  {
+    "id": "SF-15",
+    "compId": "SaveFix-Dec09-PrivacyCloudOff",
+    "date": "2026-12-09",
+    "titleAr": "خايف تربط تطبيق مالي بحساباتك؟ شوف الأمان الكامل!",
+    "hookType": "flow",
+    "hookSrc": "savefix/flow/clean/promo_hero_clean_60fps.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_slate_architect.mp4",
+    "voiceMode": "ghozlan",
+    "accent": "#00f2fe",
+    "screenA": "savefix/app_v2/on_device_ai_clean.jpg",
+    "screenB": "savefix/app_v2/multi_currency.jpg",
+    "spotlightA": {
+      "topPct": 44,
+      "heightPct": 22,
+      "label": "CLOUD INTELLIGENCE: OFF"
+    },
+    "spotlightB": {
+      "topPct": 68,
+      "heightPct": 26,
+      "label": "LOCAL-FIRST ENCRYPTED"
+    },
+    "tapB": {
+      "x": 82,
+      "y": 72
+    },
+    "headerTag": "100% LOCAL-FIRST PRIVACY VAULT",
+    "headerPre": "بياناتك ",
+    "headerAccent": "مبتخرجش بره جهازك!",
+    "pills": [
+      {
+        "label": "CLOUD SYNC",
+        "value": "OFF BY DEFAULT • LOCAL AI",
+        "color": "#00ffa3"
+      },
+      {
+        "label": "SECURITY",
+        "value": "BIOMETRIC + SCREEN HIDE",
+        "color": "#00f2fe"
+      }
+    ],
+    "ctaPre": "ذكاء حقيقي مع أمان كامل.. ",
+    "pinnedComment": "أهم حاجة في تطبيقات المصاريف عندك: التصميم ولا إن بياناتك متتبعش لحد؟ 🔒👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec09-PrivacyCloudOff.wav",
+    "durationSec": 16.75,
+    "durationFrames": 1005,
+    "sceneFrames": [
+      269,
+      218,
+      219,
+      299
+    ],
+    "captions": [
+      {
+        "text": "خايف",
+        "startMs": 140,
+        "endMs": 526,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " تطبيق",
+        "startMs": 526,
+        "endMs": 1179,
+        "timestampMs": 526,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " مالي",
+        "startMs": 1179,
+        "endMs": 1570,
+        "timestampMs": 1179,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " يرفع",
+        "startMs": 1570,
+        "endMs": 2009,
+        "timestampMs": 1570,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بياناتك",
+        "startMs": 2009,
+        "endMs": 2805,
+        "timestampMs": 2009,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " لسيرفرات",
+        "startMs": 2805,
+        "endMs": 3670,
+        "timestampMs": 2805,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بره؟!",
+        "startMs": 3670,
+        "endMs": 4380,
+        "timestampMs": 3670,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "SaveFix",
+        "startMs": 4623,
+        "endMs": 5664,
+        "timestampMs": 4623,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " مشفر",
+        "startMs": 5664,
+        "endMs": 5973,
+        "timestampMs": 5664,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " أوفلاين",
+        "startMs": 5973,
+        "endMs": 6607,
+        "timestampMs": 5973,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بالكامل",
+        "startMs": 6607,
+        "endMs": 7615,
+        "timestampMs": 6607,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " على",
+        "startMs": 7615,
+        "endMs": 8331,
+        "timestampMs": 7615,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " جهازك",
+        "startMs": 8331,
+        "endMs": 8996,
+        "timestampMs": 8331,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " مع",
+        "startMs": 8996,
+        "endMs": 9382,
+        "timestampMs": 8996,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " قفل",
+        "startMs": 9382,
+        "endMs": 9902,
+        "timestampMs": 9382,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " البصمة!",
+        "startMs": 9902,
+        "endMs": 11473,
+        "timestampMs": 9902,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "عقلك",
+        "startMs": 11867,
+        "endMs": 12184,
+        "timestampMs": 11867,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " ملكك",
+        "startMs": 12184,
+        "endMs": 12503,
+        "timestampMs": 12184,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " لوحدك..",
+        "startMs": 12503,
+        "endMs": 13040,
+        "timestampMs": 12503,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " حمل",
+        "startMs": 13040,
+        "endMs": 13368,
+        "timestampMs": 13040,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 13368,
+        "endMs": 14148,
+        "timestampMs": 13368,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 14148,
+        "endMs": 14872,
+        "timestampMs": 14148,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " من",
+        "startMs": 14872,
+        "endMs": 15105,
+        "timestampMs": 14872,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 15105,
+        "endMs": 16287,
+        "timestampMs": 15105,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      }
+    ]
+  },
+  {
+    "id": "SF-16",
+    "compId": "SaveFix-Dec10-FocusLockRule80",
+    "date": "2026-12-10",
+    "titleAr": "قانون الـ ٨٠٪: مفيش تيك توك غير لما تخلص عاداتك!",
+    "hookType": "hf",
+    "hookSrc": "savefix/hf_hooks/hf_16_clock_flip.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_emerald_grid.mp4",
+    "voiceMode": "duo",
+    "accent": "#00ffa3",
+    "screenA": "savefix/app_v2/focus_lock_80.jpg",
+    "screenB": "savefix/app_v2/habits_obsidian.jpg",
+    "spotlightA": {
+      "topPct": 28,
+      "heightPct": 20,
+      "label": "80% OF TODAY'S HABITS"
+    },
+    "spotlightB": {
+      "topPct": 48,
+      "heightPct": 34,
+      "label": "DAILY HABITS CHECKLIST"
+    },
+    "tapB": {
+      "x": 18,
+      "y": 53
+    },
+    "headerTag": "80% HABIT FOCUS LOCK",
+    "headerPre": "مفيش سوشيال ",
+    "headerAccent": "قبل الـ ٨٠٪ عادات!",
+    "pills": [
+      {
+        "label": "HARD GATE",
+        "value": "80% HABITS UNLOCK APPS",
+        "color": "#00ffa3"
+      },
+      {
+        "label": "EMERGENCY PASS",
+        "value": "5 / 10 / 15 / 30 MIN LIMIT",
+        "color": "#fbbf24"
+      }
+    ],
+    "ctaPre": "استرد تركيزك غصب عن التشتيت.. ",
+    "pinnedComment": "لو ريلز اتقفلت عليك لحد ما تذاكر أو تتمرن.. هتنجز كام حاجة في يومك؟ 🔒👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec10-FocusLockRule80.wav",
+    "durationSec": 18.283333333333335,
+    "durationFrames": 1097,
+    "sceneFrames": [
+      240,
+      215,
+      215,
+      427
+    ],
+    "captions": [
+      {
+        "text": "كل",
+        "startMs": 140,
+        "endMs": 281,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " يوم",
+        "startMs": 281,
+        "endMs": 482,
+        "timestampMs": 281,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " أقول",
+        "startMs": 482,
+        "endMs": 752,
+        "timestampMs": 482,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " هبدأ",
+        "startMs": 752,
+        "endMs": 1066,
+        "timestampMs": 752,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " بكرة..",
+        "startMs": 1066,
+        "endMs": 1892,
+        "timestampMs": 1066,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " وأفتح",
+        "startMs": 1892,
+        "endMs": 2425,
+        "timestampMs": 1892,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " ريلز",
+        "startMs": 2425,
+        "endMs": 2743,
+        "timestampMs": 2425,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " ساعتين!",
+        "startMs": 2743,
+        "endMs": 3540,
+        "timestampMs": 2743,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": "Focus Lock",
+        "startMs": 4140,
+        "endMs": 5861,
+        "timestampMs": 4140,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " في",
+        "startMs": 5861,
+        "endMs": 6164,
+        "timestampMs": 5861,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 6164,
+        "endMs": 7310,
+        "timestampMs": 6164,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بيقفل",
+        "startMs": 7310,
+        "endMs": 7979,
+        "timestampMs": 7310,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " التشتيت",
+        "startMs": 7979,
+        "endMs": 8784,
+        "timestampMs": 7979,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " لحد",
+        "startMs": 8784,
+        "endMs": 9165,
+        "timestampMs": 8784,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " ٨٠٪",
+        "startMs": 9165,
+        "endMs": 9436,
+        "timestampMs": 9165,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " من",
+        "startMs": 9436,
+        "endMs": 9716,
+        "timestampMs": 9436,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " عاداتك!",
+        "startMs": 9716,
+        "endMs": 10870,
+        "timestampMs": 9716,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "وفيه",
+        "startMs": 11267,
+        "endMs": 11814,
+        "timestampMs": 11267,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " Emergency Pass",
+        "startMs": 11814,
+        "endMs": 13313,
+        "timestampMs": 11814,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " بسبب..",
+        "startMs": 13313,
+        "endMs": 14216,
+        "timestampMs": 13313,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " حمل",
+        "startMs": 14216,
+        "endMs": 14536,
+        "timestampMs": 14216,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 14536,
+        "endMs": 15225,
+        "timestampMs": 14536,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 15225,
+        "endMs": 16000,
+        "timestampMs": 15225,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " من",
+        "startMs": 16000,
+        "endMs": 16278,
+        "timestampMs": 16000,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 16278,
+        "endMs": 17817,
+        "timestampMs": 16278,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      }
+    ]
+  },
+  {
+    "id": "SF-17",
+    "compId": "SaveFix-Dec11-Save601Challenge",
+    "date": "2026-12-11",
+    "titleAr": "وفّر ٦٠١ جنيه كل شهر من غير ما تلمس الأساسيات!",
+    "hookType": "hf",
+    "hookSrc": "savefix/hf_hooks/hf_17_payday_burn.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_garage_chrome.mp4",
+    "voiceMode": "tarek",
+    "accent": "#fbbf24",
+    "screenA": "savefix/app_v2/smart_insights.jpg",
+    "screenB": "savefix/app_v2/cockpit_burgundy.jpg",
+    "spotlightA": {
+      "topPct": 68,
+      "heightPct": 14,
+      "label": "TRIM 20% -> SAVE ~601 EGP"
+    },
+    "spotlightB": {
+      "topPct": 43,
+      "heightPct": 16,
+      "label": "2,627 EGP SUGGESTED SAVE"
+    },
+    "tapB": {
+      "x": 28,
+      "y": 48
+    },
+    "headerTag": "WEEKLY SAVINGS CHALLENGE",
+    "headerPre": "وفّر ",
+    "headerAccent": "٦٠١ جنيه كل شهر بسهولة",
+    "pills": [
+      {
+        "label": "SMART TRIM",
+        "value": "-20% DISCRETIONARY ONLY",
+        "color": "#00ffa3"
+      },
+      {
+        "label": "SUGGESTED GOAL",
+        "value": "2,627 EGP / MONTH (20%)",
+        "color": "#fbbf24"
+      }
+    ],
+    "ctaPre": "ابدأ تحدي التوفير الأسبوعي.. ",
+    "pinnedComment": "لو توفر معاك ٦٠٠ جنيه زيادة الشهر ده، هتعمل بيهم إيه؟ 💰👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec11-Save601Challenge.wav",
+    "durationSec": 17.083333333333332,
+    "durationFrames": 1025,
+    "sceneFrames": [
+      328,
+      209,
+      209,
+      279
+    ],
+    "captions": [
+      {
+        "text": "المرتب",
+        "startMs": 140,
+        "endMs": 1201,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " بيطير",
+        "startMs": 1201,
+        "endMs": 1934,
+        "timestampMs": 1201,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " قبل",
+        "startMs": 1934,
+        "endMs": 2425,
+        "timestampMs": 1934,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " نص",
+        "startMs": 2425,
+        "endMs": 2805,
+        "timestampMs": 2425,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " الشهر",
+        "startMs": 2805,
+        "endMs": 3684,
+        "timestampMs": 2805,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " ومش",
+        "startMs": 3684,
+        "endMs": 4043,
+        "timestampMs": 3684,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " عارف",
+        "startMs": 4043,
+        "endMs": 4569,
+        "timestampMs": 4043,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " تحوش؟!",
+        "startMs": 4569,
+        "endMs": 5360,
+        "timestampMs": 4569,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": "SaveFix",
+        "startMs": 5607,
+        "endMs": 6478,
+        "timestampMs": 5607,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " بيحلل",
+        "startMs": 6478,
+        "endMs": 7152,
+        "timestampMs": 6478,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " الكماليات",
+        "startMs": 7152,
+        "endMs": 8417,
+        "timestampMs": 7152,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " ويقترحلك",
+        "startMs": 8417,
+        "endMs": 9597,
+        "timestampMs": 8417,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " توفير",
+        "startMs": 9597,
+        "endMs": 10272,
+        "timestampMs": 9597,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " ٦٠١",
+        "startMs": 10272,
+        "endMs": 10590,
+        "timestampMs": 10272,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " جنيه",
+        "startMs": 10590,
+        "endMs": 11051,
+        "timestampMs": 10590,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " بسهولة!",
+        "startMs": 11051,
+        "endMs": 12127,
+        "timestampMs": 11051,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": "ابدأ",
+        "startMs": 12533,
+        "endMs": 12811,
+        "timestampMs": 12533,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " تحدي",
+        "startMs": 12811,
+        "endMs": 13132,
+        "timestampMs": 12811,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " التوفير..",
+        "startMs": 13132,
+        "endMs": 13932,
+        "timestampMs": 13132,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " حمل",
+        "startMs": 13932,
+        "endMs": 14314,
+        "timestampMs": 13932,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 14314,
+        "endMs": 14878,
+        "timestampMs": 14314,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 14878,
+        "endMs": 15421,
+        "timestampMs": 14878,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " من",
+        "startMs": 15421,
+        "endMs": 15557,
+        "timestampMs": 15421,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 15557,
+        "endMs": 16623,
+        "timestampMs": 15557,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      }
+    ]
+  },
+  {
+    "id": "SF-18",
+    "compId": "SaveFix-Dec12-TuesdayTrap",
+    "date": "2026-12-12",
+    "titleAr": "إيه أكتر يوم بتفلس فيه في الأسبوع؟ (٦٩٪ يوم التلات!)",
+    "hookType": "fisco",
+    "hookSrc": "savefix/fisco/fisco_hover_playful_left.gif",
+    "hookCardTop": "ذاكرة الفلوس كشفتك:",
+    "hookCardBig": "٦٩٪ من صرفك يوم التلات! 😳",
+    "stagePlate": "savefix/stage_plates/stage_burnout_radar.mp4",
+    "voiceMode": "ghozlan",
+    "accent": "#fb7185",
+    "screenA": "savefix/app/money_memory.png",
+    "screenB": "savefix/app_v2/anomalies.jpg",
+    "spotlightA": {
+      "topPct": 14,
+      "heightPct": 24,
+      "label": "TUESDAY: 69% OF SPEND"
+    },
+    "spotlightB": {
+      "topPct": 41,
+      "heightPct": 22,
+      "label": "BIGGEST SPLURGE MONITOR"
+    },
+    "tapB": {
+      "x": 50,
+      "y": 54
+    },
+    "headerTag": "MONEY MEMORY PATTERN AI",
+    "headerPre": "اعرف اليوم ",
+    "headerAccent": "اللي بيسحب جيبك!",
+    "pills": [
+      {
+        "label": "PEAK DRAIN DAY",
+        "value": "TUESDAY: 69% CLUSTER",
+        "color": "#fb7185"
+      },
+      {
+        "label": "MONTH PHASE",
+        "value": "END OF MONTH: 67%",
+        "color": "#a855f7"
+      }
+    ],
+    "ctaPre": "ذاكرة مالية تفضح كل تسريب.. ",
+    "pinnedComment": "إنت كمان عندك يوم معين في الأسبوع بتصرف فيه قد الأسبوع كله؟ إيه هو؟ 📅👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec12-TuesdayTrap.wav",
+    "durationSec": 16.466666666666665,
+    "durationFrames": 988,
+    "sceneFrames": [
+      313,
+      200,
+      201,
+      274
+    ],
+    "captions": [
+      {
+        "text": "أكتر",
+        "startMs": 140,
+        "endMs": 984,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " يوم",
+        "startMs": 984,
+        "endMs": 1559,
+        "timestampMs": 984,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " محفظتك",
+        "startMs": 1559,
+        "endMs": 2604,
+        "timestampMs": 1559,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بتتفرم",
+        "startMs": 2604,
+        "endMs": 3705,
+        "timestampMs": 2604,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " فيه",
+        "startMs": 3705,
+        "endMs": 4096,
+        "timestampMs": 3705,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " إيه؟!",
+        "startMs": 4096,
+        "endMs": 5110,
+        "timestampMs": 4096,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "Money Memory",
+        "startMs": 5357,
+        "endMs": 7043,
+        "timestampMs": 5357,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " في",
+        "startMs": 7043,
+        "endMs": 7403,
+        "timestampMs": 7043,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 7403,
+        "endMs": 8439,
+        "timestampMs": 7403,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بتكشف",
+        "startMs": 8439,
+        "endMs": 8978,
+        "timestampMs": 8439,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " يوم",
+        "startMs": 8978,
+        "endMs": 9393,
+        "timestampMs": 8978,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " الذروة",
+        "startMs": 9393,
+        "endMs": 9922,
+        "timestampMs": 9393,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " ٦٩٪",
+        "startMs": 9922,
+        "endMs": 10238,
+        "timestampMs": 9922,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " وأكبر",
+        "startMs": 10238,
+        "endMs": 10835,
+        "timestampMs": 10238,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " صرف!",
+        "startMs": 10835,
+        "endMs": 11607,
+        "timestampMs": 10835,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "امسك",
+        "startMs": 12000,
+        "endMs": 12359,
+        "timestampMs": 12000,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " النمط",
+        "startMs": 12359,
+        "endMs": 12678,
+        "timestampMs": 12359,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " ووقفه..",
+        "startMs": 12678,
+        "endMs": 13537,
+        "timestampMs": 12678,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " حمل",
+        "startMs": 13537,
+        "endMs": 13743,
+        "timestampMs": 13537,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 13743,
+        "endMs": 14359,
+        "timestampMs": 13743,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 14359,
+        "endMs": 14878,
+        "timestampMs": 14359,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " من",
+        "startMs": 14878,
+        "endMs": 15018,
+        "timestampMs": 14878,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 15018,
+        "endMs": 16010,
+        "timestampMs": 15018,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      }
+    ]
+  },
+  {
+    "id": "SF-19",
+    "compId": "SaveFix-Dec13-SayNoRefusal",
+    "date": "2026-12-13",
+    "titleAr": "صاحبك عزمك وأنت فاضي أو مضغوط؟ محرك الرفض الذكي!",
+    "hookType": "hf",
+    "hookSrc": "savefix/hf_hooks/hf_19_whatsapp_invite.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_emerald_grid.mp4",
+    "voiceMode": "duo",
+    "accent": "#00ffa3",
+    "screenA": "savefix/app/say_no_engine.png",
+    "screenB": "savefix/app_v2/burnout_risk.jpg",
+    "spotlightA": {
+      "topPct": 44,
+      "heightPct": 30,
+      "label": "GRACEFUL DECLINE ENGINE"
+    },
+    "spotlightB": {
+      "topPct": 35,
+      "heightPct": 21,
+      "label": "ENERGY 63% • PROTECT IT"
+    },
+    "tapB": {
+      "x": 50,
+      "y": 44
+    },
+    "headerTag": "THE SAY-NO ENGINE • BOUNDARIES",
+    "headerPre": "اعتذار شيك ",
+    "headerAccent": "يحمي وقتك وفلوسك!",
+    "pills": [
+      {
+        "label": "CONTEXTS",
+        "value": "SOCIAL • WORK • FINANCIAL",
+        "color": "#00f2fe"
+      },
+      {
+        "label": "1-TAP DRAFT",
+        "value": "POLITE FIRM DECLINE",
+        "color": "#00ffa3"
+      }
+    ],
+    "ctaPre": "تعلّم تقول لأ بذوق وذكاء.. ",
+    "pinnedComment": "بتعرف تعتذر لما وقتك وميزانيتك ميزودوش خروجة، ولا بتتحرج وتدفع التمن؟ 😅👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec13-SayNoRefusal.wav",
+    "durationSec": 15.3,
+    "durationFrames": 918,
+    "sceneFrames": [
+      240,
+      206,
+      205,
+      267
+    ],
+    "captions": [
+      {
+        "text": "مش",
+        "startMs": 140,
+        "endMs": 363,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " عارف",
+        "startMs": 363,
+        "endMs": 738,
+        "timestampMs": 363,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " أقول",
+        "startMs": 738,
+        "endMs": 1144,
+        "timestampMs": 738,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " لأ",
+        "startMs": 1144,
+        "endMs": 1406,
+        "timestampMs": 1144,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " على",
+        "startMs": 1406,
+        "endMs": 1730,
+        "timestampMs": 1406,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " خروجة",
+        "startMs": 1730,
+        "endMs": 2279,
+        "timestampMs": 1730,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " هتخلص",
+        "startMs": 2279,
+        "endMs": 2862,
+        "timestampMs": 2279,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " ميزانيتي!",
+        "startMs": 2862,
+        "endMs": 3924,
+        "timestampMs": 2862,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": "The Say-No Engine",
+        "startMs": 4140,
+        "endMs": 5957,
+        "timestampMs": 4140,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " في",
+        "startMs": 5957,
+        "endMs": 6317,
+        "timestampMs": 5957,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 6317,
+        "endMs": 7111,
+        "timestampMs": 6317,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بيكتبلك",
+        "startMs": 7111,
+        "endMs": 7857,
+        "timestampMs": 7111,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " اعتذار",
+        "startMs": 7857,
+        "endMs": 8506,
+        "timestampMs": 7857,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " شيك",
+        "startMs": 8506,
+        "endMs": 8924,
+        "timestampMs": 8506,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " يحمي",
+        "startMs": 8924,
+        "endMs": 9251,
+        "timestampMs": 8924,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " ميزانيتك!",
+        "startMs": 9251,
+        "endMs": 10550,
+        "timestampMs": 9251,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "من",
+        "startMs": 10950,
+        "endMs": 11159,
+        "timestampMs": 10950,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " غير",
+        "startMs": 11159,
+        "endMs": 11367,
+        "timestampMs": 11159,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " إحراج..",
+        "startMs": 11367,
+        "endMs": 11999,
+        "timestampMs": 11367,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " حمل",
+        "startMs": 11999,
+        "endMs": 12252,
+        "timestampMs": 11999,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 12252,
+        "endMs": 12897,
+        "timestampMs": 12252,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 12897,
+        "endMs": 13407,
+        "timestampMs": 12897,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " من",
+        "startMs": 13407,
+        "endMs": 13650,
+        "timestampMs": 13407,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 13650,
+        "endMs": 14840,
+        "timestampMs": 13650,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      }
+    ]
+  },
+  {
+    "id": "SF-20",
+    "compId": "SaveFix-Dec14-SevenCurrencies",
+    "date": "2026-12-14",
+    "titleAr": "بتقبض بالدولار أو الريال وبتصرف بالجنيه؟",
+    "hookType": "flow",
+    "hookSrc": "savefix/flow/clean/promo_hero_clean_60fps.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_slate_architect.mp4",
+    "voiceMode": "ashraf",
+    "accent": "#fbbf24",
+    "screenA": "savefix/app_v2/multi_currency.jpg",
+    "screenB": "savefix/app_v2/cockpit_burgundy.jpg",
+    "spotlightA": {
+      "topPct": 22,
+      "heightPct": 45,
+      "label": "EGP • USD • EUR • SAR • AED"
+    },
+    "spotlightB": {
+      "topPct": 16,
+      "heightPct": 34,
+      "label": "REAL NET BALANCE"
+    },
+    "tapB": {
+      "x": 50,
+      "y": 32
+    },
+    "headerTag": "7 GLOBAL CURRENCIES • ONE VAULT",
+    "headerPre": "دولار، ريال، درهم ",
+    "headerAccent": "وجنيه في حساب واحد!",
+    "pills": [
+      {
+        "label": "FREELANCER READY",
+        "value": "EGP • USD • EUR • SAR • AED",
+        "color": "#fbbf24"
+      },
+      {
+        "label": "LIVE COCKPIT",
+        "value": "INCOME + COMMITMENTS",
+        "color": "#00f2fe"
+      }
+    ],
+    "ctaPre": "سواء في مصر أو بره.. ",
+    "pinnedComment": "اللي بيشتغل فريلانسر بالدولار أو مسافر الخليج: أسهل عملة تتابع بيها مصاريفك إيه؟ 🌍👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec14-SevenCurrencies.wav",
+    "durationSec": 14.266666666666667,
+    "durationFrames": 856,
+    "sceneFrames": [
+      240,
+      169,
+      169,
+      278
+    ],
+    "captions": [
+      {
+        "text": "بتقبض",
+        "startMs": 140,
+        "endMs": 660,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " بالدولار",
+        "startMs": 660,
+        "endMs": 1345,
+        "timestampMs": 660,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " أو",
+        "startMs": 1345,
+        "endMs": 1633,
+        "timestampMs": 1345,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " الريال",
+        "startMs": 1633,
+        "endMs": 2226,
+        "timestampMs": 1633,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " وبتصرف",
+        "startMs": 2226,
+        "endMs": 2879,
+        "timestampMs": 2226,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " بالجنيه؟!",
+        "startMs": 2879,
+        "endMs": 3922,
+        "timestampMs": 2879,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": "SaveFix",
+        "startMs": 4140,
+        "endMs": 4949,
+        "timestampMs": 4140,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " بيدعم",
+        "startMs": 4949,
+        "endMs": 5471,
+        "timestampMs": 4949,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " ٧",
+        "startMs": 5471,
+        "endMs": 5749,
+        "timestampMs": 5471,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " عملات",
+        "startMs": 5749,
+        "endMs": 6336,
+        "timestampMs": 5749,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " في",
+        "startMs": 6336,
+        "endMs": 6678,
+        "timestampMs": 6336,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " لوحة",
+        "startMs": 6678,
+        "endMs": 7207,
+        "timestampMs": 6678,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " تحكم",
+        "startMs": 7207,
+        "endMs": 7779,
+        "timestampMs": 7207,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " واحدة",
+        "startMs": 7779,
+        "endMs": 8396,
+        "timestampMs": 7779,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " ذكية!",
+        "startMs": 8396,
+        "endMs": 9340,
+        "timestampMs": 8396,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": "مثالي",
+        "startMs": 9733,
+        "endMs": 10024,
+        "timestampMs": 9733,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " للمغترب",
+        "startMs": 10024,
+        "endMs": 10320,
+        "timestampMs": 10024,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " والفريلانسر..",
+        "startMs": 10320,
+        "endMs": 11347,
+        "timestampMs": 10320,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " حمل",
+        "startMs": 11347,
+        "endMs": 11651,
+        "timestampMs": 11347,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 11651,
+        "endMs": 12133,
+        "timestampMs": 11651,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 12133,
+        "endMs": 12550,
+        "timestampMs": 12133,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " من",
+        "startMs": 12550,
+        "endMs": 12743,
+        "timestampMs": 12550,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 12743,
+        "endMs": 13803,
+        "timestampMs": 12743,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      }
+    ]
+  },
+  {
+    "id": "SF-21",
+    "compId": "SaveFix-Dec15-MidMonthSurvival",
+    "date": "2026-12-15",
+    "titleAr": "إحنا في نص الشهر.. مرتبك هيكمل ولا رايح لعجز؟",
+    "hookType": "hf",
+    "hookSrc": "savefix/hf_hooks/hf_21_midmonth_radar.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_burnout_radar.mp4",
+    "voiceMode": "duo",
+    "accent": "#fb7185",
+    "screenA": "savefix/app_v2/cashflow_forecast.jpg",
+    "screenB": "savefix/app_v2/smart_budget.jpg",
+    "spotlightA": {
+      "topPct": 50,
+      "heightPct": 27,
+      "label": "BURN 336/DAY -> 6,554 EGP"
+    },
+    "spotlightB": {
+      "topPct": 21,
+      "heightPct": 16,
+      "label": "SMART BUDGET CAPS"
+    },
+    "tapB": {
+      "x": 38,
+      "y": 29
+    },
+    "headerTag": "MID-MONTH CASH FLOW FORECAST",
+    "headerPre": "معدل حرقك ٣٣٦/يوم ",
+    "headerAccent": "هتكمّل الشهر إزاي؟",
+    "pills": [
+      {
+        "label": "DAILY BURN RATE",
+        "value": "336 EGP / DAY TRACKED",
+        "color": "#fb7185"
+      },
+      {
+        "label": "AUTO FIX",
+        "value": "1-TAP BUDGET REALIGNMENT",
+        "color": "#fbbf24"
+      }
+    ],
+    "ctaPre": "الحق باقي الشهر من دلوقتي.. ",
+    "pinnedComment": "النهاردة نص الشهر.. باقي معاك كام في المية من المرتب بصراحة؟ 😅👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec15-MidMonthSurvival.wav",
+    "durationSec": 18.2,
+    "durationFrames": 1092,
+    "sceneFrames": [
+      322,
+      232,
+      232,
+      306
+    ],
+    "captions": [
+      {
+        "text": "إحنا",
+        "startMs": 140,
+        "endMs": 842,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " في",
+        "startMs": 842,
+        "endMs": 1055,
+        "timestampMs": 842,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " نص",
+        "startMs": 1055,
+        "endMs": 1347,
+        "timestampMs": 1055,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " الشهر..",
+        "startMs": 1347,
+        "endMs": 2680,
+        "timestampMs": 1347,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " مرتبك",
+        "startMs": 2680,
+        "endMs": 3323,
+        "timestampMs": 2680,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " هيكمل",
+        "startMs": 3323,
+        "endMs": 3916,
+        "timestampMs": 3323,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " للتلاتين؟",
+        "startMs": 3916,
+        "endMs": 5270,
+        "timestampMs": 3916,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "SaveFix",
+        "startMs": 5507,
+        "endMs": 6807,
+        "timestampMs": 5507,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " حسبلي",
+        "startMs": 6807,
+        "endMs": 7886,
+        "timestampMs": 6807,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " معدل",
+        "startMs": 7886,
+        "endMs": 8435,
+        "timestampMs": 7886,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " الحرق",
+        "startMs": 8435,
+        "endMs": 9215,
+        "timestampMs": 8435,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " ٣٣٦",
+        "startMs": 9215,
+        "endMs": 9716,
+        "timestampMs": 9215,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " جنيه",
+        "startMs": 9716,
+        "endMs": 10314,
+        "timestampMs": 9716,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " وتوقع",
+        "startMs": 10314,
+        "endMs": 10974,
+        "timestampMs": 10314,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " نهاية",
+        "startMs": 10974,
+        "endMs": 11583,
+        "timestampMs": 10974,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " الشهر!",
+        "startMs": 11583,
+        "endMs": 12804,
+        "timestampMs": 11583,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": "عدل",
+        "startMs": 13200,
+        "endMs": 13454,
+        "timestampMs": 13200,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " الميزانية",
+        "startMs": 13454,
+        "endMs": 14114,
+        "timestampMs": 13454,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بضغطة..",
+        "startMs": 14114,
+        "endMs": 14745,
+        "timestampMs": 14114,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " حمل",
+        "startMs": 14745,
+        "endMs": 15240,
+        "timestampMs": 14745,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 15240,
+        "endMs": 15877,
+        "timestampMs": 15240,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 15877,
+        "endMs": 16532,
+        "timestampMs": 15877,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " من",
+        "startMs": 16532,
+        "endMs": 16681,
+        "timestampMs": 16532,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 16681,
+        "endMs": 17740,
+        "timestampMs": 16681,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      }
+    ]
+  },
+  {
+    "id": "SF-22",
+    "compId": "SaveFix-Dec16-LifeIndexScore",
+    "date": "2026-12-16",
+    "titleAr": "لو حياتك ليها درجة من ١٠٠.. كام نقطتك النهاردة؟",
+    "hookType": "hf",
+    "hookSrc": "savefix/hf_hooks/hf_22_life_score.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_cyan_gold.mp4",
+    "voiceMode": "ghozlan",
+    "accent": "#a855f7",
+    "screenA": "savefix/app/life_index.png",
+    "screenB": "savefix/app_v2/holistic_coach.jpg",
+    "spotlightA": {
+      "topPct": 11,
+      "heightPct": 39,
+      "label": "FINANCE + HABITS + FOCUS"
+    },
+    "spotlightB": {
+      "topPct": 17,
+      "heightPct": 24,
+      "label": "LIVE LIFE SIGNALS"
+    },
+    "tapB": {
+      "x": 50,
+      "y": 29
+    },
+    "headerTag": "LIFE INDEX • 30-DAY SCORE",
+    "headerPre": "كام نقطة حياتك ",
+    "headerAccent": "من ١٠٠ النهاردة؟",
+    "pills": [
+      {
+        "label": "UNIFIED SCORE",
+        "value": "FINANCE • HABITS • PRODUCTIVITY",
+        "color": "#a855f7"
+      },
+      {
+        "label": "30-DAY TREND",
+        "value": "SPOT DROPS BEFORE BURNOUT",
+        "color": "#00f2fe"
+      }
+    ],
+    "ctaPre": "ارفع سكور حياتك كل يوم.. ",
+    "pinnedComment": "لو قيمت نفسك النهاردة في الفلوس والعادات والتركيز، تدّي نفسك كام من ١٠٠؟ 🎯👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec16-LifeIndexScore.wav",
+    "durationSec": 17.0,
+    "durationFrames": 1020,
+    "sceneFrames": [
+      285,
+      216,
+      216,
+      303
+    ],
+    "captions": [
+      {
+        "text": "تفتكر",
+        "startMs": 140,
+        "endMs": 930,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " حياتك",
+        "startMs": 930,
+        "endMs": 1502,
+        "timestampMs": 930,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " تقييمها",
+        "startMs": 1502,
+        "endMs": 2152,
+        "timestampMs": 1502,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " كام",
+        "startMs": 2152,
+        "endMs": 2443,
+        "timestampMs": 2152,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " من",
+        "startMs": 2443,
+        "endMs": 2668,
+        "timestampMs": 2443,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " ١٠٠",
+        "startMs": 2668,
+        "endMs": 3033,
+        "timestampMs": 2668,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " النهاردة؟!",
+        "startMs": 3033,
+        "endMs": 4650,
+        "timestampMs": 3033,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "Life Index",
+        "startMs": 4890,
+        "endMs": 6136,
+        "timestampMs": 4890,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " في",
+        "startMs": 6136,
+        "endMs": 6639,
+        "timestampMs": 6136,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 6639,
+        "endMs": 7397,
+        "timestampMs": 6639,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بيجمع",
+        "startMs": 7397,
+        "endMs": 8164,
+        "timestampMs": 7397,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " فلوسك",
+        "startMs": 8164,
+        "endMs": 8885,
+        "timestampMs": 8164,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " وعاداتك",
+        "startMs": 8885,
+        "endMs": 9698,
+        "timestampMs": 8885,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " وتركيزك",
+        "startMs": 9698,
+        "endMs": 10423,
+        "timestampMs": 9698,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " من",
+        "startMs": 10423,
+        "endMs": 10728,
+        "timestampMs": 10423,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " ١٠٠!",
+        "startMs": 10728,
+        "endMs": 11650,
+        "timestampMs": 10728,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "حول",
+        "startMs": 12050,
+        "endMs": 12320,
+        "timestampMs": 12050,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " حياتك",
+        "startMs": 12320,
+        "endMs": 12702,
+        "timestampMs": 12320,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " لنجاح..",
+        "startMs": 12702,
+        "endMs": 13528,
+        "timestampMs": 12702,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " حمل",
+        "startMs": 13528,
+        "endMs": 13818,
+        "timestampMs": 13528,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 13818,
+        "endMs": 14405,
+        "timestampMs": 13818,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 14405,
+        "endMs": 15119,
+        "timestampMs": 14405,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " من",
+        "startMs": 15119,
+        "endMs": 15376,
+        "timestampMs": 15119,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 15376,
+        "endMs": 16540,
+        "timestampMs": 15376,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      }
+    ]
+  },
+  {
+    "id": "SF-23",
+    "compId": "SaveFix-Dec17-CoachSaveNow",
+    "date": "2026-12-17",
+    "titleAr": "الكوتش الذكي: حوّل ٢,٦٢٧ جنيه لحساب التوفير دلوقتي!",
+    "hookType": "flow",
+    "hookSrc": "savefix/flow/clean/sf07_cafe_clean_60fps.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_garage_chrome.mp4",
+    "voiceMode": "tarek",
+    "accent": "#00ffa3",
+    "screenA": "savefix/app_v2/holistic_coach.jpg",
+    "screenB": "savefix/app_v2/cockpit_burgundy.jpg",
+    "spotlightA": {
+      "topPct": 58,
+      "heightPct": 16,
+      "label": "TRANSFER 2,627 EGP RIGHT NOW"
+    },
+    "spotlightB": {
+      "topPct": 43,
+      "heightPct": 15,
+      "label": "20% TARGET SAVING"
+    },
+    "tapB": {
+      "x": 28,
+      "y": 48
+    },
+    "headerTag": "HOLISTIC AI SAVINGS COACH",
+    "headerPre": "متأجّلش لبكرة: ",
+    "headerAccent": "حوّل ٢,٦٢٧ جنيه دلوقتي!",
+    "pills": [
+      {
+        "label": "LIVE SIGNALS",
+        "value": "MOOD 4/5 • SLEEP GOOD • STRESS 12%",
+        "color": "#00ffa3"
+      },
+      {
+        "label": "INSTANT GAIN",
+        "value": "+15% BETTER POSITION",
+        "color": "#fbbf24"
+      }
+    ],
+    "ctaPre": "نصيحة بتكسبك في وقتها.. ",
+    "pinnedComment": "أكبر غلطة مالية: التحويش من اللي بيتبقى ولا إنك تعزل نسبة التوفير أول ما تقبض؟ 💡👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec17-CoachSaveNow.wav",
+    "durationSec": 15.733333333333333,
+    "durationFrames": 944,
+    "sceneFrames": [
+      279,
+      186,
+      187,
+      292
+    ],
+    "captions": [
+      {
+        "text": "التوفير",
+        "startMs": 140,
+        "endMs": 932,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " اللي",
+        "startMs": 932,
+        "endMs": 1326,
+        "timestampMs": 932,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " يتأجل",
+        "startMs": 1326,
+        "endMs": 1954,
+        "timestampMs": 1326,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " لآخر",
+        "startMs": 1954,
+        "endMs": 2282,
+        "timestampMs": 1954,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " الشهر",
+        "startMs": 2282,
+        "endMs": 2779,
+        "timestampMs": 2282,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " عمره",
+        "startMs": 2779,
+        "endMs": 3365,
+        "timestampMs": 2779,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " ما",
+        "startMs": 3365,
+        "endMs": 3628,
+        "timestampMs": 3365,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " بيتجمع!",
+        "startMs": 3628,
+        "endMs": 4550,
+        "timestampMs": 3628,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": "Holistic Coach",
+        "startMs": 4790,
+        "endMs": 6319,
+        "timestampMs": 4790,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " في",
+        "startMs": 6319,
+        "endMs": 6629,
+        "timestampMs": 6319,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 6629,
+        "endMs": 7407,
+        "timestampMs": 6629,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " بيقترحلك",
+        "startMs": 7407,
+        "endMs": 8275,
+        "timestampMs": 7407,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " تحويل",
+        "startMs": 8275,
+        "endMs": 8872,
+        "timestampMs": 8275,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " ٢,٦٢٧",
+        "startMs": 8872,
+        "endMs": 9268,
+        "timestampMs": 8872,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " جنيه",
+        "startMs": 9268,
+        "endMs": 9712,
+        "timestampMs": 9268,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " فوراً!",
+        "startMs": 9712,
+        "endMs": 10570,
+        "timestampMs": 9712,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": "ارفع",
+        "startMs": 10967,
+        "endMs": 11237,
+        "timestampMs": 10967,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " رصيدك",
+        "startMs": 11237,
+        "endMs": 11628,
+        "timestampMs": 11237,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " ١٥٪..",
+        "startMs": 11628,
+        "endMs": 12235,
+        "timestampMs": 11628,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " حمل",
+        "startMs": 12235,
+        "endMs": 12451,
+        "timestampMs": 12235,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 12451,
+        "endMs": 13255,
+        "timestampMs": 12451,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 13255,
+        "endMs": 13782,
+        "timestampMs": 13255,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " من",
+        "startMs": 13782,
+        "endMs": 14036,
+        "timestampMs": 13782,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 14036,
+        "endMs": 15277,
+        "timestampMs": 14036,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      }
+    ]
+  },
+  {
+    "id": "SF-24",
+    "compId": "SaveFix-Dec18-OccasionsSync",
+    "date": "2026-12-18",
+    "titleAr": "نسيان عيد ميلاد ماما أو مصاريف السفر؟",
+    "hookType": "fisco",
+    "hookSrc": "savefix/fisco/fisco_hover_front.gif",
+    "hookCardTop": "تنبيه المناسبات:",
+    "hookCardBig": "جهّزت ميزانية الهدايا والسفر؟ 🎁",
+    "stagePlate": "savefix/stage_plates/stage_slate_architect.mp4",
+    "voiceMode": "duo",
+    "accent": "#fb7185",
+    "screenA": "savefix/app_v2/upcoming_events.jpg",
+    "screenB": "savefix/app_v2/smart_budget.jpg",
+    "spotlightA": {
+      "topPct": 35,
+      "heightPct": 48,
+      "label": "ALEXANDRIA • MOM BIRTHDAY • DENTIST"
+    },
+    "spotlightB": {
+      "topPct": 11,
+      "heightPct": 10,
+      "label": "12,700 EGP RESERVED FOR GOALS"
+    },
+    "tapB": {
+      "x": 45,
+      "y": 29
+    },
+    "headerTag": "UPCOMING EVENTS + BUDGET RESERVE",
+    "headerPre": "احسب حساب ",
+    "headerAccent": "المناسبات قبل ما تفاجئك!",
+    "pills": [
+      {
+        "label": "CALENDAR READ-ONLY",
+        "value": "SYNC EVENTS SAFELY",
+        "color": "#fb7185"
+      },
+      {
+        "label": "GOAL RESERVE",
+        "value": "12,700 EGP RESERVED",
+        "color": "#fbbf24"
+      }
+    ],
+    "ctaPre": "مفاجآت جميلة من غير خربطة ميزانية.. ",
+    "pinnedComment": "أكتر مناسبة فاجأتك السنة دي وكسرت ميزانية الشهر إيه؟ 🎂✈️👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec18-OccasionsSync.wav",
+    "durationSec": 18.25,
+    "durationFrames": 1095,
+    "sceneFrames": [
+      358,
+      192,
+      193,
+      352
+    ],
+    "captions": [
+      {
+        "text": "الميزانية",
+        "startMs": 140,
+        "endMs": 1750,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " باظت",
+        "startMs": 1750,
+        "endMs": 2146,
+        "timestampMs": 1750,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " عشان",
+        "startMs": 2146,
+        "endMs": 2668,
+        "timestampMs": 2146,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " عيد",
+        "startMs": 2668,
+        "endMs": 3014,
+        "timestampMs": 2668,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " ميلاد",
+        "startMs": 3014,
+        "endMs": 3637,
+        "timestampMs": 3014,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " أو",
+        "startMs": 3637,
+        "endMs": 3858,
+        "timestampMs": 3637,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " دكتور",
+        "startMs": 3858,
+        "endMs": 4561,
+        "timestampMs": 3858,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " أو",
+        "startMs": 4561,
+        "endMs": 4853,
+        "timestampMs": 4561,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " سفرة؟",
+        "startMs": 4853,
+        "endMs": 5860,
+        "timestampMs": 4853,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "SaveFix",
+        "startMs": 6107,
+        "endMs": 6971,
+        "timestampMs": 6107,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " بيقرأ",
+        "startMs": 6971,
+        "endMs": 7544,
+        "timestampMs": 6971,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " مناسباتك",
+        "startMs": 7544,
+        "endMs": 8197,
+        "timestampMs": 7544,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " ويحجزلها",
+        "startMs": 8197,
+        "endMs": 9205,
+        "timestampMs": 8197,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " ميزانية",
+        "startMs": 9205,
+        "endMs": 10051,
+        "timestampMs": 9205,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " مستقلة",
+        "startMs": 10051,
+        "endMs": 10674,
+        "timestampMs": 10051,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " أوتوماتيك!",
+        "startMs": 10674,
+        "endMs": 12077,
+        "timestampMs": 10674,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": "اتمتع",
+        "startMs": 12483,
+        "endMs": 13091,
+        "timestampMs": 12483,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بالمناسبة",
+        "startMs": 13091,
+        "endMs": 13947,
+        "timestampMs": 13091,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بأمان..",
+        "startMs": 13947,
+        "endMs": 14815,
+        "timestampMs": 13947,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " حمل",
+        "startMs": 14815,
+        "endMs": 15003,
+        "timestampMs": 14815,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 15003,
+        "endMs": 15702,
+        "timestampMs": 15003,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 15702,
+        "endMs": 16384,
+        "timestampMs": 15702,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " من",
+        "startMs": 16384,
+        "endMs": 16630,
+        "timestampMs": 16384,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 16630,
+        "endMs": 17783,
+        "timestampMs": 16630,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      }
+    ]
+  },
+  {
+    "id": "SF-25",
+    "compId": "SaveFix-Dec19-CreditCardTrap",
+    "date": "2026-12-19",
+    "titleAr": "فخ الكريدت كارد: نسيت تسدد كام وإمتى؟",
+    "hookType": "hf",
+    "hookSrc": "savefix/hf_hooks/hf_25_card_alert.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_cyan_gold.mp4",
+    "voiceMode": "ashraf",
+    "accent": "#38bdf8",
+    "screenA": "savefix/app/cards.png",
+    "screenB": "savefix/app_v2/money_intelligence.jpg",
+    "spotlightA": {
+      "topPct": 16,
+      "heightPct": 31,
+      "label": "CARDS TRACKER • PAID BADGE"
+    },
+    "spotlightB": {
+      "topPct": 31,
+      "heightPct": 22,
+      "label": "CARDS + INCOME + POCKETS"
+    },
+    "tapB": {
+      "x": 28,
+      "y": 36
+    },
+    "headerTag": "CREDIT CARDS + NET POSITION",
+    "headerPre": "سيطر على الكروت ",
+    "headerAccent": "قبل فوايد البنك!",
+    "pills": [
+      {
+        "label": "CARD TRACKING",
+        "value": "PAID STATUS + CLOSED CARDS",
+        "color": "#00ffa3"
+      },
+      {
+        "label": "TRUE NET",
+        "value": "13,215 EGP REAL POSITION",
+        "color": "#38bdf8"
+      }
+    ],
+    "ctaPre": "متدفعش غرامة تأخير تاني.. ",
+    "pinnedComment": "بتستخدم الكريدت كارد في حياتك ولا بتخاف تتسحب معاه؟ 💳👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec19-CreditCardTrap.wav",
+    "durationSec": 13.75,
+    "durationFrames": 825,
+    "sceneFrames": [
+      276,
+      154,
+      155,
+      240
+    ],
+    "captions": [
+      {
+        "text": "أسوأ",
+        "startMs": 140,
+        "endMs": 656,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " فخ",
+        "startMs": 656,
+        "endMs": 1007,
+        "timestampMs": 656,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " في",
+        "startMs": 1007,
+        "endMs": 1289,
+        "timestampMs": 1007,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " الكريدت",
+        "startMs": 1289,
+        "endMs": 2231,
+        "timestampMs": 1289,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " كارد",
+        "startMs": 2231,
+        "endMs": 2726,
+        "timestampMs": 2231,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " تنسى",
+        "startMs": 2726,
+        "endMs": 3271,
+        "timestampMs": 2726,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " ميعاد",
+        "startMs": 3271,
+        "endMs": 3749,
+        "timestampMs": 3271,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " السداد!",
+        "startMs": 3749,
+        "endMs": 4500,
+        "timestampMs": 3749,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": "SaveFix",
+        "startMs": 4740,
+        "endMs": 5412,
+        "timestampMs": 4740,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " بيتابع",
+        "startMs": 5412,
+        "endMs": 5940,
+        "timestampMs": 5412,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " كروتك",
+        "startMs": 5940,
+        "endMs": 6386,
+        "timestampMs": 5940,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " والجيوب",
+        "startMs": 6386,
+        "endMs": 7029,
+        "timestampMs": 6386,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " الافتراضية",
+        "startMs": 7029,
+        "endMs": 7847,
+        "timestampMs": 7029,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " وصافيك",
+        "startMs": 7847,
+        "endMs": 8435,
+        "timestampMs": 7847,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " لحظة",
+        "startMs": 8435,
+        "endMs": 8721,
+        "timestampMs": 8435,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " بلحظة!",
+        "startMs": 8721,
+        "endMs": 9450,
+        "timestampMs": 8721,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": "سيطر",
+        "startMs": 9850,
+        "endMs": 10062,
+        "timestampMs": 9850,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " على",
+        "startMs": 10062,
+        "endMs": 10217,
+        "timestampMs": 10062,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " كروتك..",
+        "startMs": 10217,
+        "endMs": 10854,
+        "timestampMs": 10217,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " حمل",
+        "startMs": 10854,
+        "endMs": 11039,
+        "timestampMs": 10854,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 11039,
+        "endMs": 11501,
+        "timestampMs": 11039,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 11501,
+        "endMs": 11927,
+        "timestampMs": 11501,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " من",
+        "startMs": 11927,
+        "endMs": 12046,
+        "timestampMs": 11927,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 12046,
+        "endMs": 12950,
+        "timestampMs": 12046,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      }
+    ]
+  },
+  {
+    "id": "SF-26",
+    "compId": "SaveFix-Dec20-StressSpending",
+    "date": "2026-12-20",
+    "titleAr": "لما ضغطك يعلى لـ ٤٠٪.. محفظتك بتدفع التمن!",
+    "hookType": "flow",
+    "hookSrc": "savefix/flow/clean/sf08_night_clean_60fps.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_burnout_radar.mp4",
+    "voiceMode": "ghozlan",
+    "accent": "#a855f7",
+    "screenA": "savefix/app_v2/burnout_risk.jpg",
+    "screenB": "savefix/app/say_no_engine.png",
+    "spotlightA": {
+      "topPct": 8,
+      "heightPct": 22,
+      "label": "BURNOUT RISK: MODERATE"
+    },
+    "spotlightB": {
+      "topPct": 44,
+      "heightPct": 30,
+      "label": "HOLD THE LINE SHIELD"
+    },
+    "tapB": {
+      "x": 50,
+      "y": 92
+    },
+    "headerTag": "STRESS & IMPULSE SPENDING LINK",
+    "headerPre": "لما تعبك يزيد ",
+    "headerAccent": "صرفك بيزيد تلقائي!",
+    "pills": [
+      {
+        "label": "HEALTH LINK",
+        "value": "STRESS 40% • ENERGY 63%",
+        "color": "#fb7185"
+      },
+      {
+        "label": "PREVENTION",
+        "value": "EARLY BURNOUT WARNING",
+        "color": "#a855f7"
+      }
+    ],
+    "ctaPre": "اعرف جسمك بيأثر على جيبك إزاي.. ",
+    "pinnedComment": "بتطلب أكل أو شوبينج أونلاين أكتر لما بتكون متضايق ومضغوط؟ 😣👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec20-StressSpending.wav",
+    "durationSec": 18.15,
+    "durationFrames": 1089,
+    "sceneFrames": [
+      347,
+      230,
+      229,
+      283
+    ],
+    "captions": [
+      {
+        "text": "أكتر",
+        "startMs": 140,
+        "endMs": 956,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " أوردر",
+        "startMs": 956,
+        "endMs": 1686,
+        "timestampMs": 956,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " غالي",
+        "startMs": 1686,
+        "endMs": 2202,
+        "timestampMs": 1686,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بتطلبه",
+        "startMs": 2202,
+        "endMs": 2941,
+        "timestampMs": 2202,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " وقت",
+        "startMs": 2941,
+        "endMs": 3428,
+        "timestampMs": 2941,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " الضغط",
+        "startMs": 3428,
+        "endMs": 4187,
+        "timestampMs": 3428,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " والإرهاق!",
+        "startMs": 4187,
+        "endMs": 5690,
+        "timestampMs": 4187,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "SaveFix",
+        "startMs": 5923,
+        "endMs": 7112,
+        "timestampMs": 5923,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بيربط",
+        "startMs": 7112,
+        "endMs": 7727,
+        "timestampMs": 7112,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " الضغط",
+        "startMs": 7727,
+        "endMs": 8490,
+        "timestampMs": 7727,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " والطاقة",
+        "startMs": 8490,
+        "endMs": 9785,
+        "timestampMs": 8490,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بصرفك",
+        "startMs": 9785,
+        "endMs": 10480,
+        "timestampMs": 9785,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " وينبهك",
+        "startMs": 10480,
+        "endMs": 11402,
+        "timestampMs": 10480,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " قبل",
+        "startMs": 11402,
+        "endMs": 11766,
+        "timestampMs": 11402,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " الانهيار!",
+        "startMs": 11766,
+        "endMs": 13133,
+        "timestampMs": 11766,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "احمي",
+        "startMs": 13533,
+        "endMs": 13820,
+        "timestampMs": 13533,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " طاقتك",
+        "startMs": 13820,
+        "endMs": 14257,
+        "timestampMs": 13820,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " وفلوسك..",
+        "startMs": 14257,
+        "endMs": 15264,
+        "timestampMs": 14257,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " حمل",
+        "startMs": 15264,
+        "endMs": 15422,
+        "timestampMs": 15264,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 15422,
+        "endMs": 15980,
+        "timestampMs": 15422,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 15980,
+        "endMs": 16508,
+        "timestampMs": 15980,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " من",
+        "startMs": 16508,
+        "endMs": 16631,
+        "timestampMs": 16508,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 16631,
+        "endMs": 17693,
+        "timestampMs": 16631,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      }
+    ]
+  },
+  {
+    "id": "SF-27",
+    "compId": "SaveFix-Dec21-PreventiveGarage",
+    "date": "2026-12-21",
+    "titleAr": "٢,٥٠٠ كيلو متأخر عن الفرامل؟ حافظ على سلامتك وعربيتك!",
+    "hookType": "hf",
+    "hookSrc": "savefix/hf_hooks/hf_27_brake_warning.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_garage_chrome.mp4",
+    "voiceMode": "duo",
+    "accent": "#fb7185",
+    "screenA": "savefix/app_v2/my_garage_parts.jpg",
+    "screenB": "savefix/app_v2/my_garage_hero.jpg",
+    "spotlightA": {
+      "topPct": 11,
+      "heightPct": 22,
+      "label": "GEARBOX OIL 53% SAFE"
+    },
+    "spotlightB": {
+      "topPct": 81,
+      "heightPct": 11,
+      "label": "BRAKE PADS 106% OVERDUE!"
+    },
+    "tapB": {
+      "x": 50,
+      "y": 86
+    },
+    "headerTag": "MY GARAGE • PREVENTIVE SAFETY",
+    "headerPre": "صيانة وقائية ",
+    "headerAccent": "بتوفّر آلاف الجنيهات!",
+    "pills": [
+      {
+        "label": "ALL PARTS TRACKED",
+        "value": "TIMING BELT • SPARK PLUGS • OIL",
+        "color": "#00ffa3"
+      },
+      {
+        "label": "CUSTOM PARTS",
+        "value": "ANY CAR • EXPORT PDF LOG",
+        "color": "#fb7185"
+      }
+    ],
+    "ctaPre": "بلا عطل مفاجئ على الطريق.. ",
+    "pinnedComment": "معاك عربية إيه وبتكتب مواعيد صيانتها فين دلوقتي؟ 🚙👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec21-PreventiveGarage.wav",
+    "durationSec": 16.333333333333332,
+    "durationFrames": 980,
+    "sceneFrames": [
+      331,
+      204,
+      205,
+      240
+    ],
+    "captions": [
+      {
+        "text": "نسيت",
+        "startMs": 140,
+        "endMs": 832,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " سير",
+        "startMs": 832,
+        "endMs": 1190,
+        "timestampMs": 832,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " الكاتينة",
+        "startMs": 1190,
+        "endMs": 2390,
+        "timestampMs": 1190,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " وزيت",
+        "startMs": 2390,
+        "endMs": 2939,
+        "timestampMs": 2390,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " الفتيس",
+        "startMs": 2939,
+        "endMs": 3731,
+        "timestampMs": 2939,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " والبوجيهات؟!",
+        "startMs": 3731,
+        "endMs": 5420,
+        "timestampMs": 3731,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": "My Garage",
+        "startMs": 5657,
+        "endMs": 6989,
+        "timestampMs": 5657,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " بيقيس",
+        "startMs": 6989,
+        "endMs": 7834,
+        "timestampMs": 6989,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " أمان",
+        "startMs": 7834,
+        "endMs": 8541,
+        "timestampMs": 7834,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " كل",
+        "startMs": 8541,
+        "endMs": 8935,
+        "timestampMs": 8541,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " قطعة",
+        "startMs": 8935,
+        "endMs": 9687,
+        "timestampMs": 8935,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " بالكيلو",
+        "startMs": 9687,
+        "endMs": 10815,
+        "timestampMs": 9687,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " والنسبة!",
+        "startMs": 10815,
+        "endMs": 12037,
+        "timestampMs": 10815,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": "أمان",
+        "startMs": 12433,
+        "endMs": 12645,
+        "timestampMs": 12433,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " على",
+        "startMs": 12645,
+        "endMs": 12763,
+        "timestampMs": 12645,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " الطريق..",
+        "startMs": 12763,
+        "endMs": 13412,
+        "timestampMs": 12763,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " حمل",
+        "startMs": 13412,
+        "endMs": 13696,
+        "timestampMs": 13412,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 13696,
+        "endMs": 14217,
+        "timestampMs": 13696,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 14217,
+        "endMs": 14675,
+        "timestampMs": 14217,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " من",
+        "startMs": 14675,
+        "endMs": 14770,
+        "timestampMs": 14675,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 14770,
+        "endMs": 15723,
+        "timestampMs": 14770,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      }
+    ]
+  },
+  {
+    "id": "SF-28",
+    "compId": "SaveFix-Dec22-BudgetAlertRed",
+    "date": "2026-12-22",
+    "titleAr": "ميزانيتك عدّت دخلك بـ ٢,٢٥٠ جنيه؟ التنبيه الأحمر!",
+    "hookType": "hf",
+    "hookSrc": "savefix/hf_hooks/hf_28_budget_red_alert.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_burnout_radar.mp4",
+    "voiceMode": "tarek",
+    "accent": "#fbbf24",
+    "screenA": "savefix/app_v2/smart_budget.jpg",
+    "screenB": "savefix/app_v2/cashflow_forecast.jpg",
+    "spotlightA": {
+      "topPct": 21,
+      "heightPct": 16,
+      "label": "20,250 EGP > INCOME WARNING!"
+    },
+    "spotlightB": {
+      "topPct": 51,
+      "heightPct": 26,
+      "label": "RECOMPUTED SAFE FORECAST"
+    },
+    "tapB": {
+      "x": 50,
+      "y": 60
+    },
+    "headerTag": "SMART BUDGET REALITY CHECK",
+    "headerPre": "تنبيه قبل ",
+    "headerAccent": "ما الميزانية تكسر دخلك!",
+    "pills": [
+      {
+        "label": "INCOME GUARD",
+        "value": "WARNS ABOVE INCOME",
+        "color": "#fb7185"
+      },
+      {
+        "label": "SMART SPLIT",
+        "value": "RENT • SHOPPING • GROCERIES",
+        "color": "#fbbf24"
+      }
+    ],
+    "ctaPre": "ميزانية واقعية على قد دخلك.. ",
+    "pinnedComment": "جربت قبل كده تحط ميزانية ومكملتش عليها ٣ أيام عشان كانت مش واقعية؟ 😅👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec22-BudgetAlertRed.wav",
+    "durationSec": 15.833333333333334,
+    "durationFrames": 950,
+    "sceneFrames": [
+      309,
+      198,
+      199,
+      244
+    ],
+    "captions": [
+      {
+        "text": "أغلب",
+        "startMs": 140,
+        "endMs": 561,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " الميزانيات",
+        "startMs": 561,
+        "endMs": 2086,
+        "timestampMs": 561,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " بتفشل",
+        "startMs": 2086,
+        "endMs": 2876,
+        "timestampMs": 2086,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " عشان",
+        "startMs": 2876,
+        "endMs": 3523,
+        "timestampMs": 2876,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " مش",
+        "startMs": 3523,
+        "endMs": 3910,
+        "timestampMs": 3523,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " واقعية!",
+        "startMs": 3910,
+        "endMs": 5050,
+        "timestampMs": 3910,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": "Smart Budget",
+        "startMs": 5290,
+        "endMs": 6951,
+        "timestampMs": 5290,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " في",
+        "startMs": 6951,
+        "endMs": 7337,
+        "timestampMs": 6951,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 7337,
+        "endMs": 8281,
+        "timestampMs": 7337,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " بيحذرك",
+        "startMs": 8281,
+        "endMs": 8807,
+        "timestampMs": 8281,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " لو",
+        "startMs": 8807,
+        "endMs": 9060,
+        "timestampMs": 8807,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " خطتك",
+        "startMs": 9060,
+        "endMs": 9566,
+        "timestampMs": 9060,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " فوق",
+        "startMs": 9566,
+        "endMs": 9914,
+        "timestampMs": 9566,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " الدخل",
+        "startMs": 9914,
+        "endMs": 10585,
+        "timestampMs": 9914,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " ويظبطها!",
+        "startMs": 10585,
+        "endMs": 11460,
+        "timestampMs": 10585,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": "خطة",
+        "startMs": 11867,
+        "endMs": 12088,
+        "timestampMs": 11867,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " تنجح",
+        "startMs": 12088,
+        "endMs": 12346,
+        "timestampMs": 12088,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " فيها..",
+        "startMs": 12346,
+        "endMs": 12866,
+        "timestampMs": 12346,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " حمل",
+        "startMs": 12866,
+        "endMs": 13149,
+        "timestampMs": 12866,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 13149,
+        "endMs": 13697,
+        "timestampMs": 13149,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 13697,
+        "endMs": 14159,
+        "timestampMs": 13697,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " من",
+        "startMs": 14159,
+        "endMs": 14336,
+        "timestampMs": 14159,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 14336,
+        "endMs": 15377,
+        "timestampMs": 14336,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      }
+    ]
+  },
+  {
+    "id": "SF-29",
+    "compId": "SaveFix-Dec23-Evening830Habit",
+    "date": "2026-12-23",
+    "titleAr": "دقيقتين الساعة ٨:٣٠ بالليل يظبطوا بكرة بالكامل!",
+    "hookType": "hf",
+    "hookSrc": "savefix/hf_hooks/hf_29_evening_830.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_emerald_grid.mp4",
+    "voiceMode": "ghozlan",
+    "accent": "#00ffa3",
+    "screenA": "savefix/app_v2/connections_sms.jpg",
+    "screenB": "savefix/app_v2/habits_obsidian.jpg",
+    "spotlightA": {
+      "topPct": 78,
+      "heightPct": 16,
+      "label": "8:30 PM EVENING REFLECTION"
+    },
+    "spotlightB": {
+      "topPct": 12,
+      "heightPct": 34,
+      "label": "HABIT RING + STREAK"
+    },
+    "tapB": {
+      "x": 18,
+      "y": 53
+    },
+    "headerTag": "8:30 PM EVENING REFLECTION",
+    "headerPre": "دقيقتين بالليل ",
+    "headerAccent": "تبدأ بيهم يوم أنجح!",
+    "pills": [
+      {
+        "label": "DAILY RITUAL",
+        "value": "8:30 PM GENTLE CHECK-IN",
+        "color": "#00ffa3"
+      },
+      {
+        "label": "CONSISTENCY",
+        "value": "30-DAY STREAK GRID",
+        "color": "#00f2fe"
+      }
+    ],
+    "ctaPre": "عادة صغيرة تغير سنتك كلها.. ",
+    "pinnedComment": "أنجح عادة حافظت عليها لمدة أسبوعين متواصلين في حياتك كانت إيه؟ 💪👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec23-Evening830Habit.wav",
+    "durationSec": 17.8,
+    "durationFrames": 1068,
+    "sceneFrames": [
+      441,
+      180,
+      181,
+      266
+    ],
+    "captions": [
+      {
+        "text": "دقيقتين",
+        "startMs": 140,
+        "endMs": 1815,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بالليل",
+        "startMs": 1815,
+        "endMs": 3022,
+        "timestampMs": 1815,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بيفرقوا",
+        "startMs": 3022,
+        "endMs": 4872,
+        "timestampMs": 3022,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " في",
+        "startMs": 4872,
+        "endMs": 5326,
+        "timestampMs": 4872,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " يومك",
+        "startMs": 5326,
+        "endMs": 6245,
+        "timestampMs": 5326,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " كله!",
+        "startMs": 6245,
+        "endMs": 7250,
+        "timestampMs": 6245,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "تذكير",
+        "startMs": 7490,
+        "endMs": 8411,
+        "timestampMs": 7490,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " ٨:٣٠ م",
+        "startMs": 8411,
+        "endMs": 8918,
+        "timestampMs": 8411,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " في",
+        "startMs": 8918,
+        "endMs": 9202,
+        "timestampMs": 8918,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 9202,
+        "endMs": 10203,
+        "timestampMs": 9202,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بيبني",
+        "startMs": 10203,
+        "endMs": 10830,
+        "timestampMs": 10203,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " سلسلة",
+        "startMs": 10830,
+        "endMs": 11459,
+        "timestampMs": 10830,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " التزامك",
+        "startMs": 11459,
+        "endMs": 12198,
+        "timestampMs": 11459,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " ٣٠",
+        "startMs": 12198,
+        "endMs": 12446,
+        "timestampMs": 12198,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " يوم!",
+        "startMs": 12446,
+        "endMs": 13070,
+        "timestampMs": 12446,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "ابدأ",
+        "startMs": 13467,
+        "endMs": 13878,
+        "timestampMs": 13467,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " سلسلتك..",
+        "startMs": 13878,
+        "endMs": 14602,
+        "timestampMs": 13878,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " حمل",
+        "startMs": 14602,
+        "endMs": 14898,
+        "timestampMs": 14602,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 14898,
+        "endMs": 15477,
+        "timestampMs": 14898,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 15477,
+        "endMs": 16081,
+        "timestampMs": 15477,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " من",
+        "startMs": 16081,
+        "endMs": 16240,
+        "timestampMs": 16081,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 16240,
+        "endMs": 17347,
+        "timestampMs": 16240,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      }
+    ]
+  },
+  {
+    "id": "SF-30",
+    "compId": "SaveFix-Dec24-TimeIsMoney",
+    "date": "2026-12-24",
+    "titleAr": "تمن الطلب ده يوم ونص من شغلك.. لسه هتشتريه؟",
+    "hookType": "hf",
+    "hookSrc": "savefix/hf_hooks/hf_30_time_vs_price.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_cyan_gold.mp4",
+    "voiceMode": "duo",
+    "accent": "#fbbf24",
+    "screenA": "savefix/app/time_cost.png",
+    "screenB": "savefix/app/money_energy.png",
+    "spotlightA": {
+      "topPct": 14,
+      "heightPct": 33,
+      "label": "WORK HOURS PER PURCHASE"
+    },
+    "spotlightB": {
+      "topPct": 16,
+      "heightPct": 34,
+      "label": "SURVIVAL VS WASTE"
+    },
+    "tapB": {
+      "x": 50,
+      "y": 40
+    },
+    "headerTag": "TIME COST + MONEY ENERGY",
+    "headerPre": "متقيسش بالجنيه.. ",
+    "headerAccent": "قيس بساعات عمرك!",
+    "pills": [
+      {
+        "label": "TRUE UNIT",
+        "value": "EVERY ITEM IN WORK HOURS",
+        "color": "#fbbf24"
+      },
+      {
+        "label": "SMART FILTER",
+        "value": "STOP IMPULSE BUYING",
+        "color": "#00f2fe"
+      }
+    ],
+    "ctaPre": "احسبها بوقتك قبل ما تدفع.. ",
+    "pinnedComment": "لو كل حاجة في المول مكتوب عليها تمنها بساعات شغلك بدل الفلوس.. كنت هتشتري إيه وتسيب إيه؟ ⏱️👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec24-TimeIsMoney.wav",
+    "durationSec": 15.433333333333334,
+    "durationFrames": 926,
+    "sceneFrames": [
+      316,
+      182,
+      181,
+      247
+    ],
+    "captions": [
+      {
+        "text": "٥٠٠",
+        "startMs": 140,
+        "endMs": 527,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " جنيه",
+        "startMs": 527,
+        "endMs": 1087,
+        "timestampMs": 527,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " بتبان",
+        "startMs": 1087,
+        "endMs": 1814,
+        "timestampMs": 1087,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " بسيطة",
+        "startMs": 1814,
+        "endMs": 2655,
+        "timestampMs": 1814,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " لحد",
+        "startMs": 2655,
+        "endMs": 3140,
+        "timestampMs": 2655,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " ما",
+        "startMs": 3140,
+        "endMs": 3515,
+        "timestampMs": 3140,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " تحسب",
+        "startMs": 3515,
+        "endMs": 4048,
+        "timestampMs": 3515,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " تعبها!",
+        "startMs": 4048,
+        "endMs": 5170,
+        "timestampMs": 4048,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": "SaveFix",
+        "startMs": 5407,
+        "endMs": 6575,
+        "timestampMs": 5407,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بيحول",
+        "startMs": 6575,
+        "endMs": 7175,
+        "timestampMs": 6575,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " كل",
+        "startMs": 7175,
+        "endMs": 7518,
+        "timestampMs": 7175,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " شروة",
+        "startMs": 7518,
+        "endMs": 7969,
+        "timestampMs": 7518,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " لساعات",
+        "startMs": 7969,
+        "endMs": 8702,
+        "timestampMs": 7969,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " من",
+        "startMs": 8702,
+        "endMs": 9008,
+        "timestampMs": 8702,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " عمرك",
+        "startMs": 9008,
+        "endMs": 9439,
+        "timestampMs": 9008,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " قبل",
+        "startMs": 9439,
+        "endMs": 9711,
+        "timestampMs": 9439,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " ما",
+        "startMs": 9711,
+        "endMs": 10071,
+        "timestampMs": 9711,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " تدفع!",
+        "startMs": 10071,
+        "endMs": 11017,
+        "timestampMs": 10071,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "ذكاء",
+        "startMs": 11417,
+        "endMs": 11675,
+        "timestampMs": 11417,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " قبل",
+        "startMs": 11675,
+        "endMs": 11878,
+        "timestampMs": 11675,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " الشراء..",
+        "startMs": 11878,
+        "endMs": 12507,
+        "timestampMs": 11878,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " حمل",
+        "startMs": 12507,
+        "endMs": 12803,
+        "timestampMs": 12507,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 12803,
+        "endMs": 13284,
+        "timestampMs": 12803,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 13284,
+        "endMs": 13788,
+        "timestampMs": 13284,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " من",
+        "startMs": 13788,
+        "endMs": 13993,
+        "timestampMs": 13788,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 13993,
+        "endMs": 14977,
+        "timestampMs": 13993,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      }
+    ]
+  },
+  {
+    "id": "SF-31",
+    "compId": "SaveFix-Dec25-YearEndLeakAudit",
+    "date": "2026-12-25",
+    "titleAr": "قبل رأس السنة: فين راحت أكبر شروة في آخر ٥٢ يوم؟",
+    "hookType": "fisco",
+    "hookSrc": "savefix/fisco/fisco_anim_talk_wink.gif",
+    "hookCardTop": "كشف حساب ٢٠٢٦:",
+    "hookCardBig": "فاكر أكبر ٣,٠٠٥ جنيه ضاعت فين؟ 🧐",
+    "stagePlate": "savefix/stage_plates/stage_slate_architect.mp4",
+    "voiceMode": "ashraf",
+    "accent": "#00f2fe",
+    "screenA": "savefix/app/money_memory.png",
+    "screenB": "savefix/app_v2/smart_insights.jpg",
+    "spotlightA": {
+      "topPct": 70,
+      "heightPct": 16,
+      "label": "BIGGEST SPLURGE: 3,005 EGP"
+    },
+    "spotlightB": {
+      "topPct": 78,
+      "heightPct": 14,
+      "label": "-10% WEEKLY CHALLENGE"
+    },
+    "tapB": {
+      "x": 50,
+      "y": 84
+    },
+    "headerTag": "YEAR-END 52-DAY MONEY AUDIT",
+    "headerPre": "اقفل ٢٠٢٦ ",
+    "headerAccent": "بصافي ربح مش بديون!",
+    "pills": [
+      {
+        "label": "SPLURGE LOG",
+        "value": "EXACT MERCHANT & DATE",
+        "color": "#fb7185"
+      },
+      {
+        "label": "SAVINGS TARGET",
+        "value": "WEEKLY -10% CHALLENGE",
+        "color": "#00ffa3"
+      }
+    ],
+    "ctaPre": "احسم مصير فلوسك في ٢٠٢٧.. ",
+    "pinnedComment": "بتحس سنة ٢٠٢٦ فلوسك زادت فيها ولا طارت من غير ما تحس؟ 📊👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec25-YearEndLeakAudit.wav",
+    "durationSec": 15.166666666666666,
+    "durationFrames": 910,
+    "sceneFrames": [
+      310,
+      180,
+      180,
+      240
+    ],
+    "captions": [
+      {
+        "text": "السنة",
+        "startMs": 140,
+        "endMs": 1090,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " بتخلص..",
+        "startMs": 1090,
+        "endMs": 2205,
+        "timestampMs": 1090,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " أكبر",
+        "startMs": 2205,
+        "endMs": 2602,
+        "timestampMs": 2205,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " ٣,٠٠٥",
+        "startMs": 2602,
+        "endMs": 3198,
+        "timestampMs": 2602,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " جنيه",
+        "startMs": 3198,
+        "endMs": 3626,
+        "timestampMs": 3198,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " راحوا",
+        "startMs": 3626,
+        "endMs": 4234,
+        "timestampMs": 3626,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " فين؟!",
+        "startMs": 4234,
+        "endMs": 5070,
+        "timestampMs": 4234,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": "SaveFix",
+        "startMs": 5307,
+        "endMs": 6317,
+        "timestampMs": 5307,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " بيكشفلك",
+        "startMs": 6317,
+        "endMs": 7298,
+        "timestampMs": 6317,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " أكبر",
+        "startMs": 7298,
+        "endMs": 7795,
+        "timestampMs": 7298,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " صرف",
+        "startMs": 7795,
+        "endMs": 8122,
+        "timestampMs": 7795,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " وأكتر",
+        "startMs": 8122,
+        "endMs": 8789,
+        "timestampMs": 8122,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " بند",
+        "startMs": 8789,
+        "endMs": 9110,
+        "timestampMs": 8789,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " متكرر",
+        "startMs": 9110,
+        "endMs": 9692,
+        "timestampMs": 9110,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " قبل",
+        "startMs": 9692,
+        "endMs": 10051,
+        "timestampMs": 9692,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " ٢٠٢٧!",
+        "startMs": 10051,
+        "endMs": 10867,
+        "timestampMs": 10051,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": "اقفل",
+        "startMs": 11267,
+        "endMs": 11561,
+        "timestampMs": 11267,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " السنة",
+        "startMs": 11561,
+        "endMs": 11828,
+        "timestampMs": 11561,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " صح..",
+        "startMs": 11828,
+        "endMs": 12231,
+        "timestampMs": 11828,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " حمل",
+        "startMs": 12231,
+        "endMs": 12450,
+        "timestampMs": 12231,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 12450,
+        "endMs": 13002,
+        "timestampMs": 12450,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 13002,
+        "endMs": 13444,
+        "timestampMs": 13002,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " من",
+        "startMs": 13444,
+        "endMs": 13645,
+        "timestampMs": 13444,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 13645,
+        "endMs": 14697,
+        "timestampMs": 13645,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      }
+    ]
+  },
+  {
+    "id": "SF-32",
+    "compId": "SaveFix-Dec26-ElevenToolsDrawer",
+    "date": "2026-12-26",
+    "titleAr": "١١ أداة مالية ذكية جوه قائمة واحدة أوفلاين!",
+    "hookType": "hf",
+    "hookSrc": "savefix/hf_hooks/hf_32_tools_matrix.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_garage_chrome.mp4",
+    "voiceMode": "tarek",
+    "accent": "#fbbf24",
+    "screenA": "savefix/app_v2/money_intelligence.jpg",
+    "screenB": "savefix/app_v2/cockpit_burgundy.jpg",
+    "spotlightA": {
+      "topPct": 31,
+      "heightPct": 58,
+      "label": "POCKETS • CSV • BURN RATE • AI"
+    },
+    "spotlightB": {
+      "topPct": 16,
+      "heightPct": 34,
+      "label": "NET AVAILABLE +13,135 EGP"
+    },
+    "tapB": {
+      "x": 50,
+      "y": 29
+    },
+    "headerTag": "ALL-IN-ONE MONEY INTELLIGENCE",
+    "headerPre": "١١ أداة ذكية ",
+    "headerAccent": "في شاشة واحدة!",
+    "pills": [
+      {
+        "label": "FINANCIAL SUITE",
+        "value": "CARDS • POCKETS • CSV IMPORT",
+        "color": "#fbbf24"
+      },
+      {
+        "label": "AI ANALYSIS",
+        "value": "MOOD & BURN RATE TRACKER",
+        "color": "#00f2fe"
+      }
+    ],
+    "ctaPre": "كل أدوات الثروة في جيبك.. ",
+    "pinnedComment": "إيه الأداة اللي أول مرة تعرف إنها موجودة في تطبيق مجاني وأوفلاين؟ 🔥👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec26-ElevenToolsDrawer.wav",
+    "durationSec": 15.333333333333334,
+    "durationFrames": 920,
+    "sceneFrames": [
+      240,
+      220,
+      220,
+      240
+    ],
+    "captions": [
+      {
+        "text": "محتاج",
+        "startMs": 140,
+        "endMs": 486,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " ١٠",
+        "startMs": 486,
+        "endMs": 689,
+        "timestampMs": 486,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " تطبيقات",
+        "startMs": 689,
+        "endMs": 1271,
+        "timestampMs": 689,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " عشان",
+        "startMs": 1271,
+        "endMs": 1639,
+        "timestampMs": 1271,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " تحسب",
+        "startMs": 1639,
+        "endMs": 1991,
+        "timestampMs": 1639,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " فلوسك؟!",
+        "startMs": 1991,
+        "endMs": 2960,
+        "timestampMs": 1991,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": "SaveFix",
+        "startMs": 4140,
+        "endMs": 5130,
+        "timestampMs": 4140,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " جمعلك",
+        "startMs": 5130,
+        "endMs": 5831,
+        "timestampMs": 5130,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " ١١",
+        "startMs": 5831,
+        "endMs": 6223,
+        "timestampMs": 5831,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " أداة",
+        "startMs": 6223,
+        "endMs": 6783,
+        "timestampMs": 6223,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " مالية",
+        "startMs": 6783,
+        "endMs": 7697,
+        "timestampMs": 6783,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " في",
+        "startMs": 7697,
+        "endMs": 8109,
+        "timestampMs": 7697,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " شاشة",
+        "startMs": 8109,
+        "endMs": 8744,
+        "timestampMs": 8109,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " واحدة",
+        "startMs": 8744,
+        "endMs": 9503,
+        "timestampMs": 8744,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " أوفلاين!",
+        "startMs": 9503,
+        "endMs": 11040,
+        "timestampMs": 9503,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": "كل",
+        "startMs": 11433,
+        "endMs": 11562,
+        "timestampMs": 11433,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " ده",
+        "startMs": 11562,
+        "endMs": 11652,
+        "timestampMs": 11562,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " مجاني..",
+        "startMs": 11652,
+        "endMs": 11971,
+        "timestampMs": 11652,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " حمل",
+        "startMs": 11971,
+        "endMs": 12119,
+        "timestampMs": 11971,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 12119,
+        "endMs": 12491,
+        "timestampMs": 12119,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 12491,
+        "endMs": 12692,
+        "timestampMs": 12491,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " من",
+        "startMs": 12692,
+        "endMs": 12822,
+        "timestampMs": 12692,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 12822,
+        "endMs": 13483,
+        "timestampMs": 12822,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      }
+    ]
+  },
+  {
+    "id": "SF-33",
+    "compId": "SaveFix-Dec27-DetoxLast5Days",
+    "date": "2026-12-27",
+    "titleAr": "تحدي آخر ٥ أيام في السنة: اقطع سحب الريلز بعد نص الليل!",
+    "hookType": "flow",
+    "hookSrc": "savefix/flow/clean/sf08_night_clean_60fps.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_emerald_grid.mp4",
+    "voiceMode": "duo",
+    "accent": "#00ffa3",
+    "screenA": "savefix/app_v2/focus_lock_80.jpg",
+    "screenB": "savefix/app_v2/habits_obsidian.jpg",
+    "spotlightA": {
+      "topPct": 78,
+      "heightPct": 11,
+      "label": "TURN ON FOCUS LOCK"
+    },
+    "spotlightB": {
+      "topPct": 12,
+      "heightPct": 34,
+      "label": "0 -> 4/4 HABITS TODAY"
+    },
+    "tapB": {
+      "x": 81,
+      "y": 82
+    },
+    "headerTag": "5-DAY NEW YEAR FOCUS DETOX",
+    "headerPre": "اتحدى نفسك ",
+    "headerAccent": "آخر ٥ أيام في ٢٠٢٦!",
+    "pills": [
+      {
+        "label": "DETOX LOCK",
+        "value": "EARN APPS BY HABITS",
+        "color": "#00ffa3"
+      },
+      {
+        "label": "YEAR END",
+        "value": "BREAK DOOMSCROLL LOOP",
+        "color": "#00f2fe"
+      }
+    ],
+    "ctaPre": "اقطع العادة السيئة قبل ٢٠٢٧.. ",
+    "pinnedComment": "مين هيقبل تحدي قفل السوشيال لحد تمانين في المية إنجاز لآخر يوم في السنة؟ اكتب «قبلت» 💪👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec27-DetoxLast5Days.wav",
+    "durationSec": 15.933333333333334,
+    "durationFrames": 956,
+    "sceneFrames": [
+      240,
+      206,
+      205,
+      305
+    ],
+    "captions": [
+      {
+        "text": "باقي",
+        "startMs": 140,
+        "endMs": 535,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " ٥",
+        "startMs": 535,
+        "endMs": 736,
+        "timestampMs": 535,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " أيام",
+        "startMs": 736,
+        "endMs": 1135,
+        "timestampMs": 736,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " والسنة",
+        "startMs": 1135,
+        "endMs": 1687,
+        "timestampMs": 1135,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " تخلص..",
+        "startMs": 1687,
+        "endMs": 2468,
+        "timestampMs": 1687,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " هتكمل",
+        "startMs": 2468,
+        "endMs": 2920,
+        "timestampMs": 2468,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " ريلز",
+        "startMs": 2920,
+        "endMs": 3336,
+        "timestampMs": 2920,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " للفجر؟",
+        "startMs": 3336,
+        "endMs": 3902,
+        "timestampMs": 3336,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": "فعل",
+        "startMs": 4140,
+        "endMs": 4584,
+        "timestampMs": 4140,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " Focus Lock",
+        "startMs": 4584,
+        "endMs": 6296,
+        "timestampMs": 4584,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " في",
+        "startMs": 6296,
+        "endMs": 6769,
+        "timestampMs": 6296,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 6769,
+        "endMs": 7980,
+        "timestampMs": 6769,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " واكسب",
+        "startMs": 7980,
+        "endMs": 8579,
+        "timestampMs": 7980,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " وقتك",
+        "startMs": 8579,
+        "endMs": 9030,
+        "timestampMs": 8579,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " النهاردة!",
+        "startMs": 9030,
+        "endMs": 10550,
+        "timestampMs": 9030,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "ادخل",
+        "startMs": 10950,
+        "endMs": 11334,
+        "timestampMs": 10950,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " ٢٠٢٧",
+        "startMs": 11334,
+        "endMs": 11745,
+        "timestampMs": 11334,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " بقوة..",
+        "startMs": 11745,
+        "endMs": 12447,
+        "timestampMs": 11745,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " حمل",
+        "startMs": 12447,
+        "endMs": 12752,
+        "timestampMs": 12447,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 12752,
+        "endMs": 13375,
+        "timestampMs": 12752,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 13375,
+        "endMs": 13976,
+        "timestampMs": 13375,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " من",
+        "startMs": 13976,
+        "endMs": 14239,
+        "timestampMs": 13976,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 14239,
+        "endMs": 15470,
+        "timestampMs": 14239,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      }
+    ]
+  },
+  {
+    "id": "SF-34",
+    "compId": "SaveFix-Dec28-OneAppVsFive",
+    "date": "2026-12-28",
+    "titleAr": "تطبيق للمصاريف، وتاني للعادات، وتالت للعربية؟ كفاية زحمة!",
+    "hookType": "hf",
+    "hookSrc": "savefix/hf_hooks/hf_34_one_vs_five.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_cyan_gold.mp4",
+    "voiceMode": "ashraf",
+    "accent": "#00f2fe",
+    "screenA": "savefix/app_v2/cockpit_burgundy.jpg",
+    "screenB": "savefix/app_v2/my_garage_hero.jpg",
+    "spotlightA": {
+      "topPct": 16,
+      "heightPct": 34,
+      "label": "FINANCE + GOALS + SAVINGS"
+    },
+    "spotlightB": {
+      "topPct": 16,
+      "heightPct": 34,
+      "label": "HABITS + FOCUS + GARAGE"
+    },
+    "tapB": {
+      "x": 50,
+      "y": 33
+    },
+    "headerTag": "LIFE BRAIN OS • ALL-IN-ONE",
+    "headerPre": "بدل ٥ تطبيقات.. ",
+    "headerAccent": "عقل ذكي واحد!",
+    "pills": [
+      {
+        "label": "MONEY + HABITS",
+        "value": "COACH • BUDGET • FOCUS LOCK",
+        "color": "#00f2fe"
+      },
+      {
+        "label": "CAR + HEALTH",
+        "value": "MY GARAGE • BURNOUT RISK",
+        "color": "#00ffa3"
+      }
+    ],
+    "ctaPre": "نظّف تليفونك وحياتك.. ",
+    "pinnedComment": "عندك كام تطبيق دلوقتي شغالين مع بعض عشان تنظم حياتك وفلوسك؟ 📱👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec28-OneAppVsFive.wav",
+    "durationSec": 16.433333333333334,
+    "durationFrames": 986,
+    "sceneFrames": [
+      446,
+      150,
+      150,
+      240
+    ],
+    "captions": [
+      {
+        "text": "تطبيق",
+        "startMs": 140,
+        "endMs": 1043,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " للمصاريف",
+        "startMs": 1043,
+        "endMs": 2635,
+        "timestampMs": 1043,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " وتاني",
+        "startMs": 2635,
+        "endMs": 3457,
+        "timestampMs": 2635,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " للعادات",
+        "startMs": 3457,
+        "endMs": 4545,
+        "timestampMs": 3457,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " وتالت",
+        "startMs": 4545,
+        "endMs": 5469,
+        "timestampMs": 4545,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " للعربية؟!",
+        "startMs": 5469,
+        "endMs": 7330,
+        "timestampMs": 5469,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": "SaveFix",
+        "startMs": 7573,
+        "endMs": 8166,
+        "timestampMs": 7573,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " بيجمع",
+        "startMs": 8166,
+        "endMs": 8505,
+        "timestampMs": 8166,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " المال",
+        "startMs": 8505,
+        "endMs": 8877,
+        "timestampMs": 8505,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " والعادات",
+        "startMs": 8877,
+        "endMs": 9337,
+        "timestampMs": 8877,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " والعربية",
+        "startMs": 9337,
+        "endMs": 9845,
+        "timestampMs": 9337,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " في",
+        "startMs": 9845,
+        "endMs": 10054,
+        "timestampMs": 9845,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " عقل",
+        "startMs": 10054,
+        "endMs": 10285,
+        "timestampMs": 10054,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " واحد",
+        "startMs": 10285,
+        "endMs": 10494,
+        "timestampMs": 10285,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " أوفلاين!",
+        "startMs": 10494,
+        "endMs": 11183,
+        "timestampMs": 10494,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": "امسح",
+        "startMs": 12533,
+        "endMs": 12744,
+        "timestampMs": 12533,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " الزحمة..",
+        "startMs": 12744,
+        "endMs": 13542,
+        "timestampMs": 12744,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " حمل",
+        "startMs": 13542,
+        "endMs": 13775,
+        "timestampMs": 13542,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 13775,
+        "endMs": 14306,
+        "timestampMs": 13775,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 14306,
+        "endMs": 14764,
+        "timestampMs": 14306,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " من",
+        "startMs": 14764,
+        "endMs": 14892,
+        "timestampMs": 14764,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 14892,
+        "endMs": 15833,
+        "timestampMs": 14892,
+        "confidence": 0.98,
+        "speaker": "ashraf"
+      }
+    ]
+  },
+  {
+    "id": "SF-35",
+    "compId": "SaveFix-Dec29-BiometricShield",
+    "date": "2026-12-29",
+    "titleAr": "تشفير بالبصمة وإخفاء شاشاتك الحساسة في الأماكن العامة!",
+    "hookType": "hf",
+    "hookSrc": "savefix/hf_hooks/hf_35_biometric_lock.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_slate_architect.mp4",
+    "voiceMode": "ghozlan",
+    "accent": "#00f2fe",
+    "screenA": "savefix/app_v2/multi_currency.jpg",
+    "screenB": "savefix/app_v2/on_device_ai_clean.jpg",
+    "spotlightA": {
+      "topPct": 58,
+      "heightPct": 24,
+      "label": "BIOMETRIC + HIDE PRIVATE SCREENS"
+    },
+    "spotlightB": {
+      "topPct": 44,
+      "heightPct": 22,
+      "label": "ALL INTELLIGENCE RUNS LOCALLY"
+    },
+    "tapB": {
+      "x": 82,
+      "y": 53
+    },
+    "headerTag": "BIOMETRIC VAULT + SCREEN PRIVACY",
+    "headerPre": "أرقامك سرية ",
+    "headerAccent": "بالبصمة وإخفاء الشاشة!",
+    "pills": [
+      {
+        "label": "BIOMETRIC GUARD",
+        "value": "FINGERPRINT / PIN LOCK",
+        "color": "#00f2fe"
+      },
+      {
+        "label": "SCREEN SHIELD",
+        "value": "HIDE BALANCES IN PUBLIC",
+        "color": "#00ffa3"
+      }
+    ],
+    "ctaPre": "افتح حساباتك في أي مكان بأمان.. ",
+    "pinnedComment": "لما تفتح تطبيق فلوسك في المواصلات أو الكافيه، بتخاف حد يلمح الرصيد؟ 🔐👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec29-BiometricShield.wav",
+    "durationSec": 15.183333333333334,
+    "durationFrames": 911,
+    "sceneFrames": [
+      266,
+      187,
+      187,
+      271
+    ],
+    "captions": [
+      {
+        "text": "خايف",
+        "startMs": 140,
+        "endMs": 540,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " تفتح",
+        "startMs": 540,
+        "endMs": 983,
+        "timestampMs": 540,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " تطبيق",
+        "startMs": 983,
+        "endMs": 1515,
+        "timestampMs": 983,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " فلوسك",
+        "startMs": 1515,
+        "endMs": 2124,
+        "timestampMs": 1515,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " في",
+        "startMs": 2124,
+        "endMs": 2335,
+        "timestampMs": 2124,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " الكافيه",
+        "startMs": 2335,
+        "endMs": 2939,
+        "timestampMs": 2335,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " أو",
+        "startMs": 2939,
+        "endMs": 3136,
+        "timestampMs": 2939,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " المواصلات؟",
+        "startMs": 3136,
+        "endMs": 4340,
+        "timestampMs": 3136,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "SaveFix",
+        "startMs": 4573,
+        "endMs": 5634,
+        "timestampMs": 4573,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بيديك",
+        "startMs": 5634,
+        "endMs": 6375,
+        "timestampMs": 5634,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " قفل",
+        "startMs": 6375,
+        "endMs": 6666,
+        "timestampMs": 6375,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " بصمة",
+        "startMs": 6666,
+        "endMs": 7172,
+        "timestampMs": 6666,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " وإخفاء",
+        "startMs": 7172,
+        "endMs": 8254,
+        "timestampMs": 7172,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " شاشات",
+        "startMs": 8254,
+        "endMs": 8778,
+        "timestampMs": 8254,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " وتشفير",
+        "startMs": 8778,
+        "endMs": 9374,
+        "timestampMs": 8778,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " محلي!",
+        "startMs": 9374,
+        "endMs": 10373,
+        "timestampMs": 9374,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "خصوصية",
+        "startMs": 10767,
+        "endMs": 11331,
+        "timestampMs": 10767,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " كاملة..",
+        "startMs": 11331,
+        "endMs": 12002,
+        "timestampMs": 11331,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " حمل",
+        "startMs": 12002,
+        "endMs": 12373,
+        "timestampMs": 12002,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 12373,
+        "endMs": 12872,
+        "timestampMs": 12373,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 12872,
+        "endMs": 13502,
+        "timestampMs": 12872,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " من",
+        "startMs": 13502,
+        "endMs": 13674,
+        "timestampMs": 13502,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 13674,
+        "endMs": 14727,
+        "timestampMs": 13674,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      }
+    ]
+  },
+  {
+    "id": "SF-36",
+    "compId": "SaveFix-Dec30-NewYearBudgetPrep",
+    "date": "2026-12-30",
+    "titleAr": "جهّز ميزانية يناير ٢٠٢٧ في ١٠ ثواني بضغطة واحدة!",
+    "hookType": "hf",
+    "hookSrc": "savefix/hf_hooks/hf_36_jan_reset.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_garage_chrome.mp4",
+    "voiceMode": "duo",
+    "accent": "#fbbf24",
+    "screenA": "savefix/app_v2/smart_budget.jpg",
+    "screenB": "savefix/app_v2/holistic_coach.jpg",
+    "spotlightA": {
+      "topPct": 31,
+      "heightPct": 11,
+      "label": "APPLY ALL SUGGESTIONS (1-TAP)"
+    },
+    "spotlightB": {
+      "topPct": 58,
+      "heightPct": 22,
+      "label": "~2,627 EGP / MO SAVINGS PLAN"
+    },
+    "tapB": {
+      "x": 50,
+      "y": 66
+    },
+    "headerTag": "2027 SMART BUDGET GENERATOR",
+    "headerPre": "خطة يناير ٢٠٢٧ ",
+    "headerAccent": "تجهز في ١٠ ثواني!",
+    "pills": [
+      {
+        "label": "ONE TAP APPLY",
+        "value": "AUTO-TUNED CATEGORIES",
+        "color": "#fbbf24"
+      },
+      {
+        "label": "YEARLY TARGET",
+        "value": "+15% BETTER CASH FLOW",
+        "color": "#00ffa3"
+      }
+    ],
+    "ctaPre": "ادخل السنة الجديدة وأنت جاهز.. ",
+    "pinnedComment": "أول هدف مالي حطيته لنفسك في سنة ٢٠٢٧ إيه؟ 🎯👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec30-NewYearBudgetPrep.wav",
+    "durationSec": 15.933333333333334,
+    "durationFrames": 956,
+    "sceneFrames": [
+      300,
+      177,
+      177,
+      302
+    ],
+    "captions": [
+      {
+        "text": "جاهز",
+        "startMs": 140,
+        "endMs": 660,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " لـ",
+        "startMs": 660,
+        "endMs": 954,
+        "timestampMs": 660,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " يناير",
+        "startMs": 954,
+        "endMs": 1715,
+        "timestampMs": 954,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " ٢٠٢٧",
+        "startMs": 1715,
+        "endMs": 2301,
+        "timestampMs": 1715,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " ولا",
+        "startMs": 2301,
+        "endMs": 2684,
+        "timestampMs": 2301,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " نفس",
+        "startMs": 2684,
+        "endMs": 3145,
+        "timestampMs": 2684,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " اللخبطة؟",
+        "startMs": 3145,
+        "endMs": 4900,
+        "timestampMs": 3145,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": "ضغطة",
+        "startMs": 5140,
+        "endMs": 5595,
+        "timestampMs": 5140,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " واحدة",
+        "startMs": 5595,
+        "endMs": 6186,
+        "timestampMs": 5595,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " في",
+        "startMs": 6186,
+        "endMs": 6535,
+        "timestampMs": 6186,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 6535,
+        "endMs": 7343,
+        "timestampMs": 6535,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " بتجهزلك",
+        "startMs": 7343,
+        "endMs": 8235,
+        "timestampMs": 7343,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " ميزانية",
+        "startMs": 8235,
+        "endMs": 9115,
+        "timestampMs": 8235,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " وهدف",
+        "startMs": 9115,
+        "endMs": 9684,
+        "timestampMs": 9115,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " يناير!",
+        "startMs": 9684,
+        "endMs": 10600,
+        "timestampMs": 9684,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": "١٠",
+        "startMs": 11000,
+        "endMs": 11218,
+        "timestampMs": 11000,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " ثواني",
+        "startMs": 11218,
+        "endMs": 11676,
+        "timestampMs": 11218,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " تفرق",
+        "startMs": 11676,
+        "endMs": 11906,
+        "timestampMs": 11676,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " سنة..",
+        "startMs": 11906,
+        "endMs": 12590,
+        "timestampMs": 11906,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " حمل",
+        "startMs": 12590,
+        "endMs": 12851,
+        "timestampMs": 12590,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 12851,
+        "endMs": 13579,
+        "timestampMs": 12851,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 13579,
+        "endMs": 14139,
+        "timestampMs": 13579,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " من",
+        "startMs": 14139,
+        "endMs": 14358,
+        "timestampMs": 14139,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 14358,
+        "endMs": 15480,
+        "timestampMs": 14358,
+        "confidence": 0.98,
+        "speaker": "ghozlan"
+      }
+    ]
+  },
+  {
+    "id": "SF-37",
+    "compId": "SaveFix-Dec31-Finale2027",
+    "date": "2026-12-31",
+    "titleAr": "آخر يوم في السنة: استقبل ٢٠٢٧ بعقل واحد يحمي فلوسك ووقتك!",
+    "hookType": "flow",
+    "hookSrc": "savefix/flow/clean/sf07_cafe_clean_60fps.mp4",
+    "hookCardTop": "",
+    "hookCardBig": "",
+    "stagePlate": "savefix/stage_plates/stage_emblem_cta.mp4",
+    "voiceMode": "tarek",
+    "accent": "#00ffa3",
+    "screenA": "savefix/app/time_cost.png",
+    "screenB": "savefix/app_v2/focus_lock_80.jpg",
+    "spotlightA": {
+      "topPct": 14,
+      "heightPct": 33,
+      "label": "OWN YOUR HOURS"
+    },
+    "spotlightB": {
+      "topPct": 28,
+      "heightPct": 20,
+      "label": "80% FOCUS LOCK DISCIPLINE"
+    },
+    "tapB": {
+      "x": 58,
+      "y": 40
+    },
+    "headerTag": "SAVEFIX 2027 • NEW YEAR MANIFESTO",
+    "headerPre": "استقبل ٢٠٢٧ ",
+    "headerAccent": "بسيطرة كاملة على حياتك!",
+    "pills": [
+      {
+        "label": "YOUR MONEY + TIME",
+        "value": "100% ENCRYPTED ON-DEVICE",
+        "color": "#00f2fe"
+      },
+      {
+        "label": "HAPPY 2027",
+        "value": "ZERO ADS • OFFLINE BRAIN",
+        "color": "#00ffa3"
+      }
+    ],
+    "ctaPre": "سنة ٢٠٢٧ هي سنتك مع ",
+    "pinnedComment": "سنة سعيدة عليكو يا أبطال 🎉 اكتب هدف واحد نفسك تحققه في ٢٠٢٧ مع SaveFix! ❤️👇",
+    "audioSrc": "savefix/dec_series/audio/SaveFix-Dec31-Finale2027.wav",
+    "durationSec": 18.433333333333334,
+    "durationFrames": 1106,
+    "sceneFrames": [
+      428,
+      208,
+      208,
+      262
+    ],
+    "captions": [
+      {
+        "text": "النهاردة",
+        "startMs": 140,
+        "endMs": 1311,
+        "timestampMs": 140,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " آخر",
+        "startMs": 1311,
+        "endMs": 1744,
+        "timestampMs": 1311,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " يوم",
+        "startMs": 1744,
+        "endMs": 2218,
+        "timestampMs": 1744,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " في",
+        "startMs": 2218,
+        "endMs": 2716,
+        "timestampMs": 2218,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " السنة..",
+        "startMs": 2716,
+        "endMs": 3958,
+        "timestampMs": 2716,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " وقتك",
+        "startMs": 3958,
+        "endMs": 4465,
+        "timestampMs": 3958,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " وفلوسك",
+        "startMs": 4465,
+        "endMs": 5223,
+        "timestampMs": 4465,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " محتاجين",
+        "startMs": 5223,
+        "endMs": 6078,
+        "timestampMs": 5223,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " نظام!",
+        "startMs": 6078,
+        "endMs": 7030,
+        "timestampMs": 6078,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": "SaveFix",
+        "startMs": 7273,
+        "endMs": 8093,
+        "timestampMs": 7273,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " بيجمع",
+        "startMs": 8093,
+        "endMs": 8616,
+        "timestampMs": 8093,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " وقتك",
+        "startMs": 8616,
+        "endMs": 9117,
+        "timestampMs": 8616,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " وفلوسك",
+        "startMs": 9117,
+        "endMs": 9927,
+        "timestampMs": 9117,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " وتركيزك",
+        "startMs": 9927,
+        "endMs": 10870,
+        "timestampMs": 9927,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " وعربيتك",
+        "startMs": 10870,
+        "endMs": 11769,
+        "timestampMs": 10870,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " أوفلاين",
+        "startMs": 11769,
+        "endMs": 12569,
+        "timestampMs": 11769,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " بالكامل!",
+        "startMs": 12569,
+        "endMs": 13773,
+        "timestampMs": 12569,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": "كل",
+        "startMs": 14167,
+        "endMs": 14341,
+        "timestampMs": 14167,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " سنة",
+        "startMs": 14341,
+        "endMs": 14517,
+        "timestampMs": 14341,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " وأنت",
+        "startMs": 14517,
+        "endMs": 14737,
+        "timestampMs": 14517,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " أقوى..",
+        "startMs": 14737,
+        "endMs": 15261,
+        "timestampMs": 14737,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " حمل",
+        "startMs": 15261,
+        "endMs": 15382,
+        "timestampMs": 15261,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " SaveFix",
+        "startMs": 15382,
+        "endMs": 16085,
+        "timestampMs": 15382,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " مجانًا",
+        "startMs": 16085,
+        "endMs": 16650,
+        "timestampMs": 16085,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " من",
+        "startMs": 16650,
+        "endMs": 16894,
+        "timestampMs": 16650,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      },
+      {
+        "text": " Google Play.",
+        "startMs": 16894,
+        "endMs": 17967,
+        "timestampMs": 16894,
+        "confidence": 0.98,
+        "speaker": "tarek"
+      }
+    ]
+  }
+]
