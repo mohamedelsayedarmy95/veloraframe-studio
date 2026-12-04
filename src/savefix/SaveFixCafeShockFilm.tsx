@@ -13,7 +13,6 @@ import {
 } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { CameraMotionBlur } from "@remotion/motion-blur";
-import type { Caption } from "@remotion/captions";
 import { compileFilm } from "../engine/compile/compile";
 import { Stage } from "../stage3d/Stage";
 import { OverlayLayer } from "../layer2d/OverlayLayer";
@@ -30,7 +29,6 @@ import {
 } from "./SaveFixKit";
 
 export const SAVEFIX_CAFE_SHOCK_FRAMES = 1440; // 24.00s @ 60fps (12 bars @ 120 BPM)
-const CAPTIONS = useOptionalCaptions("savefix/generated/savefix_sf07_captions.json");
 
 const { cyan: CYAN, emerald: EMERALD, gold: GOLD, coral: CORAL } = SAVEFIX_COLORS;
 
@@ -406,6 +404,8 @@ const VoiceFocusGridOverlay: React.FC<{ isPortrait: boolean; durationFrames: num
 };
 
 export const SaveFixCafeShockFilm: React.FC = () => {
+  const captions = useOptionalCaptions("savefix/generated/savefix_sf07_captions.json");
+
   const { width, height, fps } = useVideoConfig();
   const isPortrait = height > width;
 
@@ -477,7 +477,7 @@ export const SaveFixCafeShockFilm: React.FC = () => {
       </Sequence>
 
       <KineticCaptionsLayer
-        captions={CAPTIONS}
+        captions={captions}
         lang="ar"
         accentColor={GOLD}
         bottomOffsetPx={isPortrait ? 310 : 38}
@@ -488,4 +488,5 @@ export const SaveFixCafeShockFilm: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
 

@@ -13,7 +13,6 @@ import {
 } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { CameraMotionBlur } from "@remotion/motion-blur";
-import type { Caption } from "@remotion/captions";
 import { compileFilm } from "../engine/compile/compile";
 import { Stage } from "../stage3d/Stage";
 import { OverlayLayer } from "../layer2d/OverlayLayer";
@@ -30,7 +29,6 @@ import {
 } from "./SaveFixKit";
 
 export const SAVEFIX_NIGHT_SCROLL_FRAMES = 1440; // 24.00s @ 60fps (12 bars @ 120 BPM)
-const CAPTIONS = useOptionalCaptions("savefix/generated/savefix_sf08_captions.json");
 
 const { cyan: CYAN, emerald: EMERALD, coral: CORAL } = SAVEFIX_COLORS;
 const VIOLET = "#a855f7";
@@ -381,6 +379,8 @@ const SayNoCoachOverlay: React.FC<{ isPortrait: boolean; durationFrames: number 
 };
 
 export const SaveFixNightScrollFilm: React.FC = () => {
+  const captions = useOptionalCaptions("savefix/generated/savefix_sf08_captions.json");
+
   const { width, height, fps } = useVideoConfig();
   const isPortrait = height > width;
 
@@ -452,7 +452,7 @@ export const SaveFixNightScrollFilm: React.FC = () => {
       </Sequence>
 
       <KineticCaptionsLayer
-        captions={CAPTIONS}
+        captions={captions}
         lang="ar"
         accentColor={CYAN}
         bottomOffsetPx={isPortrait ? 310 : 38}
@@ -463,4 +463,5 @@ export const SaveFixNightScrollFilm: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
 
