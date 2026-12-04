@@ -26,6 +26,9 @@ importers:
       '@remotion/cli':
         specifier: 4.0.545
         version: 4.0.545(lightningcss@1.31.1)(postcss@8.5.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(typescript@5.9.3)
+      '@remotion/gif':
+        specifier: 4.0.545
+        version: 4.0.545(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@remotion/google-fonts':
         specifier: 4.0.545
         version: 4.0.545(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -765,6 +768,12 @@ packages:
     resolution: {integrity: sha512-Da7fkR/WJKGwfZekx0b/tM8P2+s6avgh7JUHhoKPC2XvHZ2XlYSpQNNKxS96ISXktMd6JPBQA8+JAZsTQxtj9w==}
     peerDependencies:
       eslint: ^9.0.0 || ^10.0.0
+
+  '@remotion/gif@4.0.545':
+    resolution: {integrity: sha512-Fhti3dlIt1tt5UAzA3nBUubIg/ydVxjSYdINNPED1+/vxbhkDVHQvBSjhtfgpZ0ttoEHqCGp4gX2bEbOS5m7cw==}
+    peerDependencies:
+      react: '>=16.8.0'
+      react-dom: '>=16.8.0'
 
   '@remotion/google-fonts@4.0.545':
     resolution: {integrity: sha512-6Mr929E+ydjbqWVY2+3H6/V6D6uYhl3bQNLMif35INozGT2YXtHmFc5D4kWIE3RwQrP29WH10VGTq2bt4890/w==}
@@ -3157,6 +3166,12 @@ snapshots:
       typescript-eslint: 8.71.2(eslint@10.12.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
     transitivePeerDependencies:
       - supports-color
+
+  '@remotion/gif@4.0.545(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+      remotion: 4.0.545(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
 
   '@remotion/google-fonts@4.0.545(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:

@@ -1,3 +1,4 @@
+﻿import { Gif } from "@remotion/gif";
 import React, { useEffect } from "react";
 import {
   AbsoluteFill,
@@ -226,7 +227,7 @@ const CockpitScene: React.FC = () => {
           filter: "drop-shadow(0 24px 50px rgba(56,189,248,0.35))",
         }}
       >
-        <Img src={staticFile("savefix/fisco/fisco_hover_front.gif")} style={{ width: "100%", height: "100%", objectFit: "contain" }} />
+        <Gif src={staticFile("savefix/fisco/fisco_hover_front.gif")} style={{ width: "100%", height: "100%" }} fit="contain" />
       </div>
     </AbsoluteFill>
   );
@@ -312,10 +313,9 @@ const VoiceTimeCostScene: React.FC = () => {
           transform: `translateY(${floatY}px)`,
         }}
       >
-        <Img
+        <Gif
           src={staticFile("savefix/fisco/fisco_hover_playful_right.gif")}
-          style={{ width: "100%", height: "100%", objectFit: "contain" }}
-        />
+          style={{ width: "100%", height: "100%" }} fit="contain" />
       </div>
     </AbsoluteFill>
   );
@@ -394,7 +394,7 @@ const FocusLockScene: React.FC = () => {
       </CameraMotionBlur>
 
       <div style={{ position: "absolute", left: 105, bottom: 115, width: 225, height: 225, transform: `translateY(${floatY}px)` }}>
-        <Img src={staticFile("savefix/fisco/fisco_hover_low_angle.gif")} style={{ width: "100%", height: "100%", objectFit: "contain" }} />
+        <Gif src={staticFile("savefix/fisco/fisco_hover_low_angle.gif")} style={{ width: "100%", height: "100%" }} fit="contain" />
       </div>
     </AbsoluteFill>
   );
@@ -446,7 +446,7 @@ const FinalePlayScene: React.FC = () => {
           <div style={{ marginTop: 34, display: "inline-block" }}>
             <Img
               src={staticFile("savefix/logo/google_play_badge.webp")}
-              style={{ height: 112, objectFit: "contain", filter: "drop-shadow(0 12px 30px rgba(56,189,248,0.35))" }}
+              style={{ height: 112, filter: "drop-shadow(0 12px 30px rgba(56,189,248,0.35))" }}
             />
           </div>
         </div>
@@ -459,7 +459,7 @@ const FinalePlayScene: React.FC = () => {
             filter: "drop-shadow(0 30px 70px rgba(56,189,248,0.4))",
           }}
         >
-          <Img src={staticFile("savefix/fisco/fisco_hover_front.gif")} style={{ width: "100%", height: "100%", objectFit: "contain" }} />
+          <Gif src={staticFile("savefix/fisco/fisco_hover_front.gif")} style={{ width: "100%", height: "100%" }} fit="contain" />
         </div>
       </div>
     </AbsoluteFill>
@@ -520,3 +520,5 @@ export const SaveFixPlayPromo16x9: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+
