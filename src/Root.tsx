@@ -12,6 +12,15 @@ import { SAVEFIX_NEURAL_SYNC_FRAMES, SaveFixNeuralSyncFilm } from "./savefix/Sav
 import { SaveFixDecemberSeriesFilm, type DecemberReelSpec } from "./savefix/SaveFixDecemberSeriesFilm";
 import decemberSeriesJson from "./savefix/decemberSeriesData.json";
 import { SaveFixStoreCardAr, STORE_CARDS_AR } from "./savefix/SaveFixStoreCardsAr";
+import {
+  WEDDING_DEFAULT_PROPS,
+  WEDDING_DURATION_FRAMES,
+  WEDDING_FPS,
+  WEDDING_HEIGHT,
+  WEDDING_WIDTH,
+  WeddingComposition,
+  WeddingPropsSchema,
+} from "./compositions/wedding-youssef-mai";
 
 const DECEMBER_REELS = decemberSeriesJson as DecemberReelSpec[];
 import { ASPECTS } from "./stage3d/schema";
@@ -156,6 +165,21 @@ export const RemotionRoot: React.FC = () => {
             />
           );
         })}
+      </Folder>
+      <Folder name="Weddings">
+        <Composition
+          id="WeddingYoussefMai"
+          component={WeddingComposition}
+          durationInFrames={WEDDING_DURATION_FRAMES}
+          fps={WEDDING_FPS}
+          width={WEDDING_WIDTH}
+          height={WEDDING_HEIGHT}
+          defaultProps={WEDDING_DEFAULT_PROPS}
+          schema={WeddingPropsSchema}
+          calculateMetadata={({ props }) => ({
+            durationInFrames: Math.round(props.durationInSeconds * WEDDING_FPS),
+          })}
+        />
       </Folder>
       <Folder name="Diagnostics">
         <Composition id="GpuProbe" component={GpuProbe} durationInFrames={60} fps={60} width={1280} height={720} />
