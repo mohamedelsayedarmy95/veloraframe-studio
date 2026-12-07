@@ -1,0 +1,17 @@
+{
+  "tesseract_path": "tesseract",
+  "default_tile_scale": 4,
+  "max_dimension": 4096,
+  "ocr_languages": ["eng", "ara"],
+  "quality_thresholds": {
+    "blur": 100,
+    "min_dimension": 100
+  },
+  "scripts": {
+    "analyze": "scripts/analyze.py",
+    "tile_inspect": "scripts/tile_inspect.py",
+    "compare": "scripts/compare.py",
+    "extract_text": "scripts/extract_text.py",
+    "palette": "scripts/palette.py"
+  }
+}
