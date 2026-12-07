@@ -1,8 +1,8 @@
 /**
  * VeloraFrame Studio | Factory — Engine Core Commands
  *
- * SaveFix-specific commands (validate, render, deliver) moved to SaveFix package.
- * This file only contains engine-core project initialization and asset scanning.
+ * SaveFix-specific commands (render, deliver) moved to SaveFix package.
+ * This file contains engine-core: init, scan, validate.
  */
 
 import { createHash } from "node:crypto";
@@ -11,6 +11,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { defaultAssetDirectory, isPortablePath, parseBrief, starterBrief } from "../src/engine/client/brief";
+import { planProject } from "../src/engine/client/plan";
 import { isWithin, scanProject } from "./lib/client-media";
 
 const root = path.resolve(import.meta.dirname, "..");
@@ -18,6 +19,7 @@ const usage = [
   "VeloraFrame Studio | Factory (Engine Core)",
   "pnpm factory init --name <new-project> --template mobile-app [--parent <folder>]",
   "pnpm factory scan --project <folder> [--assets-dir <relative-folder> | --brief <file>] [--out <folder>]",
+  "pnpm factory validate --project <folder> [--brief <file>] [--out <folder>]",
 ].join("\n");
 const json = (value: unknown) => JSON.stringify(value, null, 2) + "\n";
 const sha256 = (value: string) => createHash("sha256").update(value).digest("hex");
@@ -130,35 +132,79 @@ export async function runFactory([command, ...args]: string[]) {
     await createProject(values.name, values.parent);
     return;
   }
-  if (command !== "scan") throw new Error(usage);
+  if (command === "scan") {
+    const { values } = parseArgs({
+      args, options: {
+        project: { type: "string" }, brief: { type: "string" }, "assets-dir": { type: "string" }, out: { type: "string" },
+      },
+    });
+    if (!values.project || (values["assets-dir"] !== undefined && values.brief !== undefined)) throw new Error(usage);
 
-  const { values } = parseArgs({
-    args, options: {
-      project: { type: "string" }, brief: { type: "string" }, "assets-dir": { type: "string" }, out: { type: "string" },
-    },
-  });
-  if (!values.project || (values["assets-dir"] !== undefined && values.brief !== undefined)) throw new Error(usage);
+    const project = await realpath(values.project);
+    if (!(await lstat(project)).isDirectory()) throw new Error("--project must be a directory");
 
-  const project = await realpath(values.project);
-  if (!(await lstat(project)).isDirectory()) throw new Error("--project must be a directory");
+    const brief = values["assets-dir"] === undefined
+      ? await loadBrief(path.resolve(values.brief ?? path.join(project, "brief.json")), values.brief === undefined, values.brief === undefined ? project : undefined)
+      : null;
 
-  const brief = values["assets-dir"] === undefined
-    ? await loadBrief(path.resolve(values.brief ?? path.join(project, "brief.json")), values.brief === undefined, values.brief === undefined ? project : undefined)
-    : null;
+    const assetDirectory = (values["assets-dir"] ?? brief?.brief.assets.directory ?? defaultAssetDirectory).replaceAll("\\", "/");
+    if (!isPortablePath(assetDirectory)) throw new Error("Asset directory must be a portable project-relative path.");
 
-  const assetDirectory = (values["assets-dir"] ?? brief?.brief.assets.directory ?? defaultAssetDirectory).replaceAll("\\", "/");
-  if (!isPortablePath(assetDirectory)) throw new Error("Asset directory must be a portable project-relative path.");
+    const output = await resolveEvidenceDirectory(project, values.out ?? path.join(root, "out", "factory", sha256(project).slice(0, 16)));
+    const manifest = await scanProject(project, assetDirectory, output);
+    await publish(output, "manifest", manifest);
 
-  const output = await resolveEvidenceDirectory(project, values.out ?? path.join(root, "out", "factory", sha256(project).slice(0, 16)));
-  const manifest = await scanProject(project, assetDirectory, output);
-  await publish(output, "manifest", manifest);
+    const errors = manifest.diagnostics.filter((item) => item.severity === "error");
+    console.log("Scanned " + manifest.assets.length + " readable assets, " + errors.length + " errors and " +
+      (manifest.diagnostics.length - errors.length) + " warnings. Licensing and privacy are unverified.");
+    for (const issue of errors) console.error(issue.code + " " + issue.path + ": " + issue.message);
 
-  const errors = manifest.diagnostics.filter((item) => item.severity === "error");
-  console.log("Scanned " + manifest.assets.length + " readable assets, " + errors.length + " errors and " +
-    (manifest.diagnostics.length - errors.length) + " warnings. Licensing and privacy are unverified.");
-  for (const issue of errors) console.error(issue.code + " " + issue.path + ": " + issue.message);
+    if (errors.length) process.exitCode = 1;
+    return;
+  }
+  if (command === "validate") {
+    const { values } = parseArgs({
+      args, options: {
+        project: { type: "string" }, brief: { type: "string" }, out: { type: "string" },
+      },
+    });
+    if (!values.project) throw new Error(usage);
 
-  if (errors.length) process.exitCode = 1;
+    const project = await realpath(values.project);
+    if (!(await lstat(project)).isDirectory()) throw new Error("--project must be a directory");
+
+    const brief = await loadBrief(path.resolve(values.brief ?? path.join(project, "brief.json")), false, project);
+    if (!brief) throw new Error("Brief resolution failed unexpectedly");
+    const assetDirectory = (brief.brief.assets.directory ?? defaultAssetDirectory).replaceAll("\\", "/");
+    if (!isPortablePath(assetDirectory)) throw new Error("Asset directory must be a portable project-relative path.");
+
+    const output = await resolveEvidenceDirectory(project, values.out ?? path.join(root, "out", "factory", sha256(project).slice(0, 16)));
+    const manifest = await scanProject(project, assetDirectory, output);
+
+    const plan = planProject(brief.brief, manifest.assets);
+
+    const usedPaths = new Set<string>();
+    for (const shot of plan.shots) {
+      if (shot.asset?.path) usedPaths.add(shot.asset.path);
+    }
+    const relevantErrors = manifest.diagnostics.filter((item) =>
+      item.severity === "error" && usedPaths.has(item.path)
+    );
+    if (relevantErrors.length) {
+      console.log("Scanned " + manifest.assets.length + " readable assets, " + relevantErrors.length + " relevant errors and " +
+        (manifest.diagnostics.length - relevantErrors.length) + " other issues. Licensing and privacy are unverified.");
+      for (const issue of relevantErrors) console.error(issue.code + " " + issue.path + ": " + issue.message);
+      throw new Error("Validation requires usable media for all referenced assets.");
+    }
+
+    await publish(output, "plan", {
+      ...plan, sourceBriefVersion: brief.sourceVersion, manifestSha256: sha256(json(manifest)),
+      clearance: { licensing: manifest.analysis.licensing, privacy: manifest.analysis.privacy },
+    });
+    console.log("Validated " + plan.shots.length + " shots and " + plan.totalFrames + " frames.");
+    return;
+  }
+  throw new Error(usage);
 }
 
 if (path.resolve(process.argv[1] ?? "") === fileURLToPath(import.meta.url)) {
