@@ -1,0 +1,15 @@
+node_modules
+dist
+build
+.DS_Store
+.env
+
+# Render outputs, logs and caches are never committed.
+out
+*.log
+.cache
+PROJECTS/
+__pycache__/
+*.mp3
+*.wav
+*.vtt
