@@ -8,7 +8,7 @@ import { appSpring } from "../../motion/springPresets";
 import type { Look } from "../../looks";
 import type { Palette } from "../../stage3d/schema";
 import { cssColor, formatNumber, safeRect, typeStyle } from "../layout";
-import { arabicStyle, hasArabic } from "../text/arabic";
+import { directionOf, scriptStyle } from "../text/arabic";
 import type { ChartElement, CounterElement } from "../schema";
 
 /**
@@ -71,9 +71,7 @@ export const CounterView: React.FC<{ el: CounterElement; ctx: Ctx; align: "start
   const ink = el.color ? cssColor(el.color, ctx.palette) : ctx.palette.ink;
   const textAlign = align === "start" ? "left" : align === "end" ? "right" : "center";
   const role = typeStyle(el.role, ctx.look, { width, height });
-  const num = hasArabic(formatNumber(value, el.decimals, el.digits, el.grouping) + el.prefix + el.suffix)
-    ? arabicStyle(role)
-    : role;
+  const num = scriptStyle(formatNumber(value, el.decimals, el.digits, el.grouping) + el.prefix + el.suffix, role);
   return (
     <div style={{ textAlign, opacity: enter, transform: `translateY(${(1 - enter) * num.fontSize * 0.2}px)` }}>
       <div style={{ ...num, color: ink, whiteSpace: "nowrap" }}>
@@ -83,8 +81,9 @@ export const CounterView: React.FC<{ el: CounterElement; ctx: Ctx; align: "start
       </div>
       {el.label ? (
         <div
+          dir={directionOf(el.label)}
           style={{
-            ...typeStyle("label", ctx.look, { width, height }),
+            ...scriptStyle(el.label, typeStyle("label", ctx.look, { width, height }), true),
             color: ctx.palette.primary,
             marginTop: num.fontSize * 0.12,
           }}
@@ -111,8 +110,9 @@ export const ChartView: React.FC<{ el: ChartElement; series: number[]; ctx: Ctx;
   const p = applyEase("expoOut", frame / fps, lengthToSeconds(el.length, fps, ctx.grid), fps);
   const label = el.label ? (
     <div
+      dir={directionOf(el.label)}
       style={{
-        ...typeStyle("label", ctx.look, { width, height }),
+        ...scriptStyle(el.label, typeStyle("label", ctx.look, { width, height }), true),
         color: ctx.palette.primary,
         marginBottom: unit * 0.012,
       }}
@@ -121,7 +121,7 @@ export const ChartView: React.FC<{ el: ChartElement; series: number[]; ctx: Ctx;
     </div>
   ) : null;
   const valueStyle = {
-    ...typeStyle("title", ctx.look, { width, height }),
+    ...scriptStyle(formatNumber(0, 0, el.digits) + el.suffix, typeStyle("title", ctx.look, { width, height })),
     color: ink,
     fontVariantNumeric: "tabular-nums" as const,
   };
@@ -169,7 +169,7 @@ export const ChartView: React.FC<{ el: ChartElement; series: number[]; ctx: Ctx;
             ...valueStyle,
           }}
         >
-          {formatNumber(value * p, 0)}
+          {formatNumber(value * p, 0, el.digits)}
           <span style={{ color: ctx.palette.accent }}>{el.suffix}</span>
         </div>
       </div>
@@ -184,6 +184,35 @@ export const ChartView: React.FC<{ el: ChartElement; series: number[]; ctx: Ctx;
   const span = max - min || 1;
   const x = (i: number) => (series.length === 1 ? w / 2 : (i / (series.length - 1)) * w);
   const y = (v: number) => pad + (1 - (v - min) / span) * (h - 2 * pad);
+
+  /** One name under each value, centred on it. */
+  const names = (centre: (i: number) => number, room: number) =>
+    el.labels ? (
+      <div style={{ position: "relative", height: unit * 0.045 }}>
+        {el.labels.slice(0, series.length).map((name, i) => {
+          const style = scriptStyle(name, typeStyle("label", ctx.look, { width, height }), true);
+          return (
+            <div
+              key={i}
+              dir={directionOf(name)}
+              style={{
+                ...style,
+                position: "absolute",
+                top: unit * 0.012,
+                left: centre(i) - room / 2,
+                width: room,
+                textAlign: "center",
+                whiteSpace: "nowrap",
+                color: ink,
+                opacity: 0.75 * Math.min(1, Math.max(0, p * series.length - i * 0.6)),
+              }}
+            >
+              {name}
+            </div>
+          );
+        })}
+      </div>
+    ) : null;
 
   if (el.chart === "bar") {
     const slot = w / series.length;
@@ -213,6 +242,7 @@ export const ChartView: React.FC<{ el: ChartElement; series: number[]; ctx: Ctx;
             );
           })}
         </svg>
+        {names((i) => i * slot + slot / 2, slot)}
       </div>
     );
   }
@@ -239,12 +269,18 @@ export const ChartView: React.FC<{ el: ChartElement; series: number[]; ctx: Ctx;
       <div
         style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", marginBottom: unit * 0.012 }}
       >
-        <div style={{ ...typeStyle("label", ctx.look, { width, height }), color: ctx.palette.primary }}>
+        <div
+          dir={directionOf(el.label ?? "")}
+          style={{
+            ...scriptStyle(el.label ?? "", typeStyle("label", ctx.look, { width, height }), true),
+            color: ctx.palette.primary,
+          }}
+        >
           {el.label ?? ""}
         </div>
         {el.showValue && !spark ? (
           <div style={{ ...valueStyle, whiteSpace: "nowrap" }}>
-            {formatNumber(valueAtP, 0)}
+            {formatNumber(valueAtP, 0, el.digits)}
             <span style={{ color: ctx.palette.accent }}>{el.suffix}</span>
           </div>
         ) : null}
@@ -304,6 +340,7 @@ export const ChartView: React.FC<{ el: ChartElement; series: number[]; ctx: Ctx;
           />
         </svg>
       </div>
+      {spark ? null : names(x, w / Math.max(1, series.length - 1))}
     </div>
   );
 };

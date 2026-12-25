@@ -14,6 +14,7 @@ Describe a film as data and render it as cinematic 3D motion graphics. VeloraFra
 - **3D scenes:** lettering, logos, GLB models, particles, cloners, morphs, and images and video in depth.
 - **Cinema finishing:** lights with shadows and visible beams, reflective floors, depth of field, motion blur and color grading.
 - **Arabic and Latin type:** letter and word animation that keeps Arabic letters joined, with right-to-left layout.
+- **Films from pictures:** a folder of photos becomes an edited film with its own music, in every aspect.
 - **Sound:** music, voice-over and effects on the timeline. Any animated value can follow the beat.
 - **Repeatable output:** every value depends only on the frame, and a command checks that frames render identically.
 
@@ -71,12 +72,25 @@ export const hello: FilmSpecInput = {
 
 Add `hello` to the list in [src/films/index.ts](src/films/index.ts), then run `pnpm preview hello-16x9`. The [FilmSpec cookbook](docs/FILMSPEC_COOKBOOK.md) has a short working example of each capability.
 
+## Make a film from pictures
+
+```sh
+pnpm direct path/to/photos --title "Summer" --subtitle "2026"
+pnpm preview public/photo-films/photos/film.json --aspect 9x16 --final
+pnpm qc out/final/photos-9x16.mp4
+```
+
+`pnpm direct` measures each picture and leaves out near-duplicates and blurred shots. It matches the colors, frames every shot around its subject, cuts on the beat and writes music to the film's length. Use `--music track.mp3` for your own track. The result is an ordinary film specification in JSON, so you can edit it before rendering. Everything runs on your machine, the original files are not changed, and the output folder is not stored in Git. All options are listed at the top of [scripts/direct.ts](scripts/direct.ts).
+
 ## Commands
 
 | Command | What it does |
 | :--- | :--- |
 | `pnpm dev` | Open Remotion Studio |
 | `pnpm preview <CompositionId>` | Render a half-size review video with sound into `out/preview` |
+| `pnpm preview <id or film.json> --final` | Render the finished film with sound into `out/final` |
+| `pnpm direct <folder> --title <text>` | Make a film from a folder of pictures |
+| `pnpm qc <file.mp4>` | Check a video for black or frozen parts, missing sound and loudness |
 | `pnpm audio:analyze <file>` | Read the tempo, beats and frequency bands of a track |
 | `pnpm score` / `pnpm media` | Rebuild the demo music / demo pictures and model |
 | `pnpm voice <lines.json>` | Make a draft voice-over with word timings (Windows) |

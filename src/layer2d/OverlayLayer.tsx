@@ -16,7 +16,9 @@ import { HudView } from "./hud/HudView";
 import { aspectOf, elementBox, safeRect, typeStyle } from "./layout";
 import { screenViewport } from "../engine/client/screen";
 import { editorialLayout, type EditorialBinding } from "../engine/client/editorial";
+import { directionOf } from "./text/arabic";
 import { TextView } from "./text/TextView";
+import { plateStyle, Scrim } from "./Backing";
 import { Captions } from "./text/Captions";
 import { editorialContinuityOpacity } from "../engine/client/shot-continuity";
 
@@ -137,7 +139,7 @@ const ElementFrame: React.FC<{
         width: region.width,
         align: layout.align,
       }
-    : elementBox(el, { width, height });
+    : elementBox(el, { width, height }, el.kind === "text" ? directionOf(el.content) : "ltr");
   const exit = el.exit === "none" ? 0 : applyEase("smooth", frame / fps - (o.outSec - o.inSec), EXIT_SECONDS, fps);
   const directed = editorial?.template === "studio-cut-v2" && editorial.motion === "expressive";
   const sceneIndex = directed ? compiled.stage.scenes.findIndex((s) => s.id === o.sceneId) : -1;
@@ -176,12 +178,25 @@ const ElementFrame: React.FC<{
         ...(editorial?.motion === "expressive" ? { boxShadow: "0 12px 34px #050e2640" } : {}),
       }
     : undefined;
+  const visible = (1 - exit) * continuity;
+  const plate =
+    el.backdrop?.style === "plate" ? plateStyle(el.backdrop, compiled.palette, { width, height }) : undefined;
   return (
-    <div style={{ ...style, display: "flex", justifyContent: justify, opacity: (1 - exit) * continuity }}>
-      <div ref={box} style={{ transform: `translateY(${shift}px)`, ...pill }}>
-        {content}
+    <>
+      {el.backdrop?.style === "scrim" ? (
+        <Scrim
+          backdrop={el.backdrop}
+          anchor={el.backdrop.side ?? el.anchor}
+          palette={compiled.palette}
+          opacity={visible}
+        />
+      ) : null}
+      <div style={{ ...style, display: "flex", justifyContent: justify, opacity: visible }}>
+        <div ref={box} style={{ transform: `translateY(${shift}px)`, ...plate, ...pill }}>
+          {content}
+        </div>
       </div>
-    </div>
+    </>
   );
 };
 

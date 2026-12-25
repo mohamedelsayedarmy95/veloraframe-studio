@@ -19,6 +19,7 @@ import { MorphNode } from "./nodes/MorphNode";
 import { ParticlesNode } from "./nodes/ParticlesNode";
 import { PrimitiveNode } from "./nodes/PrimitiveNode";
 import { Text3DNode } from "./nodes/Text3DNode";
+import { pinToFrame } from "./nodes/frame";
 import { nodeMatrix } from "./nodes/transform";
 import { compositeAt, resolveColor, type FilmPlan, type PlannedScene } from "./plan";
 import { ScenePipeline, type PipelineStructure } from "./post/ScenePipeline";
@@ -139,7 +140,8 @@ const StageCompositor: React.FC<{ plan: FilmPlan; registry: Registry; motionBlur
     }
     const open = Math.max(...blur.map((b) => b.shutter)) / 360 / plan.fps;
     for (let i = 0; i < samples; i++) compositor.accumulate(gl, draw(t + (open * i) / samples), i, samples);
-    compositor.renderAccumulated(gl, { frame, grain: to.grain });
+    const grain = from && c.mode === "transition" ? from.grain + (to.grain - from.grain) * c.progress : to.grain;
+    compositor.renderAccumulated(gl, { frame, grain });
   }, 1);
 
   return null;
@@ -375,12 +377,13 @@ function onScreen(p: THREE.Vector3, camera: THREE.PerspectiveCamera): THREE.Vect
 
 /** Places a node (and everything it draws) in the scene, following its parents. */
 const NodeFrame: React.FC<{ node: NodeSpec; children: React.ReactNode }> = ({ node, children }) => {
-  const { nodes } = useSceneRuntime();
+  const { nodes, camera } = useSceneRuntime();
   const group = useRef<THREE.Group>(null);
   useSceneUpdate((ctx) => {
     const g = group.current;
     if (!g) return;
     const { matrix, visible } = nodeMatrix(node, nodes, ctx);
+    if ((node.type === "image" || node.type === "video") && node.frame) pinToFrame(matrix, node.frame, camera);
     g.matrix.copy(matrix);
     g.matrixWorldNeedsUpdate = true;
     g.visible = visible;

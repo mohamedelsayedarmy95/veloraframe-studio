@@ -142,7 +142,7 @@ export const TextView: React.FC<{
 }> = ({ el, look, palette, boxWidth, align, seed }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
-  const baseStyle = typeStyle(el.role, look, { width, height });
+  const baseStyle = typeStyle(el.role, look, { width, height }, el.size);
   const needsShaping = hasArabic(el.content);
   const base = needsShaping ? arabicStyle(baseStyle, el.role === "label") : baseStyle;
   const style = { ...base, fontSize: base.fontSize * fitScale(el.content, base, boxWidth) };

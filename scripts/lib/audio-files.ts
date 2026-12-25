@@ -46,6 +46,19 @@ export function normalizeSpeech(input: string, output: string) {
   ]);
 }
 
+/**
+ * Sets a finished mix to a loudness with one constant gain, so its dynamics stay as mixed. A limiter
+ * working on an oversampled signal catches the peaks that would pass `peakDb`. Silence stays silent.
+ */
+export function normalizeProgram(input: string, output: string, target: { lufs: number; peakDb: number }) {
+  const { lufs } = loudness(input);
+  const gain = lufs > -60 ? Math.min(18, target.lufs - lufs) : 0;
+  // Encoding to AAC adds a little to the peaks: leave room for it.
+  const ceiling = 10 ** ((target.peakDb - 0.5) / 20);
+  const filter = `volume=${gain.toFixed(2)}dB,aresample=192000,alimiter=limit=${ceiling.toFixed(4)}:attack=4:release=60:level=disabled:latency=1,aresample=48000`;
+  ffmpeg(["-v", "error", "-y", "-i", input, "-af", filter, "-c:a", "pcm_s24le", output]);
+}
+
 /** Writes interleaved stereo float samples as a 16-bit WAV with triangular dither. */
 export function writeWav(file: string, interleaved: Float32Array, rate: number) {
   const noise = rng(1, "dither");

@@ -6,6 +6,7 @@ import type { Look } from "../../looks";
 import type { Palette } from "../../stage3d/schema";
 import { cssColor, formatNumber, safeRect, typeStyle } from "../layout";
 import type { HudElement } from "../schema";
+import { directionOf, scriptStyle } from "../text/arabic";
 
 /** HUD kit: corner brackets with a scan line, a rotating reticle, and a telemetry readout. */
 export const HudView: React.FC<{ el: HudElement; look: Look; palette: Palette; boxWidth: number }> = ({
@@ -60,8 +61,9 @@ export const HudView: React.FC<{ el: HudElement; look: Look; palette: Palette; b
         </svg>
         {el.label ? (
           <div
+            dir={directionOf(el.label)}
             style={{
-              ...label,
+              ...scriptStyle(el.label, label, true),
               color,
               position: "absolute",
               left: arm * 0.4,
@@ -138,9 +140,19 @@ export const HudView: React.FC<{ el: HudElement; look: Look; palette: Palette; b
 
   // telemetry
   const value = typeStyle("title", look, { width, height });
+  const dir = directionOf([el.label ?? "", ...el.rows.map((row) => row.label)].join(" "));
   return (
-    <div style={{ width: boxWidth, borderLeft: `${unit * 0.003}px solid ${color}`, paddingLeft: unit * 0.018 }}>
-      {el.label ? <div style={{ ...label, color, marginBottom: unit * 0.012 }}>{el.label}</div> : null}
+    <div
+      dir={dir}
+      style={{
+        width: boxWidth,
+        borderInlineStart: `${unit * 0.003}px solid ${color}`,
+        paddingInlineStart: unit * 0.018,
+      }}
+    >
+      {el.label ? (
+        <div style={{ ...scriptStyle(el.label, label, true), color, marginBottom: unit * 0.012 }}>{el.label}</div>
+      ) : null}
       {el.rows.map((row, i) => {
         const delay = i * 4;
         const enter = Math.max(0, Math.min(1, appSpring({ frame, fps, preset: look.spring, delay })));
@@ -155,13 +167,19 @@ export const HudView: React.FC<{ el: HudElement; look: Look; palette: Palette; b
               justifyContent: "space-between",
               alignItems: "baseline",
               opacity: enter,
-              transform: `translateX(${(1 - enter) * -unit * 0.02}px)`,
+              transform: `translateX(${(1 - enter) * (dir === "rtl" ? unit : -unit) * 0.02}px)`,
               marginBottom: unit * 0.006,
             }}
           >
-            <span style={{ ...label, color: palette.ink, opacity: 0.6 }}>{row.label}</span>
+            <span style={{ ...scriptStyle(row.label, label, true), color: palette.ink, opacity: 0.6 }}>
+              {row.label}
+            </span>
             <span
-              style={{ ...value, fontFamily: label.fontFamily, color: palette.ink, fontVariantNumeric: "tabular-nums" }}
+              style={{
+                ...scriptStyle(`${row.value}${row.suffix}`, { ...value, fontFamily: label.fontFamily }),
+                color: palette.ink,
+                fontVariantNumeric: "tabular-nums",
+              }}
             >
               {shown}
               <span style={{ color: palette.accent }}>{row.suffix}</span>

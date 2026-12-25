@@ -3,7 +3,7 @@ import { useCurrentFrame, useVideoConfig } from "remotion";
 import { measureText } from "@remotion/layout-utils";
 import { appSpring, type SpringPresetName } from "../../motion/springPresets";
 import type { Reveal } from "../schema";
-import { directionOf, kashidaPoint, textUnits, type TextUnit } from "./arabic";
+import { directionOf, kashidaPoint, letterClusters, textUnits, type TextUnit } from "./arabic";
 
 /**
  * Word-level reveals for any script. Each unit is one browser-shaped run, so Arabic letters stay
@@ -214,15 +214,19 @@ const Typed: React.FC<{ text: string; tint: (offset: number) => string; accent: 
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const letters = letterClusters(text);
   const count = Math.floor((frame / fps) * 26);
   return (
     <>
-      {Array.from(text).map((ch, i) => (
+      {letters.map((letter, i) => (
         <span
           key={i}
-          style={{ opacity: i < count ? 1 : 0, color: i >= count - 1 && count <= text.length ? accent : tint(i) }}
+          style={{
+            opacity: i < count ? 1 : 0,
+            color: i >= count - 1 && count <= letters.length ? accent : tint(letter.start),
+          }}
         >
-          {ch}
+          {letter.text}
         </span>
       ))}
     </>
@@ -280,10 +284,12 @@ export const WordReveal: React.FC<{
         validateFontIsLoaded: false,
       }).width;
     tatweel = Math.max(1, measure("\u0640"));
-    const stretchy = units.filter((u) => u.dir === "rtl" && kashidaPoint(u.text) !== null).length;
-    // The open line must fit on the line it settles into, or words would jump between lines.
-    const room = boxWidth * 0.97 - measure(text);
-    reach = stretchy === 0 ? 0 : Math.max(0, Math.min(style.fontSize * 2.2, room / stretchy));
+    // Every open line must fit on the line it settles into, or words would jump between lines.
+    const rooms = text.split("\n").flatMap((line) => {
+      const stretchy = textUnits(line).filter((u) => u.dir === "rtl" && kashidaPoint(u.text) !== null).length;
+      return stretchy ? [(boxWidth * 0.97 - measure(line)) / stretchy] : [];
+    });
+    reach = rooms.length ? Math.max(0, Math.min(style.fontSize * 2.2, ...rooms)) : 0;
   }
   return (
     <div dir={dir} style={style}>

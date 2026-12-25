@@ -29,6 +29,13 @@ export function arabicStyle<T extends React.CSSProperties & { fontSize: number }
   };
 }
 
+/** `style`, adjusted when the text is Arabic. For labels that sit outside the word reveals. */
+export const scriptStyle = <T extends React.CSSProperties & { fontSize: number }>(
+  text: string,
+  style: T,
+  small = false,
+): T => (hasArabic(text) ? arabicStyle(style, small) : style);
+
 export interface TextUnit {
   text: string;
   /** Character offset in the source text (for emphasis). */
@@ -64,6 +71,10 @@ export function textUnits(text: string): TextUnit[] {
   }
   return units;
 }
+
+/** Letters with their vowel marks attached, and where each one starts in the text. */
+export const letterClusters = (text: string): Array<{ text: string; start: number }> =>
+  [...text.matchAll(/\P{M}\p{M}*|\p{M}+/gu)].map((m) => ({ text: m[0], start: m.index }));
 
 // Letters that never connect to the letter after them.
 const NO_JOIN_AFTER =

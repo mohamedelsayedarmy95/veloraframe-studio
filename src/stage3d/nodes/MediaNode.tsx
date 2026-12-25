@@ -11,6 +11,8 @@ import { applyMaterialAnimation, createMaterial, materialRecipe } from "../mater
 import { useSceneRuntime, useSceneUpdate } from "../runtime";
 import type { ImageNodeSpec, VideoNodeSpec } from "../schema";
 import { cardGeometry } from "./cardGeometry";
+import { coverCrop } from "./crop";
+import { frameCardSize } from "./frame";
 
 /**
  * Pictures and footage as objects in the 3D scene: cards with rounded corners, thickness and bend,
@@ -42,7 +44,7 @@ const WINDOW_FRAGMENT = /* glsl */ `
 vec2 ueWindow(vec2 uv) {
   float margin = clamp(0.2 * uUeRelief * uUeScale.x, 0.0, 0.12);
   uv = uUeCrop.zw + ((uv - uUeCrop.zw) / uUeCrop.xy * (1.0 - 2.0 * margin) + margin) * uUeCrop.xy;
-  vec2 slope = -vUeView.xy / max(vUeView.z, 0.05) * uUeRelief * uUeScale * uUeCrop.xy;
+  vec2 slope = -(vUeView.xy / max(vUeView.z, 0.05) + uUeSway) * uUeRelief * uUeScale * uUeCrop.xy;
   const int STEPS = 48;
   float before = 0.0;
   for (int i = 1; i <= STEPS; i++) {
@@ -68,7 +70,7 @@ function lookThrough(material: THREE.MeshPhysicalMaterial, uniforms: Record<stri
     shader.fragmentShader = shader.fragmentShader
       .replace(
         "#include <common>",
-        `#include <common>\nvarying vec3 vUeView;\nuniform sampler2D uUeDepth;\nuniform float uUeRelief;\nuniform vec2 uUeScale;\nuniform vec4 uUeCrop;\n${WINDOW_FRAGMENT}`,
+        `#include <common>\nvarying vec3 vUeView;\nuniform sampler2D uUeDepth;\nuniform float uUeRelief;\nuniform vec2 uUeSway;\nuniform vec2 uUeScale;\nuniform vec4 uUeCrop;\n${WINDOW_FRAGMENT}`,
       )
       .replace("#include <map_fragment>", `vec2 ueUv = ueWindow(vMapUv);\n${chunk("map_fragment", "vMapUv")}`)
       .replace("#include <emissivemap_fragment>", chunk("emissivemap_fragment", "vEmissiveMapUv"));
@@ -105,29 +107,32 @@ const Card: React.FC<{
   relief: THREE.Texture | null;
   pictureAspect: number;
 }> = ({ spec, texture, relief, pictureAspect }) => {
-  const { palette } = useSceneRuntime();
-  const aspect = spec.aspect ?? pictureAspect;
+  const { palette, camera } = useSceneRuntime();
+  const pinned = spec.frame ? frameCardSize(spec.frame, camera.aspect) : null;
+  const aspect = pinned ? pinned.width / pinned.height : (spec.aspect ?? pictureAspect);
+  const width = pinned?.width ?? spec.width;
   const solid = relief !== null && "reliefMode" in spec && spec.reliefMode === "solid";
   const geometry = useMemo(() => {
-    const height = spec.width / aspect;
+    const height = width / aspect;
     const fine = 320;
     return cardGeometry({
-      width: spec.width,
+      width,
       height,
-      radius: spec.radius * Math.min(spec.width, height),
+      radius: spec.radius * Math.min(width, height),
       thickness: spec.thickness,
       curve: spec.curve,
       segments: solid ? [fine, Math.max(8, Math.round(fine / aspect))] : [spec.curve === 0 ? 1 : 64, 1],
     });
-  }, [spec.width, spec.radius, spec.thickness, spec.curve, aspect, solid]);
+  }, [width, spec.radius, spec.thickness, spec.curve, aspect, solid]);
   const depth = useMemo(
     () => ({
       uUeDepth: { value: relief },
       uUeRelief: { value: 0 },
-      uUeScale: { value: new THREE.Vector2(1 / spec.width, aspect / spec.width) },
+      uUeSway: { value: new THREE.Vector2() },
+      uUeScale: { value: new THREE.Vector2(1 / width, aspect / width) },
       uUeCrop: { value: new THREE.Vector4(1, 1, 0, 0) },
     }),
-    [relief, spec.width, aspect],
+    [relief, width, aspect],
   );
   const surface = useMemo(() => {
     const material = surfaceMaterial(spec);
@@ -139,20 +144,9 @@ const Card: React.FC<{
   useEffect(() => () => surface.dispose(), [surface]);
   useEffect(() => () => body.dispose(), [body]);
 
-  // A cover crop: fills the card's shape without distorting the picture.
-  const crop = useMemo(() => {
-    const [x, y] = aspect > pictureAspect ? [1, pictureAspect / aspect] : [aspect / pictureAspect, 1];
-    return {
-      repeat: new THREE.Vector2(x, y),
-      offset: new THREE.Vector2((1 - x) * spec.focusPoint[0], (1 - y) * (1 - spec.focusPoint[1])),
-    };
-  }, [aspect, pictureAspect, spec.focusPoint]);
-
   useLayoutEffect(() => {
     for (const map of [texture, relief]) {
       if (!map) continue;
-      map.repeat.copy(crop.repeat);
-      map.offset.copy(crop.offset);
       map.anisotropy = 8;
     }
     if (texture.colorSpace !== THREE.SRGBColorSpace) {
@@ -163,11 +157,18 @@ const Card: React.FC<{
     surface.map = texture;
     surface.emissiveMap = surface.emissive.r > 0 ? texture : null;
     surface.displacementMap = solid ? relief : null;
-    depth.uUeCrop.value.set(crop.repeat.x, crop.repeat.y, crop.offset.x, crop.offset.y);
     if (first) surface.needsUpdate = true;
-  }, [texture, relief, solid, crop, surface, depth]);
+  }, [texture, relief, solid, surface]);
 
   useSceneUpdate((ctx) => {
+    const [fx, fy] = spec.focusPoint;
+    const focus = [fx + evalNumber(spec.pan[0], ctx), fy + evalNumber(spec.pan[1], ctx)] as const;
+    const crop = coverCrop(aspect, pictureAspect, focus, evalNumber(spec.zoom, ctx));
+    for (const map of [texture, relief]) {
+      map?.repeat.set(...crop.repeat);
+      map?.offset.set(...crop.offset);
+    }
+    depth.uUeCrop.value.set(...crop.repeat, ...crop.offset);
     const opacity = evalNumber(spec.opacity, ctx);
     const transparent = spec.blend === "soft" || spec.blend === "add" || opacity < 1;
     if (surface.transparent !== transparent) {
@@ -180,10 +181,14 @@ const Card: React.FC<{
     else surface.color.setScalar(intensity);
     if (relief && "relief" in spec) {
       depth.uUeRelief.value = evalNumber(spec.relief, ctx);
+      depth.uUeSway.value.set(evalNumber(spec.sway[0], ctx), evalNumber(spec.sway[1], ctx));
       surface.displacementScale = solid ? depth.uUeRelief.value : 0;
       surface.displacementBias = -surface.displacementScale / 2;
     }
-    body.transparent = opacity < 1;
+    if (body.transparent !== opacity < 1) {
+      body.transparent = opacity < 1;
+      body.needsUpdate = true;
+    }
     body.opacity = opacity;
     applyMaterialAnimation(body, spec.edge, ctx);
   });

@@ -53,6 +53,10 @@ const Common = {
   offset: z.tuple([z.number(), z.number()]).default([0, 0]),
   /** Box width as a fraction of the safe area width. */
   width: z.number().min(0.05).max(1).default(0.8),
+  /**
+   * Text alignment inside the box, in reading direction: `start` is the right side for Arabic.
+   * Default: the side the element is anchored to.
+   */
   align: z.enum(["start", "center", "end"]).optional(),
   /** When the element starts appearing (scene-relative TimeRef; default: scene start). */
   at: TimeRefSchema.optional(),
@@ -60,6 +64,19 @@ const Common = {
   out: TimeRefSchema.optional(),
   exit: z.enum(["fade", "rise", "sink", "none"]).default("fade"),
   color: ColorRefSchema.optional(),
+  /**
+   * Keeps the element readable over a busy picture. scrim: the frame darkens softly from the side the
+   * element is anchored to (for light looks, it lightens). plate: a rounded panel behind the element.
+   */
+  backdrop: z
+    .object({
+      style: z.enum(["scrim", "plate"]),
+      strength: z.number().min(0).max(1).default(0.6),
+      color: ColorRefSchema.default("palette.base"),
+      /** Edge a scrim comes from. Default: the element's own anchor. */
+      side: AnchorSchema.optional(),
+    })
+    .optional(),
 };
 
 export const TextElementSchema = z.object({
@@ -67,6 +84,8 @@ export const TextElementSchema = z.object({
   kind: z.literal("text"),
   content: z.string().min(1),
   role: TypeRoleSchema.default("headline"),
+  /** Size relative to the role's own. Long words still shrink to fit the box. */
+  size: z.number().min(0.25).max(4).default(1),
   /** Defaults to the look's reveal. */
   reveal: RevealSchema.optional(),
   /** Phrases drawn in the accent color. */
@@ -107,6 +126,10 @@ export const ChartElementSchema = z.object({
   /** Ring charts: value at which the ring is full. */
   max: z.number().positive().default(100),
   suffix: z.string().default(""),
+  /** Digit shapes of the value: 123 or ١٢٣. */
+  digits: DigitsSchema.default("latin"),
+  /** One name per value, written under bars, lines and areas. */
+  labels: z.array(z.string()).optional(),
 });
 
 export const HudElementSchema = z.object({

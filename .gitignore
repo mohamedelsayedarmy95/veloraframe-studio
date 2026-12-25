@@ -13,3 +13,6 @@ __pycache__/
 *.mp3
 *.wav
 *.vtt
+
+# Films made from local pictures (pnpm direct) stay on this machine.
+public/photo-films

@@ -40,7 +40,18 @@ interface ProbeStream {
   side_data_list?: { rotation?: number }[];
 }
 
-function probe(file: string, format: string) {
+/** A camera's orientation tag belongs to the decoded picture: the stream header does not carry it. */
+function stillRotation(file: string, format: string): number {
+  const args = ["-v", "error", "-protocol_whitelist", "file", "-f", format, "-select_streams", "v:0"];
+  args.push("-read_intervals", "%+#1", "-show_entries", "frame_side_data=rotation", "-of", "json", "-i", file);
+  const result = spawnSync("ffprobe", args, { encoding: "utf8", windowsHide: true, timeout: 30000 });
+  if (result.error) throw result.error;
+  if (result.status !== 0) throw new Error("FFprobe reported unreadable or malformed media");
+  const { frames } = JSON.parse(result.stdout) as { frames?: Pick<ProbeStream, "side_data_list">[] };
+  return frames?.[0]?.side_data_list?.find((entry) => entry.rotation !== undefined)?.rotation ?? 0;
+}
+
+export function probe(file: string, format: string) {
   const videoContainer = format === "mov";
   const args = [
     "-v",
@@ -72,7 +83,9 @@ function probe(file: string, format: string) {
   const duration = Number(stream.duration ?? data.format?.duration);
   if (videoContainer && (!Number.isFinite(duration) || duration <= 0))
     throw new Error("Video duration is missing or invalid");
-  const rotation = stream.side_data_list?.find((entry) => entry.rotation !== undefined)?.rotation ?? 0;
+  const rotation = videoContainer
+    ? (stream.side_data_list?.find((entry) => entry.rotation !== undefined)?.rotation ?? 0)
+    : stillRotation(file, format);
   const rotated = Math.abs(rotation % 180) === 90;
   return {
     kind: videoContainer ? ("video" as const) : ("image" as const),

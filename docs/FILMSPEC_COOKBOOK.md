@@ -97,6 +97,35 @@ Backdrops: `aurora`, `nebula`, `studio`, `liquid`, `sunburst`, `dots`, `warp`.
 }
 ```
 
+## Pictures that fill the frame
+
+`frame` pins a picture to a part of the frame, in fractions of its size, whatever the camera does. `zoom` and `pan` move inside the picture, and never past its edge.
+
+```js
+{
+  id: "pair", length: "1 bar",
+  world: {
+    nodes: [
+      {
+        id: "left", type: "image", src: "engine-media/ridge.png", finish: "flat", radius: 0, thickness: 0,
+        frame: { x: 0, y: 0, w: 0.6, h: 1 }, focusPoint: [0.62, 0.4],
+        zoom: { keys: [{ at: 0, value: 1 }, { at: "100%", value: 1.15, ease: "linear" }] },
+      },
+      {
+        id: "right", type: "image", src: "engine-media/ridge.png", finish: "flat", radius: 0, thickness: 0,
+        frame: { x: 0.605, y: 0, w: 0.395, h: 1 }, zoom: 1.3,
+        depthMap: "engine-media/ridge-depth.png", relief: 0.07,
+        sway: [{ keys: [{ at: 0, value: -0.4 }, { at: "100%", value: 0.4, ease: "linear" }] }, 0],
+      },
+    ],
+  },
+  camera: { distance: 5 },
+  overlay: [{ kind: "text", role: "title", content: "Two views", anchor: "bottomLeft", backdrop: { style: "scrim", strength: 0.6 } }],
+}
+```
+
+`pnpm direct <folder> --title "…"` writes whole films this way from a folder of pictures.
+
 ## Speed, with real motion blur
 
 Previews skip motion blur unless `pnpm preview <id> --blur` asks for it.
@@ -144,4 +173,6 @@ Previews skip motion blur unless `pnpm preview <id> --blur` asks for it.
 | `pnpm score` | The engine's own test track and sound effects |
 | `pnpm voice <lines.json>` | Offline draft voice-over with word timings for captions |
 | `pnpm media` | Original test pictures, footage and model |
-| `pnpm preview <composition id>` | Fast half-size video with sound |
+| `pnpm preview <composition id or film.json>` | Fast half-size video with sound. `--final` renders the finished film |
+| `pnpm direct <folder> --title "…"` | A film from a folder of pictures |
+| `pnpm qc <file.mp4>` | Black, frozen and silent stretches, loudness and true peak |

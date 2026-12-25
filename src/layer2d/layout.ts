@@ -64,10 +64,22 @@ const V_ANCHOR: Record<Anchor, "start" | "center" | "end"> = {
   bottomRight: "end",
 };
 
+/** Physical side for an element's text: `align` follows the reading direction, an anchor does not. */
+export function sideOf(
+  align: "start" | "center" | "end" | undefined,
+  anchor: Anchor,
+  dir: "rtl" | "ltr" = "ltr",
+): "start" | "center" | "end" {
+  if (align === undefined) return H_ANCHOR[anchor];
+  if (align === "center" || dir === "ltr") return align;
+  return align === "start" ? "end" : "start";
+}
+
 /** Absolute CSS box for an element: anchored in the safe area, offset in safe-area fractions. */
 export function elementBox(
   el: Pick<OverlayElement, "anchor" | "offset" | "width" | "align">,
   frame: { width: number; height: number },
+  dir: "rtl" | "ltr" = "ltr",
 ): { style: React.CSSProperties; width: number; align: "start" | "center" | "end" } {
   const safe = safeRect(frame.width, frame.height);
   const width = el.width * safe.w;
@@ -82,7 +94,7 @@ export function elementBox(
     style.transform = "translateY(-50%)";
   }
   if (v === "end") style.bottom = frame.height - (safe.y + safe.h) - oy * safe.h;
-  return { style, width, align: el.align ?? h };
+  return { style, width, align: sideOf(el.align, el.anchor, dir) };
 }
 
 /** Type style for a role, scaled to the frame's short side. */

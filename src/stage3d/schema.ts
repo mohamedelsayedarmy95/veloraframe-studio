@@ -195,6 +195,25 @@ const SurfaceCommon = {
   aspect: z.number().positive().optional(),
   /** Which part survives a crop: [0, 0] top left, [1, 1] bottom right. */
   focusPoint: z.tuple([UnitSchema, UnitSchema]).default([0.5, 0.5]),
+  /**
+   * Pins the picture to the frame instead of the 3D world: a window at `x, y` (top left) of size
+   * `w, h`, all as fractions of the frame. The default covers it, in every frame shape and whatever
+   * the camera does. `width` and `aspect` are ignored; `position`, `enter` and `exit` count in
+   * frame heights. Things nearer to the camera than `distance` are drawn over the picture.
+   */
+  frame: z
+    .object({
+      x: z.number().default(0),
+      y: z.number().default(0),
+      w: z.number().positive().default(1),
+      h: z.number().positive().default(1),
+      distance: z.number().positive().max(150).default(12),
+    })
+    .optional(),
+  /** Magnifies the picture inside its outline, around the focus point. 1 shows all that the shape allows. */
+  zoom: AnimNumberSchema.default(1),
+  /** Slides the crop over the picture, added to `focusPoint`. It never runs past the picture's edge. */
+  pan: z.tuple([AnimNumberSchema, AnimNumberSchema]).default([0, 0]),
   /** Corner radius as a fraction of the short side (0 to 0.5). */
   radius: z.number().min(0).max(0.5).default(0),
   /** World units. 0 is a sheet of paper; above that the card has a real edge. */
@@ -222,6 +241,8 @@ export const ImageNodeSchema = z.object({
   relief: AnimNumberSchema.default(0.4),
   /** window: the card stays a clean frame you look through. solid: the picture bulges out of the card. */
   reliefMode: z.enum(["window", "solid"]).default("window"),
+  /** Window relief only: moves the viewer's eye right and up, for depth without a camera move. */
+  sway: z.tuple([AnimNumberSchema, AnimNumberSchema]).default([0, 0]),
 });
 
 export const VideoNodeSchema = z.object({
@@ -682,8 +703,15 @@ const MotionBlurSchema = z.object({
   samples: z.number().int().min(2).max(64).optional(),
 });
 
+const ToneMappingSchema = z.enum(["aces", "agx", "neutral", "linear"]);
+export type ToneMapping = z.infer<typeof ToneMappingSchema>;
+
 export const PostSchema = z.object({
-  toneMapping: z.enum(["aces", "agx"]).optional(),
+  /**
+   * aces and agx are film-like. neutral keeps colours true up to the highlights. linear changes
+   * nothing, so a `flat` picture is shown with its own colours; brighter light clips.
+   */
+  toneMapping: ToneMappingSchema.optional(),
   exposure: AnimNumberSchema.optional(),
   bloom: z.union([BloomSchema, z.literal(false)]).optional(),
   dof: z.union([DofSchema, z.literal(false)]).optional(),
@@ -704,7 +732,7 @@ export type PostOverride = z.infer<typeof PostSchema>;
 
 type AnimNumber = z.infer<typeof AnimNumberSchema>;
 export interface ResolvedPost {
-  toneMapping: "aces" | "agx";
+  toneMapping: ToneMapping;
   exposure: AnimNumber;
   bloom: { intensity: AnimNumber; threshold: number; smoothing: number; radius: number } | false;
   dof: { focus: "target" | number; range: number; bokeh: AnimNumber } | false;

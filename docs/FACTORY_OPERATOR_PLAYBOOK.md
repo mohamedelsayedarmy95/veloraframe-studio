@@ -73,7 +73,7 @@ The brief is UTF-8 JSON. Unknown keys and unsupported schema versions fail valid
 }
 ```
 
-- Use a lowercase kebab-case id of up to 64 characters, one to six features, and nonempty copy of up to 240 characters per text field. Supported looks are keynote and cyber.
+- Use a lowercase kebab-case id of up to 64 characters, one to six features, and nonempty copy of up to 240 characters per text field. Every look in `src/looks` is supported.
 - Default locale is en, default look is keynote, and default duration is 15 seconds. Duration is 6–90 whole seconds, at 30 or 60 fps. The default output selects all three core ratios. Locale is currently planning metadata.
 - Trim is optional on features and applies only to video. Times are in source seconds. End must be after start and within the probed duration. Untrimmed videos pass their full source window to the plan. Shot duration and source window remain separate for the render adapter.
 - V1 compatibility accepts an explicitly versioned flat brief with id, appName, appColor, hook, cta, screenshots, and features with title, subtitle, and screenshot. Optional assetDirectory and aspectRatios carry forward. The first screenshots entry becomes the hero, and feature paths must appear in that catalog. Migration occurs in memory. The plan records the original brief version. The client brief and engine FilmSpec use separate schema versions.
@@ -107,7 +107,7 @@ The CLI uses the same brief and validation on each invocation, checks the select
 
 Recordings use a composition-rate frame grid and trim start inclusive, end exclusive. A shot longer than the trimmed source holds its last available frame. The screen layer draws numbered local images and waits for decoding through Remotion. Recording audio is omitted. The screen slot and overlay layout have separate safe areas. If a brief's copy overflows on a target ratio, shorten it and retry. A tightly configured crop can still cut text already present inside the source image.
 
-The preview supports square-pixel recordings with SDR BT.709 or sRGB-compatible tags. Untagged videos use FFmpeg's SDR decode defaults. Screenshots retain the original browser-decoded image and its embedded profile. General ICC/EXIF conformance, HDR or wide-gamut recordings, mix/master audio, device treatments and production master profiles are separate work.
+The preview supports square-pixel recordings with SDR BT.709 or sRGB-compatible tags. Untagged videos use FFmpeg's SDR decode defaults. Screenshots retain the original browser-decoded image and its embedded profile. The scan reads camera orientation, so a rotated photo is measured as it is shown. General ICC conformance, HDR or wide-gamut recordings, mix/master audio, device treatments and production master profiles are separate work.
 
 ## Studio Cut editorial template
 

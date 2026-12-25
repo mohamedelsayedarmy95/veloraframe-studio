@@ -55,6 +55,8 @@
     "determinism": "tsx scripts/determinism.ts",
     "validate-springs": "tsx scripts/validateSprings.ts",
     "preview": "tsx scripts/preview.ts",
+    "direct": "tsx scripts/direct.ts",
+    "qc": "tsx scripts/qc.ts",
     "stills": "tsx scripts/stills.ts",
     "audio:analyze": "tsx scripts/audio-analyze.ts",
     "score": "tsx scripts/score.ts",

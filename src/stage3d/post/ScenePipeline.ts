@@ -15,17 +15,25 @@ import {
 } from "postprocessing";
 import { isTransmissive } from "../materials/library";
 import type { ParticleUniforms } from "../nodes/ParticlesNode";
+import type { ToneMapping } from "../schema";
 import { GradeEffect, PARTICLE_MATERIAL_FLAG, SmearPass, type GradeParams, type SmearParams } from "./fx";
 
 /**
  * One scene's render pipeline, in scene-referred linear HDR until tone mapping:
  *
  *   RenderPass (scene, MSAA) → [DepthOfField] → ParticlesPass (particles, light beams) → [Rays] → [Streaks]
- *   → [Bloom] → ChromaticAberration? + ToneMapping (ACES/AgX) + Grade? + Vignette? → copy into this scene's target
+ *   → [Bloom] → ChromaticAberration? + ToneMapping + Grade? + Vignette? → copy into this scene's target
  *
  * The target holds tone-mapped *linear* values in half float; the stage compositor blends scenes
  * (transitions), then encodes to sRGB and adds grain/dither once, for the whole frame.
  */
+
+const TONE_MAPPING: Record<ToneMapping, ToneMappingMode> = {
+  aces: ToneMappingMode.ACES_FILMIC,
+  agx: ToneMappingMode.AGX,
+  neutral: ToneMappingMode.NEUTRAL,
+  linear: ToneMappingMode.LINEAR,
+};
 
 export interface PipelineStructure {
   dof: boolean;
@@ -35,7 +43,7 @@ export interface PipelineStructure {
   rays: boolean;
   streaks: boolean;
   grade: boolean;
-  toneMapping: "aces" | "agx";
+  toneMapping: ToneMapping;
 }
 
 export interface PipelineParams {
@@ -224,7 +232,7 @@ export class ScenePipeline {
     }
     finish.push(
       new ToneMappingEffect({
-        mode: structure.toneMapping === "agx" ? ToneMappingMode.AGX : ToneMappingMode.ACES_FILMIC,
+        mode: TONE_MAPPING[structure.toneMapping],
       }),
     );
     if (structure.grade) finish.push((this.grade = new GradeEffect()));
