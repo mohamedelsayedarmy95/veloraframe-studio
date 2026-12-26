@@ -5,6 +5,8 @@ import type { EvalContext } from "../src/engine/time/animatable";
 import { compileFilm, FilmSpecError } from "../src/engine/compile/compile";
 import type { FilmSpecInput } from "../src/engine/schema/film";
 import { m5Objects } from "../src/films/m5-objects";
+import { LOOKS } from "../src/looks";
+import { createMaterial, materialRecipe } from "../src/stage3d/materials/library";
 import { cardGeometry } from "../src/stage3d/nodes/cardGeometry";
 import { fieldWeights, layoutClones, solveClones } from "../src/stage3d/nodes/cloner";
 import { solveCamera } from "../src/stage3d/camera/rig";
@@ -186,6 +188,28 @@ describe("cards", () => {
     close(box.max.y, 1, 1e-5);
     assert.ok(area > 0.98 && area < 1, String(area));
   });
+  it("spreads a texture over the edge, so brushed metal has a direction there", () => {
+    const g = cardGeometry({ width: 2, height: 1, radius: 0.1, thickness: 0.05, curve: 30, segments: [20, 8] });
+    const uv = g.getAttribute("uv");
+    const index = g.getIndex()!;
+    const { start, count } = g.groups[1];
+    for (let i = start; i < start + count; i += 3) {
+      const [a, b, c] = [0, 1, 2].map((k) => new THREE.Vector2(uv.getX(index.getX(i + k)), uv.getY(index.getX(i + k))));
+      assert.ok(Math.abs(b.sub(a).cross(c.sub(a))) > 1e-7, `triangle ${i / 3} has no area in the texture`);
+    }
+  });
+});
+
+it("gives brushed metal a direction on surfaces without texture coordinates", () => {
+  const compile = (preset: "brushedMetal" | "chrome") => {
+    const material = createMaterial(materialRecipe(preset, LOOKS.keynote.palette));
+    const shader = { fragmentShader: "#include <normal_fragment_begin>", vertexShader: "", uniforms: {} };
+    material.onBeforeCompile(shader as THREE.WebGLProgramParametersWithUniforms, null as never);
+    return { source: shader.fragmentShader, key: material.customProgramCacheKey() };
+  };
+  assert.match(compile("brushedMetal").source, /cross\(tbn\[0\], tbn\[1\]\)/);
+  assert.equal(compile("chrome").source, "#include <normal_fragment_begin>");
+  assert.notEqual(compile("brushedMetal").key, compile("chrome").key);
 });
 
 it("compiles the film that uses every new kind of node", () => {

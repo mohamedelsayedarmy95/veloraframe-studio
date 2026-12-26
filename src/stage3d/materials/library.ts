@@ -235,23 +235,47 @@ export function createMaterial(recipe: MaterialRecipe): THREE.Material {
   return material;
 }
 
-/** Holographic foil: the metal's own colour runs through the spectrum as the viewing angle changes. */
-export function applyFinish(material: THREE.Material, recipe: MaterialRecipe) {
-  if (recipe.finish !== "holographic") return;
+/** Edits the fragment shader. `name` keeps programs with different edits apart in the renderer's cache. */
+function patchFragment(material: THREE.Material, name: string, chunk: string, glsl: string) {
   const { onBeforeCompile } = material;
   material.onBeforeCompile = (shader, renderer) => {
-    shader.fragmentShader = shader.fragmentShader.replace(
-      "#include <lights_physical_fragment>",
+    shader.fragmentShader = shader.fragmentShader.replace(`#include <${chunk}>`, glsl);
+    onBeforeCompile.call(material, shader, renderer);
+  };
+  const key = material.customProgramCacheKey();
+  material.customProgramCacheKey = () => `${key}-${name}`;
+}
+
+/** Shader parts of a finish that the material's own parameters cannot express. */
+export function applyFinish(material: THREE.Material, recipe: MaterialRecipe) {
+  // Brushed metal takes its direction from the texture coordinates. Where they are missing or do not
+  // change, the direction is zero and direct light divides by zero: one such pixel, spread by bloom,
+  // blacks out the frame. Any direction along the surface is valid there.
+  if (recipe.params.anisotropy) {
+    patchFragment(
+      material,
+      "brushed",
+      "normal_fragment_begin",
+      /* glsl */ `#include <normal_fragment_begin>
+      if (!(length(cross(tbn[0], tbn[1])) > 1e-4)) {
+        tbn[0] = normalize(cross(abs(normal.y) < 0.99 ? vec3(0.0, 1.0, 0.0) : vec3(1.0, 0.0, 0.0), normal));
+        tbn[1] = cross(normal, tbn[0]);
+      }`,
+    );
+  }
+  // Holographic foil: the metal's own colour runs through the spectrum as the viewing angle changes.
+  if (recipe.finish === "holographic") {
+    patchFragment(
+      material,
+      "holographic",
+      "lights_physical_fragment",
       /* glsl */ `
       float ueFoil = dot(normalize(vViewPosition), normal) * 2.4 + dot(normal, vec3(0.5, 0.75, 0.0));
       vec3 ueSpectrum = 0.5 + 0.5 * cos(6.2831853 * (ueFoil + vec3(0.0, 0.33, 0.67)));
       diffuseColor.rgb *= mix(vec3(1.0), 0.18 + 1.1 * ueSpectrum, 0.85);
       #include <lights_physical_fragment>`,
     );
-    onBeforeCompile.call(material, shader, renderer);
-  };
-  const key = material.customProgramCacheKey();
-  material.customProgramCacheKey = () => `${key}-holographic`;
+  }
 }
 
 let brushedMap: THREE.DataTexture | null = null;

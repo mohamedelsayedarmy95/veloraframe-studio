@@ -92,19 +92,25 @@ export function cardGeometry({
       ...columns.map(({ x, top }): [number, number] => [x, -top]),
       ...[...columns].reverse().map(({ x, top }): [number, number] => [x, top]),
     ];
+    // A texture runs along the outline, at the same scale as on the faces.
+    let along = 0;
     outline.forEach(([x0, y0], i) => {
       const [x1, y1] = outline[(i + 1) % outline.length];
       const len = Math.hypot(x1 - x0, y1 - y0);
       if (len < 1e-9) return;
       const flat: [number, number] = [(y1 - y0) / len, -(x1 - x0) / len];
       const ring = [
-        [x0, y0],
-        [x1, y1],
-      ].map(([x, y]) => {
+        [x0, y0, along / w],
+        [x1, y1, (along + len) / w],
+      ].map(([x, y, u]) => {
         const a = x * bend;
         const n = [flat[0] * Math.cos(a), flat[1], flat[0] * Math.sin(a)];
-        return [vertex(place(x, y, thickness / 2).p, n, 0, 0), vertex(place(x, y, -thickness / 2).p, n, 0, 0)];
+        return [
+          vertex(place(x, y, thickness / 2).p, n, u, thickness / h),
+          vertex(place(x, y, -thickness / 2).p, n, u, 0),
+        ];
       });
+      along += len;
       const [[a, b], [c, d]] = ring;
       rest.push(a, b, c, c, b, d);
     });
